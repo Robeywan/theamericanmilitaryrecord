@@ -21948,7 +21948,7 @@
     {
       "year": 2026,
       "stage": "inventory-first",
-      "summary": "239 provisional directory records are indexed for 2026, including 16 development milestones. The November 1–30 review added 39 sourced records on the Somalia airstrikes, reported actions in the Gulf and Caribbean, Coast Guard activity, disaster response, and military exercises and milestones.",
+      "summary": "242 provisional directory records are indexed for 2026, including 17 development milestones. The November 1–30 review added 42 sourced records using public reports available through December 2, including the Somalia airstrikes, maritime activity, disaster response, exercises, and development milestones.",
       "sources": [
         {
           "title": "AFRICOM — Golis Mountains airstrike statement, 01/01, 2026",
@@ -22297,6 +22297,26 @@
           "title": "U.S. Navy through DVIDS, November 30 opening of Exercise Sama Sama 2026",
           "url": "https://www.dvidshub.net/news/580366/philippine-us-allied-and-partner-forces-join-together-exercise-sama-sama-2026",
           "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "Maritime Analysis and Operations Centre–Narcotics, November 12 Atlantic interdiction",
+          "url": "https://maoc.eu/maoc-n-supports-the-seizure-of-146-kg-of-cocaine-by-french-authorities-in-the-atlantic-ocean/",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "Agence France-Presse via CBS News, French prosecutor’s account of the November 17 interdiction",
+          "url": "https://www.cbsnews.com/news/narco-sub-intercepted-france-no-drugs-on-board/",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "Israeli Ministry of Defense, November 26 announcement of the completed Black Sands trials",
+          "url": "https://t.me/s/hadshothadover/3770",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "The Washington Post, November 16 report citing U.S. officials on the carrier’s arrival",
+          "url": "https://www.washingtonpost.com/national-security/2026/11/16/third-us-aircraft-carrier-arrives-middle-east-iran-blockade-continues/",
+          "checkedOn": "2026-12-02"
         }
       ],
       "gaps": [
@@ -22311,7 +22331,8 @@
         "The second modern-period pass inspected further dated command releases, unit accounts and institutional histories. It adds documented episodes where found and retains unresolved date, locality and participation questions. This targeted pass does not establish complete incident coverage or independently validate every earlier entry.",
         "The third modern-period pass inspected further dated command releases, unit accounts and institutional histories. It adds documented episodes where found and retains unresolved date, locality and participation questions. This targeted pass does not establish complete incident coverage or independently validate every earlier entry.",
         "The fourth modern-period pass inspected further dated command releases, unit accounts and institutional histories. It adds documented episodes where found and retains unresolved date, locality and participation questions. This targeted pass does not establish complete incident coverage or independently validate every earlier entry.",
-        "The November audit checked public reports available through December 2, 2026. Some operations are disclosed later. Separate notes identify uncertain strike circumstances, casualty outcomes, and attribution."
+        "The November audit checked public reports available through December 2, 2026. Some operations are disclosed later. Separate notes identify uncertain strike circumstances, casualty outcomes, and attribution.",
+        "The November follow-up also reviewed international maritime cooperation and defense development. Some partner announcements establish participation but give an incomplete account of timing and U.S. roles."
       ]
     }
   ],
@@ -53762,7 +53783,7 @@
     "scopeEnd": 2026,
     "stage": "inventory-first",
     "policy": "List identifiable individual actions before detailed research. Published lists are discovery provenance, not independent verification. Preserve unknown dates, captures without confirmed fighting, campaigns versus component actions, and unresolved aliases.",
-    "newRecords": 16553,
+    "newRecords": 16556,
     "reviewedDateCorrections": [
       {
         "id": "burning-of-uss-philadelphia",
@@ -58131,6 +58152,19 @@
         ],
         "sourceUrl": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070187/document/5519513.PDF#page=28",
         "note": "The Australian history dates the actual arrival at Dumpu to October 4. The U.S. Army daily chronology places the event under October 6."
+      },
+      {
+        "id": "nov2026-16-theodore-roosevelt-middle-east-operations-announced",
+        "asOf": "2026-12-02",
+        "fields": [
+          "summary",
+          "sources",
+          "researchNotes",
+          "startDate",
+          "title"
+        ],
+        "sourceUrl": "https://www.washingtonpost.com/national-security/2026/11/16/third-us-aircraft-carrier-arrives-middle-east-iran-blockade-continues/",
+        "note": "Dated the carrier’s arrival to November 15 based on U.S. officials quoted November 16. Kept the CENTCOM confirmation as a source."
       }
     ],
     "inventorySources": [
@@ -90915,6 +90949,36 @@
         "title": "Dictionary of American Naval Fighting Ships, USS Saufley (DD-465)",
         "url": "https://www.history.navy.mil/research/histories/ship-histories/danfs/s/saufley.html",
         "access": "Reviewed for October 1–15 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Maritime Analysis and Operations Centre–Narcotics, November 12 Atlantic interdiction",
+        "url": "https://maoc.eu/maoc-n-supports-the-seizure-of-146-kg-of-cocaine-by-french-authorities-in-the-atlantic-ocean/",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "Joint Interagency Task Force South, November 20 statement on U.S. support (mirror)",
+        "url": "https://www.teapawt.org/jiatfs/status/2123830576385831088",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "Agence France-Presse via CBS News, French prosecutor’s account of the November 17 interdiction",
+        "url": "https://www.cbsnews.com/news/narco-sub-intercepted-france-no-drugs-on-board/",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "Israeli Ministry of Defense, November 26 announcement of the completed Black Sands trials",
+        "url": "https://t.me/s/hadshothadover/3770",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "The Jerusalem Post, account and ministry footage of Black Sands",
+        "url": "https://www.jpost.com/defense-and-tech/article-916186",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "The Washington Post, November 16 report citing U.S. officials on the carrier’s arrival",
+        "url": "https://www.washingtonpost.com/national-security/2026/11/16/third-us-aircraft-carrier-arrives-middle-east-iran-blockade-continues/",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
       }
     ],
     "coverageNotes": [
@@ -91588,7 +91652,8 @@
       "The August 1–31 review added 347 sourced entries on August 1943, including Munda, Baanga, Vella Gulf, the PT-109 rescue, the Vella Lavella supply convoys, and patrol actions around Salamaua.",
       "The September 1–30 review added 335 sourced entries on September 1943, from the Arundel fighting and the Lae–Nadzab offensive to the Allied operations at Vella Lavella, Kaiapit, and Finschhafen.",
       "The November 1–30 review added 39 sourced records in November 2026 and rechecked the six existing entries. Action dates were compared with publication dates.",
-      "The October 1–15 review added 176 sourced records for the first half of October 1943, including the final Central Solomons actions, fighting near Finschhafen, and operations around Rabaul."
+      "The October 1–15 review added 176 sourced records for the first half of October 1943, including the final Central Solomons actions, fighting near Finschhafen, and operations around Rabaul.",
+      "The November follow-up added 3 sourced records on two U.S.-supported French Atlantic interdictions and joint Black Sands trials, and corrected the Theodore Roosevelt arrival date."
     ],
     "resolvedLeads": 26,
     "addenda": [
@@ -100018,6 +100083,29 @@
           "1943": 2765
         },
         "coverageStatus": "Focused review of October 1–15, 1943, covering the Solomons and related New Guinea and Southwest Pacific operations."
+      },
+      {
+        "id": "nov2026-followup-20261202",
+        "asOf": "2026-12-02",
+        "years": [
+          2026
+        ],
+        "newRecords": 3,
+        "newRecordIds": [
+          "nov2026-followup-12-us-supported-french-atlantic-interdiction",
+          "nov2026-followup-17-us-supported-second-french-atlantic-interdiction",
+          "nov2026-followup-26-us-israel-black-sands-trials-announced"
+        ],
+        "enrichedRecordIds": [
+          "nov2026-16-theodore-roosevelt-middle-east-operations-announced"
+        ],
+        "newHeldLeads": 0,
+        "resolvedLeads": 0,
+        "refreshedLeadNotes": 0,
+        "yearCounts": {
+          "2026": 242
+        },
+        "coverageStatus": "November 2026 follow-up on international maritime interdictions, a carrier arrival date, and defense development."
       }
     ],
     "reviewedCandidateChanges": [

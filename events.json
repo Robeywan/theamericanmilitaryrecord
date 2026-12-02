@@ -529289,8 +529289,8 @@
   },
   {
     "id": "nov2026-16-theodore-roosevelt-middle-east-operations-announced",
-    "title": "CENTCOM confirms USS Theodore Roosevelt operating in the Middle East",
-    "startDate": "2026-11-16",
+    "title": "USS Theodore Roosevelt enters the U.S. Central Command area",
+    "startDate": "2026-11-15",
     "endDate": null,
     "category": "operation",
     "conflict": "U.S.–Iran conflict",
@@ -529306,15 +529306,19 @@
       {
         "title": "Air & Space Forces Magazine, November 17 reporting based on a U.S. military official and command statements",
         "url": "https://www.airandspaceforces.com/us-fighters-strike-iranian-missile-site/"
+      },
+      {
+        "title": "The Washington Post, November 16 report citing U.S. officials on the carrier’s arrival",
+        "url": "https://www.washingtonpost.com/national-security/2026/11/16/third-us-aircraft-carrier-arrives-middle-east-iran-blockade-continues/"
       }
     ],
     "researchStatus": "listed",
     "parentId": null,
     "aliases": [],
     "researchNotes": [
-      "November 16 is the public confirmation date. The announcement gives theater-level participation and the exact arrival date was unreported."
+      "November 15 follows the arrival date U.S. officials gave reporters for publication on November 16. The linked CENTCOM statement confirms operations at the theater level."
     ],
-    "summary": "CENTCOM announced that USS Theodore Roosevelt and its carrier air wing were operating in the Middle East."
+    "summary": "U.S. officials told reporters that USS Theodore Roosevelt entered the Middle East on November 15. U.S. Central Command subsequently confirmed the carrier was operating in the region."
   },
   {
     "id": "nov2026-17-somalia-airstrike-yaaq-shiniile",
@@ -534882,6 +534886,98 @@
     "aliases": [],
     "researchNotes": [
       "Date follows the cited historical record."
+    ]
+  },
+  {
+    "id": "nov2026-followup-12-us-supported-french-atlantic-interdiction",
+    "title": "U.S. aircraft supports French Navy interdiction of a semi-submersible",
+    "startDate": "2026-11-12",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "Counter-drug maritime operations",
+    "location": "Atlantic Ocean",
+    "branches": [
+      "French Navy",
+      "Joint Interagency Task Force South",
+      "U.S. maritime patrol aviation"
+    ],
+    "summary": "A U.S. maritime patrol aircraft supporting Joint Interagency Task Force South assisted the French Navy in intercepting a flagless semi-submersible in the Atlantic. French sailors rescued four people and recovered 146 kilograms of cocaine.",
+    "sources": [
+      {
+        "title": "Maritime Analysis and Operations Centre–Narcotics, November 12 Atlantic interdiction",
+        "url": "https://maoc.eu/maoc-n-supports-the-seizure-of-146-kg-of-cocaine-by-french-authorities-in-the-atlantic-ocean/"
+      },
+      {
+        "title": "Joint Interagency Task Force South, November 20 statement on U.S. support (mirror)",
+        "url": "https://www.teapawt.org/jiatfs/status/2123830576385831088"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "November 12 is the operation date. The multinational coordination center and the U.S. task force put the quantity recovered at 146 kilograms. They reported additional cargo went down with the vessel."
+    ]
+  },
+  {
+    "id": "nov2026-followup-17-us-supported-second-french-atlantic-interdiction",
+    "title": "U.S. task force supports a second French semi-submersible interdiction",
+    "startDate": "2026-11-17",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "Counter-drug maritime operations",
+    "location": "Atlantic Ocean",
+    "branches": [
+      "French Navy",
+      "Colombian Navy",
+      "Joint Interagency Task Force South"
+    ],
+    "summary": "French forces intercepted a second flagless semi-submersible in cooperation with the Colombian Navy and the U.S. Joint Interagency Task Force South. The French organized-crime prosecutor reported two arrests and said no drugs were recovered.",
+    "sources": [
+      {
+        "title": "Agence France-Presse via CBS News, French prosecutor’s account of the November 17 interdiction",
+        "url": "https://www.cbsnews.com/news/narco-sub-intercepted-france-no-drugs-on-board/"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The French prosecutor gave November 17 as the date of interdiction. The November 25 account identifies U.S. cooperation without describing which personnel or equipment took part."
+    ]
+  },
+  {
+    "id": "nov2026-followup-26-us-israel-black-sands-trials-announced",
+    "title": "Israel reports completed joint Black Sands trials with U.S. defense agencies",
+    "startDate": "2026-11-26",
+    "endDate": null,
+    "category": "development",
+    "conflict": "U.S.–Israel defense cooperation",
+    "location": "Israel",
+    "branches": [
+      "Israel Ministry of Defense",
+      "U.S. Central Command",
+      "Office of Naval Research",
+      "Joint Interagency Task Force 401"
+    ],
+    "summary": "Israel’s Ministry of Defense reported that Israeli and American defense organizations had completed the first Black Sands trials hosted in Israel. The program evaluated systems intended to counter uncrewed aircraft.",
+    "sources": [
+      {
+        "title": "Israeli Ministry of Defense, November 26 announcement of the completed Black Sands trials",
+        "url": "https://t.me/s/hadshothadover/3770"
+      },
+      {
+        "title": "The Jerusalem Post, account and ministry footage of Black Sands",
+        "url": "https://www.jpost.com/defense-and-tech/article-916186"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [
+      "Black Sands"
+    ],
+    "researchNotes": [
+      "November 26 is the release date. The Ministry of Defense described the tests as completed and did not give a precise trial date in the announcement."
     ]
   }
 ]
