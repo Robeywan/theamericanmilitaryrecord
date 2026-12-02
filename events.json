@@ -361184,7 +361184,7 @@
     "branches": [
       "Joint U.S. forces"
     ],
-    "summary": "CENTCOM reported that a U.S. military aircraft struck the stern of the cargo vessel Huda during enforcement of the renewed blockade of Iranian ports.",
+    "summary": "CENTCOM reported that a U.S. aircraft disabled the cargo vessel Huda on November 7 during enforcement of the naval blockade of Iranian ports.",
     "sources": [
       {
         "title": "CENTCOM — November 7 statement and action video for Huda",
@@ -361205,6 +361205,10 @@
       {
         "title": "Associated Press — November 7 report of the command’s account",
         "url": "https://apnews.com/article/commercial-vessel-gulf-oman-breach-blockade-iran-bc902d3400cb5d022f8bafd247ef975b"
+      },
+      {
+        "title": "U.S. Central Command through DVIDS, November 7 cargo-vessel disabling release",
+        "url": "https://www.dvidshub.net/news/578872/us-forces-disable-cargo-vessel-attempting-violate-naval-blockade"
       }
     ],
     "researchStatus": "listed",
@@ -361215,7 +361219,8 @@
     "researchNotes": [
       "CENTCOM explicitly dates the action November 7 and identifies the St. Kitts-flagged vessel. The command said it directed the civilian crew away from the targeted spaces before firing precision munitions and disabling the vessel. Its account says the ship had visited an Iranian port and repeatedly disregarded blockade warnings.",
       "The warning and blockade-violation assertions remain attributed. No particular aircraft type or service is inferred, no injury outcome is assumed from the crew warning, and the merchant crew is not automatically classified as enemy combatants. The command’s cumulative enforcement totals are not additional individual engagements.",
-      "Additional source access: the distributed CENTCOM release and its single-page document reproduction were inspected through Forth. AP corroborates the command’s announcement, rather than independently establishing the strike’s circumstances. The original command page was access-restricted; casualties and damage beyond its account remain unconfirmed."
+      "Additional source access: the distributed CENTCOM release and its single-page document reproduction were inspected through Forth. AP corroborates the command’s announcement, rather than independently establishing the strike’s circumstances. The original command page was access-restricted; casualties and damage beyond its account remain unconfirmed.",
+      "CENTCOM’s DVIDS copy confirms the date, vessel name and reported disabling."
     ]
   },
   {
@@ -361238,6 +361243,10 @@
       {
         "title": "Reuters via Investing.com — November 7 report based on the command’s statement",
         "url": "https://www.investing.com/news/world-news/exclusiveexpanding-on-naval-blockade-us-military-looks-to-restrict-iranian-land-commerce-5009890"
+      },
+      {
+        "title": "U.S. Central Command through DVIDS, November 7 Task Force Iron Gate directive",
+        "url": "https://www.dvidshub.net/news/578868/centcom-launches-task-force-disrupt-iranian-ground-transit-routes-supporting-illegal-shipments"
       }
     ],
     "researchStatus": "listed",
@@ -361247,7 +361256,8 @@
     ],
     "researchNotes": [
       "November 7 is the dated establishment directive and announcement. The command described an internal Tampa staff of approximately 20 civilian and military personnel to work with U.S. agencies on advanced weapons, dual-use technology, sanctioned material and revenue flows.",
-      "This milestone records an organizational decision. It does not establish a newly executed land seizure, physical closure of Iran’s borders, completed deployment into neighboring states or achieved interdiction results. Future staffing, agency participation and operational effects require subsequent evidence."
+      "This milestone records an organizational decision. It does not establish a newly executed land seizure, physical closure of Iran’s borders, completed deployment into neighboring states or achieved interdiction results. Future staffing, agency participation and operational effects require subsequent evidence.",
+      "CENTCOM’s November 7 DVIDS release confirms the organizational directive. Any later enforcement action would need its own dated record."
     ]
   },
   {
@@ -379762,7 +379772,7 @@
   {
     "id": "third-gap-bahrain-drone-interception-nov2026",
     "title": "U.S. interception of two drones headed toward Bahrain",
-    "startDate": "2026-11",
+    "startDate": "2026-11-13",
     "endDate": null,
     "category": "air",
     "conflict": "United States–Iran military confrontation",
@@ -379770,7 +379780,7 @@
     "branches": [
       "U.S. armed forces; service and weapon not identified in the inspected statement"
     ],
-    "summary": "CENTCOM reported shooting down two Iranian one-way attack drones headed toward Bahrain, with no injuries or damage. Iran’s competing radar-hit claim is not treated as established.",
+    "summary": "CENTCOM reported that U.S. forces intercepted two Iranian drones headed toward Bahrain without injuries or damage.",
     "sources": [
       {
         "title": "U.S. Central Command — November 13, 2026 statement on the Bahrain drone interception",
@@ -379783,12 +379793,16 @@
       {
         "title": "Associated Press — U.S. military downs two Iranian attack drones, November 13, 2026",
         "url": "https://apnews.com/article/5d73a23b5b8647d2515c35b267b36c08"
+      },
+      {
+        "title": "Associated Press reporting on the November 13 drone interception, republished by ITV",
+        "url": "https://www.itv.com/news/2026-11-13/centcom-denies-irans-claim-of-striking-us-radar-in-bahrain-and-other-mideast-news"
       }
     ],
     "researchStatus": "listed",
     "parentId": null,
     "researchNotes": [
-      "Confirmed in a November 13 statement. Month precision is retained because the inspected command post does not separately give the interception’s local execution date or time.",
+      "The Associated Press dates the interception to Friday, November 13. The same-day command statement confirms the two interceptions. The reported radar damage remains disputed.",
       "The command’s account establishes reported U.S. participation; radar destruction and alleged retaliatory U.S. actions asserted by Iran are not independently established by this entry.",
       "The primary post was inspected through an identified mirror; the canonical X page later returned an access error. AP’s substantive indexed report was also inspected. Mirror replies are not evidence."
     ],
@@ -528716,5 +528730,1123 @@
     "researchNotes": [
       "Date follows the cited historical record."
     ]
+  },
+  {
+    "id": "nov2026-04-tahoma-port-everglades-offload",
+    "title": "Coast Guard Cutter Tahoma offloads cocaine from two Caribbean interdictions",
+    "startDate": "2026-11-04",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "Counter-drug maritime operations",
+    "location": "Port Everglades, Florida",
+    "branches": [
+      "U.S. Coast Guard",
+      "U.S. Navy"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Coast Guard, Tahoma’s November 4 offload at Port Everglades",
+        "url": "https://www.news.uscg.mil/Press-Releases/Article/4641480/coast-guard-offloads-over-27-million-in-cocaine-at-port-everglades/"
+      },
+      {
+        "title": "Stars and Stripes, November 5 report quoting the Coast Guard release",
+        "url": "https://www.stripes.com/branches/coast_guard/2026-11-05/coast-guard-tahoma-27-million-cocaine-23373369.html"
+      },
+      {
+        "title": "U.S. Southern Command, November 5 account of the two interdictions and documented offload",
+        "url": "https://www.teapawt.net/Southcom/status/2118349214216343871"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "November 4 is the offload and transfer date. The cited account reports two interdictions without assigning either an execution date."
+    ],
+    "summary": "The Coast Guard transferred 3,622 pounds of cocaine and four detainees to federal agents after two Caribbean interdictions involving Coast Guard, Navy and other partners."
+  },
+  {
+    "id": "nov2026-05-checkered-flag-27-1-concludes",
+    "title": "U.S. and allied forces conclude Checkered Flag 27-1",
+    "startDate": "2026-11-05",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "Multinational military exercises",
+    "location": "Tyndall Air Force Base, Florida",
+    "branches": [
+      "U.S. Air Force",
+      "U.S. Navy",
+      "U.S. Marine Corps"
+    ],
+    "sources": [
+      {
+        "title": "31st Fighter Wing through DVIDS, dates and participating services for Checkered Flag 27-1",
+        "url": "https://www.dvidshub.net/news/printable/580044"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The exercise began October 20 and concluded November 5. This entry records its November completion."
+    ],
+    "summary": "The Air Force, Navy and Marine Corps participated with Australian and Canadian air forces in a large joint aviation exercise."
+  },
+  {
+    "id": "nov2026-07-witherspoon-first-southern-california-interdiction",
+    "title": "Coast Guard Cutter John Witherspoon intercepts a vessel on November 7",
+    "startDate": "2026-11-07",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "Maritime law enforcement",
+    "location": "Off Southern California",
+    "branches": [
+      "U.S. Coast Guard"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Customs and Border Protection, November 17 release reproduced by Public Now",
+        "url": "https://ebs.publicnow.com/view/59F7828F8344D33E8405F5A6D79B26571AD26A3C"
+      },
+      {
+        "title": "Patch, November 17 local report based on the Coast Guard’s statement",
+        "url": "https://patch.com/california/san-diego/coast-guard-apprehends-40-migrants-socal-coast"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The Coast Guard and Customs and Border Protection releases describe overlapping enforcement activity. This entry tracks the cutter’s specific interception."
+    ],
+    "summary": "The Coast Guard crew intercepted a vessel carrying 22 people during a coordinated maritime law-enforcement response."
+  },
+  {
+    "id": "nov2026-08-witherspoon-second-southern-california-interdiction",
+    "title": "Coast Guard Cutter John Witherspoon intercepts a second vessel on November 8",
+    "startDate": "2026-11-08",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "Maritime law enforcement",
+    "location": "Off Southern California",
+    "branches": [
+      "U.S. Coast Guard"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Customs and Border Protection, November 17 release reproduced by Public Now",
+        "url": "https://ebs.publicnow.com/view/59F7828F8344D33E8405F5A6D79B26571AD26A3C"
+      },
+      {
+        "title": "Patch, November 17 local report based on the Coast Guard’s statement",
+        "url": "https://patch.com/california/san-diego/coast-guard-apprehends-40-migrants-socal-coast"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The dates and counts distinguish the cutter’s two actions from broader interagency totals."
+    ],
+    "summary": "The cutter’s crew intercepted a second vessel carrying 18 people on the following day. The Coast Guard reported transferring them to Border Patrol custody."
+  },
+  {
+    "id": "nov2026-09-northern-challenge-2026",
+    "title": "U.S. Navy participates in Northern Challenge 2026",
+    "startDate": "2026-11-09",
+    "endDate": "2026-11-20",
+    "category": "operation",
+    "conflict": "Multinational military exercises",
+    "location": "Iceland",
+    "branches": [
+      "U.S. Navy"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Navy through DVIDS, Northern Challenge 2026 in Iceland",
+        "url": "https://www.dvidshub.net/news/579827/eodmu-8-strengthens-interoperability-with-allies-during-northern-challenge-2026"
+      },
+      {
+        "title": "U.S. European Command, Northern Challenge 2026 exercise report",
+        "url": "https://www.eucom.mil/pressrelease/44392/eodmu-8-strengthens-interoperability-with-allies-during-northern-challenge-2026"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The official account places the exercise from November 9 through 20."
+    ],
+    "summary": "U.S. Navy explosive ordnance disposal personnel trained with allied teams during a multinational exercise hosted by Iceland."
+  },
+  {
+    "id": "nov2026-12-somalia-airstrike-leego",
+    "title": "U.S. airstrike near Leego — November 12, 2026",
+    "startDate": "2026-11-12",
+    "endDate": null,
+    "category": "air",
+    "conflict": "American operations in Somalia",
+    "location": "Leego, Somalia",
+    "branches": [
+      "U.S. forces"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Africa Command, 2026 strike register, November rows",
+        "url": "https://www.africom.mil/what-we-do/strikes"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The November date and locality follow AFRICOM’s strike register. Target affiliation is the command’s account. The public register does not identify personnel, aircraft or casualty outcomes."
+    ],
+    "summary": "AFRICOM recorded a U.S. airstrike targeting al-Shabaab near Leego."
+  },
+  {
+    "id": "nov2026-13-somalia-airstrike-leego",
+    "title": "U.S. airstrike near Leego — November 13, 2026",
+    "startDate": "2026-11-13",
+    "endDate": null,
+    "category": "air",
+    "conflict": "American operations in Somalia",
+    "location": "Leego, Somalia",
+    "branches": [
+      "U.S. forces"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Africa Command, 2026 strike register, November rows",
+        "url": "https://www.africom.mil/what-we-do/strikes"
+      },
+      {
+        "title": "U.S. Africa Command, November 13–15 Somalia strikes, issued November 16",
+        "url": "https://www.africom.mil/pressrelease/37113/us-forces-conduct-strikes-targeting-al-shabaab"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The November date and locality follow AFRICOM’s strike register. Target affiliation is the command’s account. The public register does not identify personnel, aircraft or casualty outcomes."
+    ],
+    "summary": "AFRICOM recorded a U.S. airstrike targeting al-Shabaab near Leego."
+  },
+  {
+    "id": "nov2026-13-spruance-returns-from-combat-deployment",
+    "title": "USS Spruance returns from its combat deployment",
+    "startDate": "2026-11-13",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "U.S.–Iran conflict",
+    "location": "San Diego, California",
+    "branches": [
+      "U.S. Navy"
+    ],
+    "sources": [
+      {
+        "title": "U.S. 3rd Fleet through DVIDS, USS Spruance arrival on November 13",
+        "url": "https://www.dvidshub.net/news/579238/uss-spruance-returns-san-diego-following-historic-12-month-combat-deployment"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The Navy article’s body and arrival photograph place the return on November 13. The story metadata is dated November 12."
+    ],
+    "summary": "USS Spruance returned to San Diego after a 12-month deployment that included combat operations in the Middle East."
+  },
+  {
+    "id": "nov2026-14-somalia-airstrike-leego",
+    "title": "U.S. airstrike near Leego — November 14, 2026",
+    "startDate": "2026-11-14",
+    "endDate": null,
+    "category": "air",
+    "conflict": "American operations in Somalia",
+    "location": "Leego, Somalia",
+    "branches": [
+      "U.S. forces"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Africa Command, 2026 strike register, November rows",
+        "url": "https://www.africom.mil/what-we-do/strikes"
+      },
+      {
+        "title": "U.S. Africa Command, November 13–15 Somalia strikes, issued November 16",
+        "url": "https://www.africom.mil/pressrelease/37113/us-forces-conduct-strikes-targeting-al-shabaab"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The November date and locality follow AFRICOM’s strike register. Target affiliation is the command’s account. The public register does not identify personnel, aircraft or casualty outcomes."
+    ],
+    "summary": "AFRICOM recorded a U.S. airstrike targeting al-Shabaab near Leego."
+  },
+  {
+    "id": "nov2026-14-somalia-airstrike-yora-lafagari",
+    "title": "U.S. airstrike near Yora Lafagari — November 14, 2026",
+    "startDate": "2026-11-14",
+    "endDate": null,
+    "category": "air",
+    "conflict": "American operations in Somalia",
+    "location": "Yora Lafagari, Somalia",
+    "branches": [
+      "U.S. forces"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Africa Command, 2026 strike register, November rows",
+        "url": "https://www.africom.mil/what-we-do/strikes"
+      },
+      {
+        "title": "U.S. Africa Command, November 13–15 Somalia strikes, issued November 16",
+        "url": "https://www.africom.mil/pressrelease/37113/us-forces-conduct-strikes-targeting-al-shabaab"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The November date and locality follow AFRICOM’s strike register. Target affiliation is the command’s account. The public register does not identify personnel, aircraft or casualty outcomes."
+    ],
+    "summary": "AFRICOM recorded a U.S. airstrike targeting al-Shabaab near Yora Lafagari."
+  },
+  {
+    "id": "nov2026-14-mohawk-first-november-pacific-viper-interdiction",
+    "title": "Coast Guard Cutter Mohawk intercepts a vessel on November 14",
+    "startDate": "2026-11-14",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "Operation Pacific Viper",
+    "location": "Eastern Pacific Ocean",
+    "branches": [
+      "U.S. Coast Guard"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Coast Guard, November 20 statement on the November 14 and 16 Mohawk interdictions",
+        "url": "https://teapawt.org/USCG/status/2123803177598210405"
+      },
+      {
+        "title": "U.S. Coast Guard, original November 20 statement",
+        "url": "https://x.com/USCG/status/2123803177598210405"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The command’s November 20 statement dates this separately from the November 16 interdiction."
+    ],
+    "summary": "The Coast Guard reported that Mohawk interdicted a suspected drug-smuggling vessel and recovered more than 4,600 pounds of cocaine."
+  },
+  {
+    "id": "nov2026-15-somalia-airstrike-jamaame",
+    "title": "U.S. airstrike near Jamaame — November 15, 2026",
+    "startDate": "2026-11-15",
+    "endDate": null,
+    "category": "air",
+    "conflict": "American operations in Somalia",
+    "location": "Jamaame, Somalia",
+    "branches": [
+      "U.S. forces"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Africa Command, 2026 strike register, November rows",
+        "url": "https://www.africom.mil/what-we-do/strikes"
+      },
+      {
+        "title": "U.S. Africa Command, November 13–15 Somalia strikes, issued November 16",
+        "url": "https://www.africom.mil/pressrelease/37113/us-forces-conduct-strikes-targeting-al-shabaab"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The November date and locality follow AFRICOM’s strike register. Target affiliation is the command’s account. The public register does not identify personnel, aircraft or casualty outcomes."
+    ],
+    "summary": "AFRICOM recorded a U.S. airstrike targeting al-Shabaab near Jamaame."
+  },
+  {
+    "id": "nov2026-15-somalia-airstrike-mogadishu-northwest",
+    "title": "U.S. airstrike northwest of Mogadishu — November 15, 2026",
+    "startDate": "2026-11-15",
+    "endDate": null,
+    "category": "air",
+    "conflict": "American operations in Somalia",
+    "location": "Northwest of Mogadishu, Somalia",
+    "branches": [
+      "U.S. forces"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Africa Command, 2026 strike register, November rows",
+        "url": "https://www.africom.mil/what-we-do/strikes"
+      },
+      {
+        "title": "U.S. Africa Command, November 13–15 Somalia strikes, issued November 16",
+        "url": "https://www.africom.mil/pressrelease/37113/us-forces-conduct-strikes-targeting-al-shabaab"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The November date and locality follow AFRICOM’s strike register. Target affiliation is the command’s account. The public register does not identify personnel, aircraft or casualty outcomes."
+    ],
+    "summary": "AFRICOM recorded a U.S. airstrike targeting al-Shabaab northwest of Mogadishu."
+  },
+  {
+    "id": "nov2026-15-renewed-iranian-drone-attack-toward-us-used-facility-in-bahrain",
+    "title": "Iranian drone attack reported against a U.S.-used facility in Bahrain",
+    "startDate": "2026-11-15",
+    "endDate": null,
+    "category": "air",
+    "conflict": "U.S.–Iran conflict",
+    "location": "Bahrain",
+    "branches": [
+      "Bahrain Defence Force",
+      "U.S. forces"
+    ],
+    "sources": [
+      {
+        "title": "Associated Press, November 17 Bahrain drone attack and subsequent U.S. strike",
+        "url": "https://apnews.com/article/iran-trump-israel-bahrain-attacks-582e0b5d51be06f0ed630fac24f39b72"
+      },
+      {
+        "title": "Associated Press through The Journal, Kuwaiti and Bahraini air defense announcements, November 18",
+        "url": "https://www.the-journal.com/articles/associated-press/iran-widens-gulf-attacks-firing-on-a-us-air-base-in-kuwait-and-at-targets-in-bahrain/"
+      },
+      {
+        "title": "ISS Global, November 16 brief comparing the November 13 and 15 Bahrain incidents",
+        "url": "https://www.issglobal.co.uk/assets/osint-reports/ISS-Global-Bahrain-Aerial-Attacks-Insight-2026-11-16-en-GB.pdf#page=1"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The site attribution follows reporting on Iran’s account. Public reports have differing details about damage and identify Bahraini air defenses. U.S. interception participation remains unconfirmed."
+    ],
+    "summary": "Bahrain reported renewed Iranian aerial attacks. The Associated Press reported that the Sunday attack was directed at a radar at a base used by U.S. forces."
+  },
+  {
+    "id": "nov2026-15-jpmrc-27-01-culminates",
+    "title": "25th Infantry Division completes the final phase of JPMRC 27-01",
+    "startDate": "2026-11-15",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "Multinational military exercises",
+    "location": "Hawai‘i and the Pacific training region",
+    "branches": [
+      "U.S. Army"
+    ],
+    "sources": [
+      {
+        "title": "25th Infantry Division through DVIDS, November 15 culmination of JPMRC Rotation 27-01",
+        "url": "https://www.dvidshub.net/news/579772/grit-tech-and-light-fighter-jpmrc-27-01"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The 25th Infantry Division’s report dates the culminating phase to November 15."
+    ],
+    "summary": "U.S. Army and partner personnel completed the culminating phase of the Joint Pacific Multinational Readiness Center rotation."
+  },
+  {
+    "id": "nov2026-16-mohawk-second-november-pacific-viper-interdiction",
+    "title": "Coast Guard Cutter Mohawk intercepts a second vessel on November 16",
+    "startDate": "2026-11-16",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "Operation Pacific Viper",
+    "location": "Eastern Pacific Ocean",
+    "branches": [
+      "U.S. Coast Guard"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Coast Guard, November 20 statement on the November 14 and 16 Mohawk interdictions",
+        "url": "https://teapawt.org/USCG/status/2123803177598210405"
+      },
+      {
+        "title": "U.S. Coast Guard, original November 20 statement",
+        "url": "https://x.com/USCG/status/2123803177598210405"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The command’s November 20 statement identifies this as a second action and gives a combined detention count for both cases."
+    ],
+    "summary": "The Coast Guard reported that Mohawk stopped a second suspected drug-smuggling vessel and recovered nearly 2,800 pounds of cocaine."
+  },
+  {
+    "id": "nov2026-16-theodore-roosevelt-middle-east-operations-announced",
+    "title": "CENTCOM confirms USS Theodore Roosevelt operating in the Middle East",
+    "startDate": "2026-11-16",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "U.S.–Iran conflict",
+    "location": "U.S. Central Command area",
+    "branches": [
+      "U.S. Navy"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Central Command, November announcement on USS Theodore Roosevelt",
+        "url": "https://x.com/CENTCOM/status/2122736347332911582"
+      },
+      {
+        "title": "Air & Space Forces Magazine, November 17 reporting based on a U.S. military official and command statements",
+        "url": "https://www.airandspaceforces.com/us-fighters-strike-iranian-missile-site/"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "November 16 is the public confirmation date. The announcement gives theater-level participation and the exact arrival date was unreported."
+    ],
+    "summary": "CENTCOM announced that USS Theodore Roosevelt and its carrier air wing were operating in the Middle East."
+  },
+  {
+    "id": "nov2026-17-somalia-airstrike-yaaq-shiniile",
+    "title": "U.S. airstrike near Yaaq Shiniile — November 17, 2026",
+    "startDate": "2026-11-17",
+    "endDate": null,
+    "category": "air",
+    "conflict": "American operations in Somalia",
+    "location": "Yaaq Shiniile, Somalia",
+    "branches": [
+      "U.S. forces"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Africa Command, 2026 strike register, November rows",
+        "url": "https://www.africom.mil/what-we-do/strikes"
+      },
+      {
+        "title": "U.S. Africa Command, November 17 Somalia strike activity",
+        "url": "https://www.africom.mil/pressrelease/37175/us-forces-conduct-strikes-targeting-al-shabaab"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The November date and locality follow AFRICOM’s strike register. Target affiliation is the command’s account. The public register does not identify personnel, aircraft or casualty outcomes."
+    ],
+    "summary": "AFRICOM recorded a U.S. airstrike targeting al-Shabaab near Yaaq Shiniile."
+  },
+  {
+    "id": "nov2026-17-renewed-iranian-drone-interceptions-toward-bahrain",
+    "title": "Iranian drones intercepted during renewed attack toward Bahrain",
+    "startDate": "2026-11-17",
+    "endDate": null,
+    "category": "air",
+    "conflict": "U.S.–Iran conflict",
+    "location": "Bahrain",
+    "branches": [
+      "U.S. forces",
+      "Bahrain Defence Force"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Central Command, statement on drones intercepted on November 17",
+        "url": "https://x.com/CENTCOM/status/2122656792358289747"
+      },
+      {
+        "title": "Associated Press, November 17 Bahrain drone attack and subsequent U.S. strike",
+        "url": "https://apnews.com/article/iran-trump-israel-bahrain-attacks-582e0b5d51be06f0ed630fac24f39b72"
+      },
+      {
+        "title": "Air & Space Forces Magazine, November 17 reporting based on a U.S. military official and command statements",
+        "url": "https://www.airandspaceforces.com/us-fighters-strike-iranian-missile-site/"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The two governments described the incident. The available statements do not assign each interception to a specific force."
+    ],
+    "summary": "CENTCOM reported that multiple Iranian drones headed toward Bahrain were intercepted without injury to U.S. personnel or damage to U.S. equipment. Bahrain also reported interceptions."
+  },
+  {
+    "id": "nov2026-17-us-strike-iranian-missile-site-qeshm",
+    "title": "U.S. strike on an Iranian missile launch site on Qeshm Island",
+    "startDate": "2026-11-17",
+    "endDate": null,
+    "category": "air",
+    "conflict": "U.S.–Iran conflict",
+    "location": "Qeshm Island, Iran",
+    "branches": [
+      "U.S. forces"
+    ],
+    "sources": [
+      {
+        "title": "Air & Space Forces Magazine, November 17 reporting based on a U.S. military official and command statements",
+        "url": "https://www.airandspaceforces.com/us-fighters-strike-iranian-missile-site/"
+      },
+      {
+        "title": "Associated Press, November 17 Bahrain drone attack and subsequent U.S. strike",
+        "url": "https://apnews.com/article/iran-trump-israel-bahrain-attacks-582e0b5d51be06f0ed630fac24f39b72"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "Multiple reports quote U.S. officials. The accounts identify a separate strike from the November 2 and November 6 actions."
+    ],
+    "summary": "A U.S. official said American aircraft struck an Iranian Revolutionary Guard missile site after the November 17 attack toward Bahrain."
+  },
+  {
+    "id": "nov2026-18-iranian-drone-attack-directed-at-us-used-base-in-kuwait",
+    "title": "Iranian drones target an air base used by U.S. forces in Kuwait",
+    "startDate": "2026-11-18",
+    "endDate": null,
+    "category": "air",
+    "conflict": "U.S.–Iran conflict",
+    "location": "Kuwait",
+    "branches": [
+      "Kuwaiti armed forces",
+      "U.S. forces"
+    ],
+    "sources": [
+      {
+        "title": "Associated Press through The Journal, Kuwaiti and Bahraini air defense announcements, November 18",
+        "url": "https://www.the-journal.com/articles/associated-press/iran-widens-gulf-attacks-firing-on-a-us-air-base-in-kuwait-and-at-targets-in-bahrain/"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "Iran’s target claim and Kuwait’s reported interceptions are attributed separately. U.S. participation in the interceptions and damage at the base were unconfirmed."
+    ],
+    "summary": "Iran said it aimed drones at an air base used by U.S. forces. Kuwait’s military reported intercepting hostile drones that morning."
+  },
+  {
+    "id": "nov2026-19-somalia-airstrike-leego",
+    "title": "U.S. airstrike near Leego — November 19, 2026",
+    "startDate": "2026-11-19",
+    "endDate": null,
+    "category": "air",
+    "conflict": "American operations in Somalia",
+    "location": "Leego, Somalia",
+    "branches": [
+      "U.S. forces"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Africa Command, 2026 strike register, November rows",
+        "url": "https://www.africom.mil/what-we-do/strikes"
+      },
+      {
+        "title": "U.S. Africa Command, November 19–23 Somalia strikes, issued November 27",
+        "url": "https://www.africom.mil/pressrelease/37194/us-forces-conduct-strikes-targeting-al-shabaab"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The November date and locality follow AFRICOM’s strike register. Target affiliation is the command’s account. The public register does not identify personnel, aircraft or casualty outcomes. The register identifies separate Leego actions on November 19 and 21."
+    ],
+    "summary": "AFRICOM recorded a U.S. airstrike targeting al-Shabaab near Leego."
+  },
+  {
+    "id": "nov2026-19-marvin-perrett-commissioning",
+    "title": "Coast Guard commissions USCGC Marvin Perrett",
+    "startDate": "2026-11-19",
+    "endDate": null,
+    "category": "development",
+    "conflict": "Coast Guard fleet development",
+    "location": "New Orleans, Louisiana",
+    "branches": [
+      "U.S. Coast Guard"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Coast Guard through DVIDS, November 19 Marvin Perrett commissioning ceremony",
+        "url": "https://www.dvidshub.net/video/1030610/coast-guard-cutter-marvin-perrett-commissioning-ceremony"
+      },
+      {
+        "title": "Bollinger Shipyards, Marvin Perrett commissioning and hull identification",
+        "url": "https://www.bollingershipyards.com/news/bollinger-shipyards-celebrates-commissioning-of-uscgc-marvin-perrett-wpc-1164/"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "Builder and acquisition records identify the hull as WPC-1164. One caption lists a different hull number."
+    ],
+    "summary": "The Coast Guard commissioned the Sentinel-class fast response cutter named for a World War II Coast Guardsman."
+  },
+  {
+    "id": "nov2026-19-26th-meu-completes-urban-training",
+    "title": "26th Marine Expeditionary Unit completes its November training exercise",
+    "startDate": "2026-11-19",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "U.S. military exercises",
+    "location": "Fort Stewart, Georgia",
+    "branches": [
+      "U.S. Marine Corps",
+      "U.S. Navy",
+      "U.S. Army"
+    ],
+    "sources": [
+      {
+        "title": "26th Marine Expeditionary Unit through DVIDS, November 19 exercise completion",
+        "url": "https://www.dvidshub.net/news/580225/26th-marine-expeditionary-unit-completes-realistic-urban-training-ahead-deployment"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "November 19 is the completion date stated by the Marine Corps."
+    ],
+    "summary": "The 26th Marine Expeditionary Unit completed a scheduled training exercise involving its ground, aviation and logistics elements and joint partners."
+  },
+  {
+    "id": "nov2026-20-somalia-airstrike-jamaame",
+    "title": "U.S. airstrike near Jamaame — November 20, 2026",
+    "startDate": "2026-11-20",
+    "endDate": null,
+    "category": "air",
+    "conflict": "American operations in Somalia",
+    "location": "Jamaame, Somalia",
+    "branches": [
+      "U.S. forces"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Africa Command, 2026 strike register, November rows",
+        "url": "https://www.africom.mil/what-we-do/strikes"
+      },
+      {
+        "title": "U.S. Africa Command, November 19–23 Somalia strikes, issued November 27",
+        "url": "https://www.africom.mil/pressrelease/37194/us-forces-conduct-strikes-targeting-al-shabaab"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The November date and locality follow AFRICOM’s strike register. Target affiliation is the command’s account. The public register does not identify personnel, aircraft or casualty outcomes."
+    ],
+    "summary": "AFRICOM recorded a U.S. airstrike targeting al-Shabaab near Jamaame."
+  },
+  {
+    "id": "nov2026-20-florida-guard-protects-sanford-hospital",
+    "title": "Florida National Guard helps protect a Sanford hospital from flooding",
+    "startDate": "2026-11-20",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "Domestic disaster response",
+    "location": "Sanford, Florida",
+    "branches": [
+      "Florida Army National Guard"
+    ],
+    "sources": [
+      {
+        "title": "Florida National Guard through DVIDS, protection of Sanford hospital during flooding",
+        "url": "https://www.dvidshub.net/news/580015/florida-national-guard-soldiers-help-protect-sanford-hospital-flooding"
+      },
+      {
+        "title": "FEMA, November 21 daily briefing on the Southeast floods",
+        "url": "https://content.govdelivery.com/attachments/USDHSFEMA/2026/11/21/file_attachments/3867212/FEMA%20Daily%20Ops%20Briefing%2011-21-2026.pdf#page=3"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The Guard’s photographs record the work on November 20."
+    ],
+    "summary": "Florida National Guard soldiers built a temporary flood barrier alongside community partners as rising water threatened a hospital."
+  },
+  {
+    "id": "nov2026-20-us-air-force-delivers-equipment-to-nigeria",
+    "title": "U.S. Air Force delivers equipment to the Nigerian Air Force",
+    "startDate": "2026-11-20",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "U.S.–Nigeria security cooperation",
+    "location": "Nigeria",
+    "branches": [
+      "U.S. Air Force"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Africa Command through DVIDS, November 20 Nigerian Air Force equipment delivery",
+        "url": "https://www.dvidshub.net/image/10118841/us-delivers-equipment-nigerian-air-force"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "AFRICOM’s November 20 photograph documents the delivery. It records security assistance and does not describe a U.S. combat action."
+    ],
+    "summary": "A U.S. Air Force transport delivered equipment associated with a foreign military sale supporting Nigerian-led counterterrorism efforts."
+  },
+  {
+    "id": "nov2026-21-somalia-airstrike-leego",
+    "title": "U.S. airstrike near Leego — November 21, 2026",
+    "startDate": "2026-11-21",
+    "endDate": null,
+    "category": "air",
+    "conflict": "American operations in Somalia",
+    "location": "Leego, Somalia",
+    "branches": [
+      "U.S. forces"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Africa Command, 2026 strike register, November rows",
+        "url": "https://www.africom.mil/what-we-do/strikes"
+      },
+      {
+        "title": "U.S. Africa Command, November 19–23 Somalia strikes, issued November 27",
+        "url": "https://www.africom.mil/pressrelease/37194/us-forces-conduct-strikes-targeting-al-shabaab"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The November date and locality follow AFRICOM’s strike register. Target affiliation is the command’s account. The public register does not identify personnel, aircraft or casualty outcomes. The register identifies separate Leego actions on November 19 and 21."
+    ],
+    "summary": "AFRICOM recorded a U.S. airstrike targeting al-Shabaab near Leego."
+  },
+  {
+    "id": "nov2026-22-somalia-airstrike-jimcada-dheen",
+    "title": "U.S. airstrike near Jimcada Dheen — November 22, 2026",
+    "startDate": "2026-11-22",
+    "endDate": null,
+    "category": "air",
+    "conflict": "American operations in Somalia",
+    "location": "Jimcada Dheen, Somalia",
+    "branches": [
+      "U.S. forces"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Africa Command, 2026 strike register, November rows",
+        "url": "https://www.africom.mil/what-we-do/strikes"
+      },
+      {
+        "title": "U.S. Africa Command, November 19–23 Somalia strikes, issued November 27",
+        "url": "https://www.africom.mil/pressrelease/37194/us-forces-conduct-strikes-targeting-al-shabaab"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The November date and locality follow AFRICOM’s strike register. Target affiliation is the command’s account. The public register does not identify personnel, aircraft or casualty outcomes."
+    ],
+    "summary": "AFRICOM recorded a U.S. airstrike targeting al-Shabaab near Jimcada Dheen."
+  },
+  {
+    "id": "nov2026-22-florida-guard-evacuates-cocoa-residents",
+    "title": "Florida National Guard helps evacuate residents in Cocoa",
+    "startDate": "2026-11-22",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "Domestic disaster response",
+    "location": "Cocoa, Florida",
+    "branches": [
+      "Florida Army National Guard"
+    ],
+    "sources": [
+      {
+        "title": "Florida National Guard through DVIDS, November 22 Cocoa evacuations",
+        "url": "https://www.dvidshub.net/video/1030663/florida-army-national-guard-helps-flooded-neighborhoods"
+      },
+      {
+        "title": "Reuters Connect, November 22 documentation of Florida National Guard flood rescues",
+        "url": "https://www.reutersconnect.com/item/us-national-guard-carries-out-rescues-as-severe-flooding-hits-florida/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XU0hCQzEyMDkwOTc"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The Guard’s November 22 caption identifies the date and the participating military police company."
+    ],
+    "summary": "Florida Army National Guard soldiers and Brevard County responders helped evacuate stranded residents, retrieve medication and assist families in flooded neighborhoods."
+  },
+  {
+    "id": "nov2026-23-somalia-airstrike-araara",
+    "title": "U.S. airstrike near Araara — November 23, 2026",
+    "startDate": "2026-11-23",
+    "endDate": null,
+    "category": "air",
+    "conflict": "American operations in Somalia",
+    "location": "Araara, Somalia",
+    "branches": [
+      "U.S. forces"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Africa Command, 2026 strike register, November rows",
+        "url": "https://www.africom.mil/what-we-do/strikes"
+      },
+      {
+        "title": "U.S. Africa Command, November 19–23 Somalia strikes, issued November 27",
+        "url": "https://www.africom.mil/pressrelease/37194/us-forces-conduct-strikes-targeting-al-shabaab"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The November date and locality follow AFRICOM’s strike register. Target affiliation is the command’s account. The public register does not identify personnel, aircraft or casualty outcomes."
+    ],
+    "summary": "AFRICOM recorded a U.S. airstrike targeting al-Shabaab near Araara."
+  },
+  {
+    "id": "nov2026-24-harriet-lane-supports-vanuatu-fisheries-boardings",
+    "title": "Coast Guard Cutter Harriet Lane supports Vanuatu fisheries boardings",
+    "startDate": "2026-11-24",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "Pacific maritime law enforcement",
+    "location": "Vanuatu waters",
+    "branches": [
+      "U.S. Coast Guard",
+      "Vanuatu Police Force"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Coast Guard Oceania through DVIDS, Vanuatu maritime law-enforcement boardings",
+        "url": "https://www.dvidshub.net/image/10117583/coast-guard-cutter-harriet-lane-wmec-903-crew-conducts-boardings-with-vanuatu-law-enforcement-personnel"
+      },
+      {
+        "title": "Vanuatu Broadcasting and Television Corporation via PACNEWS, Harriet Lane joint patrol",
+        "url": "https://islandsbusiness.com/pacnews/pacnews-two-25-november-2026/"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The U.S. Coast Guard caption gives November 24 for the documented operation. Its date field is November 25."
+    ],
+    "summary": "Vanuatu police led fisheries boardings with U.S. Coast Guard personnel during a joint maritime patrol."
+  },
+  {
+    "id": "nov2026-25-iowa-ammunition-plant-controlled-disposal",
+    "title": "Army completes a controlled disposal operation at the Iowa ammunition plant",
+    "startDate": "2026-11-25",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "Domestic military support and safety",
+    "location": "Middletown, Iowa",
+    "branches": [
+      "U.S. Army"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Army Sustainment Command, November 25 Iowa Ammunition Plant statement",
+        "url": "https://www.army.mil/article/297089"
+      },
+      {
+        "title": "Associated Press, reporting and dated photographs from the November 25 Iowa disposal operation",
+        "url": "https://apnews.com/article/cde35b4969d6f4f68187fa21aa2243a6"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The Army’s statement and the dated Associated Press photographs distinguish the completed operation from earlier scheduled dates."
+    ],
+    "summary": "U.S. Army personnel carried out a controlled disposal of degraded explosive material at the Iowa Army Ammunition Plant. Environmental personnel collected samples after the operation."
+  },
+  {
+    "id": "nov2026-26-army-helicopter-rescues-hiker-near-emory-peak",
+    "title": "Army helicopter crew rescues a hiker near Emory Peak",
+    "startDate": "2026-11-26",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "Domestic military rescue operations",
+    "location": "Big Bend National Park, Texas",
+    "branches": [
+      "U.S. Army"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Army through DVIDS, Thanksgiving Day helicopter rescue at Emory Peak",
+        "url": "https://www.dvidshub.net/news/580358/army-helicopter-crew-rescues-stranded-hiker-near-emory-peak-thanksgiving-day"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The Army’s report dates the rescue to November 26."
+    ],
+    "summary": "A U.S. Army helicopter crew rescued a stranded hiker near Emory Peak on Thanksgiving Day."
+  },
+  {
+    "id": "nov2026-26-pacific-archer-disabled-in-gulf-of-oman",
+    "title": "U.S. aircraft disables commercial vessel Pacific Archer",
+    "startDate": "2026-11-26",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "U.S.–Iran conflict",
+    "location": "Gulf of Oman",
+    "branches": [
+      "U.S. forces"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Central Command through DVIDS, November 26 action against Pacific Archer, issued November 27",
+        "url": "https://www.dvidshub.net/news/580348/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran"
+      },
+      {
+        "title": "Associated Press, November 27 reporting on Pacific Archer",
+        "url": "https://apnews.com/article/800620518a351282f098faa9381b3375"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "iran-naval-blockade-resumption-2026",
+    "aliases": [],
+    "researchNotes": [
+      "The release was issued November 27 and explicitly dates the action to November 26. The reasons for the strike and the crew outcome follow the command’s account."
+    ],
+    "summary": "CENTCOM reported disabling the commercial vessel Pacific Archer during enforcement of the naval blockade. The command said the civilian crew was unharmed."
+  },
+  {
+    "id": "nov2026-29-somalia-airstrike-ceel-bashir",
+    "title": "U.S. airstrike near Ceel Bashir — November 29, 2026",
+    "startDate": "2026-11-29",
+    "endDate": null,
+    "category": "air",
+    "conflict": "American operations in Somalia",
+    "location": "Ceel Bashir, Somalia",
+    "branches": [
+      "U.S. forces"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Africa Command, 2026 strike register, November rows",
+        "url": "https://www.africom.mil/what-we-do/strikes"
+      },
+      {
+        "title": "U.S. Africa Command, November 29 Ceel Bashir strike, issued December 1",
+        "url": "https://www.africom.mil/pressrelease/37209/us-forces-conduct-strike-targeting-al-shabaab"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The November date and locality follow AFRICOM’s strike register. Target affiliation is the command’s account. The public register does not identify personnel, aircraft or casualty outcomes. The statement was released December 1."
+    ],
+    "summary": "AFRICOM recorded a U.S. airstrike targeting al-Shabaab near Ceel Bashir."
+  },
+  {
+    "id": "nov2026-29-centcom-strikes-iranian-vessel-in-strait-of-hormuz",
+    "title": "CENTCOM reports a strike on an Iranian vessel in the Strait of Hormuz",
+    "startDate": "2026-11-29",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "U.S.–Iran conflict",
+    "location": "Strait of Hormuz",
+    "branches": [
+      "U.S. forces"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Central Command through DVIDS, November 29 Strait of Hormuz vessel strike",
+        "url": "https://www.dvidshub.net/news/printable/580363"
+      },
+      {
+        "title": "U.S. Central Command, November 29 release reproduced by Forth",
+        "url": "https://www.forth.news/lists/centcom/ChYJXombB5dFMtsgjk9SA"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The vessel’s type and mission are attributed to CENTCOM. The release does not independently establish either claim."
+    ],
+    "summary": "CENTCOM said American forces destroyed an Iranian vessel it identified as an unmanned craft engaged in an attempted mine-laying operation."
+  },
+  {
+    "id": "nov2026-30-western-hemisphere-task-force-caribbean-strike",
+    "title": "Joint Task Force Western Hemisphere strikes a vessel in the Caribbean",
+    "startDate": "2026-11-30",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "Operation Southern Spear",
+    "location": "Caribbean Sea",
+    "branches": [
+      "U.S. forces"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Southern Command through DVIDS, November 30 Caribbean strike caption",
+        "url": "https://www.dvidshub.net/video/1031361/lethal-kinetic-strike-november-30-2026"
+      },
+      {
+        "title": "Associated Press, November 30 Caribbean strike and uncertainty over those killed",
+        "url": "https://apnews.com/article/5cf921063b8ed2273810e115c97bbae1"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "operation-southern-spear-2025",
+    "aliases": [],
+    "researchNotes": [
+      "The command alleged drug trafficking. The public sources did not independently establish the identities or activities of those killed."
+    ],
+    "summary": "U.S. Southern Command said Joint Task Force Western Hemisphere struck a vessel on November 30 and reported six people killed."
+  },
+  {
+    "id": "nov2026-30-exercise-sama-sama-opens",
+    "title": "U.S. and partner forces open Exercise Sama Sama 2026",
+    "startDate": "2026-11-30",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "Multinational military exercises",
+    "location": "Subic Bay, Philippines",
+    "branches": [
+      "U.S. Navy",
+      "U.S. Coast Guard",
+      "U.S. Marine Corps"
+    ],
+    "sources": [
+      {
+        "title": "U.S. Navy through DVIDS, November 30 opening of Exercise Sama Sama 2026",
+        "url": "https://www.dvidshub.net/news/580366/philippine-us-allied-and-partner-forces-join-together-exercise-sama-sama-2026"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "November 30 marks the documented opening."
+    ],
+    "summary": "U.S. Navy, Coast Guard and Marine Corps personnel joined the Philippines, Japan, Canada and the United Kingdom to open a maritime exercise."
   }
 ]

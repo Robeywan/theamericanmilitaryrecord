@@ -1,6 +1,6 @@
 {
   "title": "The American Military Record — Source Discovery",
-  "asOf": "2026-11-26",
+  "asOf": "2026-12-02",
   "scopeStart": 1775,
   "scopeEnd": 2026,
   "coverageStatus": "Incomplete discovery pass. Sources located do not imply that every engagement has been identified or every field verified.",
@@ -21917,7 +21917,7 @@
     {
       "year": 2026,
       "stage": "inventory-first",
-      "summary": "200 provisional directory records are indexed for 2026, including 15 development milestones. The fourth 2000–2026 gap review completed through November 13, 2026 located 4 additional records appearing in this year. Campaigns and components can overlap; this is not a distinct-battle count, and coverage remains incomplete.",
+      "summary": "239 provisional directory records are indexed for 2026, including 16 development milestones. The November 1–30 review added 39 sourced records on the Somalia airstrikes, reported actions in the Gulf and Caribbean, Coast Guard activity, disaster response, and military exercises and milestones.",
       "sources": [
         {
           "title": "AFRICOM — Golis Mountains airstrike statement, 01/01, 2026",
@@ -22206,6 +22206,66 @@
           "kind": "engagement",
           "note": "Gap-review source for Reported U.S. defense of a Saildrone in September. Consult the record for actual action dates, U.S. participation, attribution and source-access limits; this is an initial research reference.",
           "checkedOn": "2026-11-13"
+        },
+        {
+          "title": "U.S. Africa Command, 2026 strike register, November rows",
+          "url": "https://www.africom.mil/what-we-do/strikes",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "U.S. Africa Command, November 29 Ceel Bashir strike, issued December 1",
+          "url": "https://www.africom.mil/pressrelease/37209/us-forces-conduct-strike-targeting-al-shabaab",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "U.S. Central Command through DVIDS, November 7 cargo-vessel disabling release",
+          "url": "https://www.dvidshub.net/news/578872/us-forces-disable-cargo-vessel-attempting-violate-naval-blockade",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "U.S. Central Command through DVIDS, November 7 Task Force Iron Gate directive",
+          "url": "https://www.dvidshub.net/news/578868/centcom-launches-task-force-disrupt-iranian-ground-transit-routes-supporting-illegal-shipments",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "Associated Press, November 17 Bahrain drone attack and subsequent U.S. strike",
+          "url": "https://apnews.com/article/iran-trump-israel-bahrain-attacks-582e0b5d51be06f0ed630fac24f39b72",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "U.S. Central Command through DVIDS, November 26 action against Pacific Archer, issued November 27",
+          "url": "https://www.dvidshub.net/news/580348/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "U.S. Central Command through DVIDS, November 29 Strait of Hormuz vessel strike",
+          "url": "https://www.dvidshub.net/news/printable/580363",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "U.S. Southern Command through DVIDS, November 30 Caribbean strike caption",
+          "url": "https://www.dvidshub.net/video/1031361/lethal-kinetic-strike-november-30-2026",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "U.S. Coast Guard, November 20 statement on the November 14 and 16 Mohawk interdictions",
+          "url": "https://teapawt.org/USCG/status/2123803177598210405",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "Florida National Guard through DVIDS, protection of Sanford hospital during flooding",
+          "url": "https://www.dvidshub.net/news/580015/florida-national-guard-soldiers-help-protect-sanford-hospital-flooding",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "U.S. Coast Guard Oceania through DVIDS, Vanuatu maritime law-enforcement boardings",
+          "url": "https://www.dvidshub.net/image/10117583/coast-guard-cutter-harriet-lane-wmec-903-crew-conducts-boardings-with-vanuatu-law-enforcement-personnel",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "U.S. Navy through DVIDS, November 30 opening of Exercise Sama Sama 2026",
+          "url": "https://www.dvidshub.net/news/580366/philippine-us-allied-and-partner-forces-join-together-exercise-sama-sama-2026",
+          "checkedOn": "2026-12-02"
         }
       ],
       "gaps": [
@@ -22219,7 +22279,8 @@
         "The 2000–2026 review compared named actions, aliases and dates with the existing directory and inspected additional operational histories, command releases and other identified sources. Smaller contacts, classified or poorly documented operations, civilian effects and participant-specific accounts remain to be researched. A campaign or aggregate strike total does not establish every individual engagement.",
         "The second modern-period pass inspected further dated command releases, unit accounts and institutional histories. It adds documented episodes where found and retains unresolved date, locality and participation questions. This targeted pass does not establish complete incident coverage or independently validate every earlier entry.",
         "The third modern-period pass inspected further dated command releases, unit accounts and institutional histories. It adds documented episodes where found and retains unresolved date, locality and participation questions. This targeted pass does not establish complete incident coverage or independently validate every earlier entry.",
-        "The fourth modern-period pass inspected further dated command releases, unit accounts and institutional histories. It adds documented episodes where found and retains unresolved date, locality and participation questions. This targeted pass does not establish complete incident coverage or independently validate every earlier entry."
+        "The fourth modern-period pass inspected further dated command releases, unit accounts and institutional histories. It adds documented episodes where found and retains unresolved date, locality and participation questions. This targeted pass does not establish complete incident coverage or independently validate every earlier entry.",
+        "The November audit checked public reports available through December 2, 2026. Some operations are disclosed later. Separate notes identify uncertain strike circumstances, casualty outcomes, and attribution."
       ]
     }
   ],
@@ -53665,12 +53726,12 @@
     }
   ],
   "inventoryPass": {
-    "asOf": "2026-11-26",
+    "asOf": "2026-12-02",
     "scopeStart": 1775,
     "scopeEnd": 2026,
     "stage": "inventory-first",
     "policy": "List identifiable individual actions before detailed research. Published lists are discovery provenance, not independent verification. Preserve unknown dates, captures without confirmed fighting, campaigns versus component actions, and unresolved aliases.",
-    "newRecords": 16338,
+    "newRecords": 16377,
     "reviewedDateCorrections": [
       {
         "id": "burning-of-uss-philadelphia",
@@ -57901,6 +57962,39 @@
         ],
         "sourceUrl": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html",
         "note": "The Navy chronology uses September 18 for the carrier operation. The Air Forces chronology also documents the follow-up missions on September 19."
+      },
+      {
+        "id": "third-gap-bahrain-drone-interception-nov2026",
+        "asOf": "2026-12-02",
+        "fields": [
+          "summary",
+          "sources",
+          "researchNotes",
+          "startDate"
+        ],
+        "sourceUrl": "https://www.itv.com/news/2026-11-13/centcom-denies-irans-claim-of-striking-us-radar-in-bahrain-and-other-mideast-news",
+        "note": "The Associated Press dates the interception to Friday, November 13. The same-day command statement confirms the two interceptions. The reported radar damage remains disputed."
+      },
+      {
+        "id": "recent-2026-11-07-huda-disabling-strike",
+        "asOf": "2026-12-02",
+        "fields": [
+          "summary",
+          "sources",
+          "researchNotes"
+        ],
+        "sourceUrl": "https://www.dvidshub.net/news/578872/us-forces-disable-cargo-vessel-attempting-violate-naval-blockade",
+        "note": "CENTCOM’s DVIDS copy confirms the date, vessel name and reported disabling."
+      },
+      {
+        "id": "task-force-iron-gate-establishment-directive-2026",
+        "asOf": "2026-12-02",
+        "fields": [
+          "sources",
+          "researchNotes"
+        ],
+        "sourceUrl": "https://www.dvidshub.net/news/578868/centcom-launches-task-force-disrupt-iranian-ground-transit-routes-supporting-illegal-shipments",
+        "note": "CENTCOM’s November 7 DVIDS release confirms the organizational directive. Any later enforcement action would need its own dated record."
       }
     ],
     "inventorySources": [
@@ -90120,6 +90214,231 @@
         "title": "David Dexter, The New Guinea Offensives, From the Markham to the Ramu, PDF page 26",
         "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070187/document/5519513.PDF#page=26",
         "access": "Reviewed for September 1–30 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Coast Guard, Tahoma’s November 4 offload at Port Everglades",
+        "url": "https://www.news.uscg.mil/Press-Releases/Article/4641480/coast-guard-offloads-over-27-million-in-cocaine-at-port-everglades/",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "Stars and Stripes, November 5 report quoting the Coast Guard release",
+        "url": "https://www.stripes.com/branches/coast_guard/2026-11-05/coast-guard-tahoma-27-million-cocaine-23373369.html",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "U.S. Southern Command, November 5 account of the two interdictions and documented offload",
+        "url": "https://www.teapawt.net/Southcom/status/2118349214216343871",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "31st Fighter Wing through DVIDS, dates and participating services for Checkered Flag 27-1",
+        "url": "https://www.dvidshub.net/news/printable/580044",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "U.S. Customs and Border Protection, November 17 release reproduced by Public Now",
+        "url": "https://ebs.publicnow.com/view/59F7828F8344D33E8405F5A6D79B26571AD26A3C",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "Patch, November 17 local report based on the Coast Guard’s statement",
+        "url": "https://patch.com/california/san-diego/coast-guard-apprehends-40-migrants-socal-coast",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "U.S. Navy through DVIDS, Northern Challenge 2026 in Iceland",
+        "url": "https://www.dvidshub.net/news/579827/eodmu-8-strengthens-interoperability-with-allies-during-northern-challenge-2026",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "U.S. European Command, Northern Challenge 2026 exercise report",
+        "url": "https://www.eucom.mil/pressrelease/44392/eodmu-8-strengthens-interoperability-with-allies-during-northern-challenge-2026",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "U.S. Africa Command, November 13–15 Somalia strikes, issued November 16",
+        "url": "https://www.africom.mil/pressrelease/37113/us-forces-conduct-strikes-targeting-al-shabaab",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "U.S. 3rd Fleet through DVIDS, USS Spruance arrival on November 13",
+        "url": "https://www.dvidshub.net/news/579238/uss-spruance-returns-san-diego-following-historic-12-month-combat-deployment",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "U.S. Coast Guard, November 20 statement on the November 14 and 16 Mohawk interdictions",
+        "url": "https://teapawt.org/USCG/status/2123803177598210405",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "U.S. Coast Guard, original November 20 statement",
+        "url": "https://x.com/USCG/status/2123803177598210405",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "Associated Press, November 17 Bahrain drone attack and subsequent U.S. strike",
+        "url": "https://apnews.com/article/iran-trump-israel-bahrain-attacks-582e0b5d51be06f0ed630fac24f39b72",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "Associated Press through The Journal, Kuwaiti and Bahraini air defense announcements, November 18",
+        "url": "https://www.the-journal.com/articles/associated-press/iran-widens-gulf-attacks-firing-on-a-us-air-base-in-kuwait-and-at-targets-in-bahrain/",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "ISS Global, November 16 brief comparing the November 13 and 15 Bahrain incidents",
+        "url": "https://www.issglobal.co.uk/assets/osint-reports/ISS-Global-Bahrain-Aerial-Attacks-Insight-2026-11-16-en-GB.pdf#page=1",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "25th Infantry Division through DVIDS, November 15 culmination of JPMRC Rotation 27-01",
+        "url": "https://www.dvidshub.net/news/579772/grit-tech-and-light-fighter-jpmrc-27-01",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "U.S. Central Command, November announcement on USS Theodore Roosevelt",
+        "url": "https://x.com/CENTCOM/status/2122736347332911582",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "Air & Space Forces Magazine, November 17 reporting based on a U.S. military official and command statements",
+        "url": "https://www.airandspaceforces.com/us-fighters-strike-iranian-missile-site/",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "U.S. Africa Command, November 17 Somalia strike activity",
+        "url": "https://www.africom.mil/pressrelease/37175/us-forces-conduct-strikes-targeting-al-shabaab",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "U.S. Central Command, statement on drones intercepted on November 17",
+        "url": "https://x.com/CENTCOM/status/2122656792358289747",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "U.S. Africa Command, November 19–23 Somalia strikes, issued November 27",
+        "url": "https://www.africom.mil/pressrelease/37194/us-forces-conduct-strikes-targeting-al-shabaab",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "U.S. Coast Guard through DVIDS, November 19 Marvin Perrett commissioning ceremony",
+        "url": "https://www.dvidshub.net/video/1030610/coast-guard-cutter-marvin-perrett-commissioning-ceremony",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "Bollinger Shipyards, Marvin Perrett commissioning and hull identification",
+        "url": "https://www.bollingershipyards.com/news/bollinger-shipyards-celebrates-commissioning-of-uscgc-marvin-perrett-wpc-1164/",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "26th Marine Expeditionary Unit through DVIDS, November 19 exercise completion",
+        "url": "https://www.dvidshub.net/news/580225/26th-marine-expeditionary-unit-completes-realistic-urban-training-ahead-deployment",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "Florida National Guard through DVIDS, protection of Sanford hospital during flooding",
+        "url": "https://www.dvidshub.net/news/580015/florida-national-guard-soldiers-help-protect-sanford-hospital-flooding",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "FEMA, November 21 daily briefing on the Southeast floods",
+        "url": "https://content.govdelivery.com/attachments/USDHSFEMA/2026/11/21/file_attachments/3867212/FEMA%20Daily%20Ops%20Briefing%2011-21-2026.pdf#page=3",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "U.S. Africa Command through DVIDS, November 20 Nigerian Air Force equipment delivery",
+        "url": "https://www.dvidshub.net/image/10118841/us-delivers-equipment-nigerian-air-force",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "Florida National Guard through DVIDS, November 22 Cocoa evacuations",
+        "url": "https://www.dvidshub.net/video/1030663/florida-army-national-guard-helps-flooded-neighborhoods",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "Reuters Connect, November 22 documentation of Florida National Guard flood rescues",
+        "url": "https://www.reutersconnect.com/item/us-national-guard-carries-out-rescues-as-severe-flooding-hits-florida/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XU0hCQzEyMDkwOTc",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "U.S. Coast Guard Oceania through DVIDS, Vanuatu maritime law-enforcement boardings",
+        "url": "https://www.dvidshub.net/image/10117583/coast-guard-cutter-harriet-lane-wmec-903-crew-conducts-boardings-with-vanuatu-law-enforcement-personnel",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "Vanuatu Broadcasting and Television Corporation via PACNEWS, Harriet Lane joint patrol",
+        "url": "https://islandsbusiness.com/pacnews/pacnews-two-25-november-2026/",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "U.S. Army Sustainment Command, November 25 Iowa Ammunition Plant statement",
+        "url": "https://www.army.mil/article/297089",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "Associated Press, reporting and dated photographs from the November 25 Iowa disposal operation",
+        "url": "https://apnews.com/article/cde35b4969d6f4f68187fa21aa2243a6",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "U.S. Army through DVIDS, Thanksgiving Day helicopter rescue at Emory Peak",
+        "url": "https://www.dvidshub.net/news/580358/army-helicopter-crew-rescues-stranded-hiker-near-emory-peak-thanksgiving-day",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "U.S. Central Command through DVIDS, November 26 action against Pacific Archer, issued November 27",
+        "url": "https://www.dvidshub.net/news/580348/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "Associated Press, November 27 reporting on Pacific Archer",
+        "url": "https://apnews.com/article/800620518a351282f098faa9381b3375",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "U.S. Africa Command, November 29 Ceel Bashir strike, issued December 1",
+        "url": "https://www.africom.mil/pressrelease/37209/us-forces-conduct-strike-targeting-al-shabaab",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "U.S. Central Command through DVIDS, November 29 Strait of Hormuz vessel strike",
+        "url": "https://www.dvidshub.net/news/printable/580363",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "U.S. Central Command, November 29 release reproduced by Forth",
+        "url": "https://www.forth.news/lists/centcom/ChYJXombB5dFMtsgjk9SA",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "U.S. Southern Command through DVIDS, November 30 Caribbean strike caption",
+        "url": "https://www.dvidshub.net/video/1031361/lethal-kinetic-strike-november-30-2026",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "Associated Press, November 30 Caribbean strike and uncertainty over those killed",
+        "url": "https://apnews.com/article/5cf921063b8ed2273810e115c97bbae1",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "U.S. Navy through DVIDS, November 30 opening of Exercise Sama Sama 2026",
+        "url": "https://www.dvidshub.net/news/580366/philippine-us-allied-and-partner-forces-join-together-exercise-sama-sama-2026",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "Associated Press reporting on the November 13 drone interception, republished by ITV",
+        "url": "https://www.itv.com/news/2026-11-13/centcom-denies-irans-claim-of-striking-us-radar-in-bahrain-and-other-mideast-news",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "U.S. Central Command through DVIDS, November 7 cargo-vessel disabling release",
+        "url": "https://www.dvidshub.net/news/578872/us-forces-disable-cargo-vessel-attempting-violate-naval-blockade",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "U.S. Central Command through DVIDS, November 7 Task Force Iron Gate directive",
+        "url": "https://www.dvidshub.net/news/578868/centcom-launches-task-force-disrupt-iranian-ground-transit-routes-supporting-illegal-shipments",
+        "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
       }
     ],
     "coverageNotes": [
@@ -90791,7 +91110,8 @@
       "The June 1–30 review added 250 sourced entries on June 1943, with the Japanese raids near the Russell Islands and Guadalcanal, the Viru approach, and the June landings around New Georgia and New Guinea.",
       "The July 1–31 review added 333 sourced records on July 1943, including Munda and Bairoko, Kula Gulf and Kolombangara, Papuan patrols, and the inland and coastal advances toward Salamaua.",
       "The August 1–31 review added 347 sourced entries on August 1943, including Munda, Baanga, Vella Gulf, the PT-109 rescue, the Vella Lavella supply convoys, and patrol actions around Salamaua.",
-      "The September 1–30 review added 335 sourced entries on September 1943, from the Arundel fighting and the Lae–Nadzab offensive to the Allied operations at Vella Lavella, Kaiapit, and Finschhafen."
+      "The September 1–30 review added 335 sourced entries on September 1943, from the Arundel fighting and the Lae–Nadzab offensive to the Allied operations at Vella Lavella, Kaiapit, and Finschhafen.",
+      "The November 1–30 review added 39 sourced records in November 2026 and rechecked the six existing entries. Action dates were compared with publication dates."
     ],
     "resolvedLeads": 26,
     "addenda": [
@@ -98956,6 +99276,67 @@
           "1943": 2589
         },
         "coverageStatus": "Focused review of September 1–30, 1943, covering the Solomons and related New Guinea and Southwest Pacific operations."
+      },
+      {
+        "id": "nov2026-20261202",
+        "asOf": "2026-12-02",
+        "years": [
+          2026
+        ],
+        "newRecords": 39,
+        "newRecordIds": [
+          "nov2026-04-tahoma-port-everglades-offload",
+          "nov2026-05-checkered-flag-27-1-concludes",
+          "nov2026-07-witherspoon-first-southern-california-interdiction",
+          "nov2026-08-witherspoon-second-southern-california-interdiction",
+          "nov2026-09-northern-challenge-2026",
+          "nov2026-12-somalia-airstrike-leego",
+          "nov2026-13-somalia-airstrike-leego",
+          "nov2026-13-spruance-returns-from-combat-deployment",
+          "nov2026-14-somalia-airstrike-leego",
+          "nov2026-14-somalia-airstrike-yora-lafagari",
+          "nov2026-14-mohawk-first-november-pacific-viper-interdiction",
+          "nov2026-15-somalia-airstrike-jamaame",
+          "nov2026-15-somalia-airstrike-mogadishu-northwest",
+          "nov2026-15-renewed-iranian-drone-attack-toward-us-used-facility-in-bahrain",
+          "nov2026-15-jpmrc-27-01-culminates",
+          "nov2026-16-mohawk-second-november-pacific-viper-interdiction",
+          "nov2026-16-theodore-roosevelt-middle-east-operations-announced",
+          "nov2026-17-somalia-airstrike-yaaq-shiniile",
+          "nov2026-17-renewed-iranian-drone-interceptions-toward-bahrain",
+          "nov2026-17-us-strike-iranian-missile-site-qeshm",
+          "nov2026-18-iranian-drone-attack-directed-at-us-used-base-in-kuwait",
+          "nov2026-19-somalia-airstrike-leego",
+          "nov2026-19-marvin-perrett-commissioning",
+          "nov2026-19-26th-meu-completes-urban-training",
+          "nov2026-20-somalia-airstrike-jamaame",
+          "nov2026-20-florida-guard-protects-sanford-hospital",
+          "nov2026-20-us-air-force-delivers-equipment-to-nigeria",
+          "nov2026-21-somalia-airstrike-leego",
+          "nov2026-22-somalia-airstrike-jimcada-dheen",
+          "nov2026-22-florida-guard-evacuates-cocoa-residents",
+          "nov2026-23-somalia-airstrike-araara",
+          "nov2026-24-harriet-lane-supports-vanuatu-fisheries-boardings",
+          "nov2026-25-iowa-ammunition-plant-controlled-disposal",
+          "nov2026-26-army-helicopter-rescues-hiker-near-emory-peak",
+          "nov2026-26-pacific-archer-disabled-in-gulf-of-oman",
+          "nov2026-29-somalia-airstrike-ceel-bashir",
+          "nov2026-29-centcom-strikes-iranian-vessel-in-strait-of-hormuz",
+          "nov2026-30-western-hemisphere-task-force-caribbean-strike",
+          "nov2026-30-exercise-sama-sama-opens"
+        ],
+        "enrichedRecordIds": [
+          "third-gap-bahrain-drone-interception-nov2026",
+          "recent-2026-11-07-huda-disabling-strike",
+          "task-force-iron-gate-establishment-directive-2026"
+        ],
+        "newHeldLeads": 0,
+        "resolvedLeads": 0,
+        "refreshedLeadNotes": 0,
+        "yearCounts": {
+          "2026": 239
+        },
+        "coverageStatus": "November 1–30, 2026 public-source review, including releases through December 2 and a comparison with the six entries already listed."
       }
     ],
     "reviewedCandidateChanges": [
