@@ -10722,7 +10722,7 @@
     {
       "year": 1943,
       "stage": "inventory-first",
-      "summary": "2765 provisional directory records are indexed for 1943, including 47 development milestones. The October 1–15 review added 176 sourced records covering Vella Lavella, Finschhafen, Dumpu, Wake, the Rabaul air offensive, and smaller ground and naval actions.",
+      "summary": "2997 provisional directory records are indexed for 1943, including 50 development milestones. The October 16–31 review added 232 sourced records on Finschhafen and the Ramu Valley, the Treasury Islands and Choiseul landings, the Rabaul air offensive, and related Pacific operations.",
       "sources": [
         {
           "title": "National Park Service — Martial law in Hawaii",
@@ -11291,6 +11291,66 @@
           "title": "Australian War Memorial, Mission to Rabaul film catalog",
           "url": "https://www.awm.gov.au/collection/C189251",
           "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "Australian 9th Division, narrative of operations on the Huon Peninsula, Phase II",
+          "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1023730/document/4534093.PDF#page=13",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 4)",
+          "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=4",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "David Dexter, The New Guinea Offensives, in the Ramu Valley (scan page 29)",
+          "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070191/document/5519517.PDF#page=29",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "David Dexter, The New Guinea Offensives, round Sattelberg and Pabu (scan page 2)",
+          "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=2",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "U.S. Army, Cartwheel: The Reduction of Rabaul, the Treasury Islands and Bougainville",
+          "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-13.html",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "John N. Rentz, Bougainville and the Northern Solomons, Treasury Islands and Choiseul",
+          "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-4.html",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "U.S. Marine Corps, Isolation of Rabaul, preliminary operations at the Treasuries and Choiseul",
+          "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-2.html",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "Oliver A. Gillespie, The Pacific, New Zealand official history, the Treasury Islands",
+          "url": "https://www.22battalion.org.nz/publications/histories/pacific.pdf#page=265",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "Office of Naval Intelligence, The Bougainville Landing and the Battle of Empress Augusta Bay",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "George Odgers, Air War Against Japan, Australian official history, air attacks in October 1943",
+          "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070555/document/5519838.PDF#page=6",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "U.S. Army Air Forces Combat Chronology, October 17, 1943",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=233",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "CINCPAC command summary, October 31, 1943 (Oahu date)",
+          "url": "https://www.ibiblio.org/anrs/docs/Volumes/Nimitz_Graybook%20Volume%204.pdf#page=69",
+          "checkedOn": "2026-12-02"
         }
       ],
       "gaps": [
@@ -11306,7 +11366,8 @@
         "The July review covers the Solomons and related South and Southwest Pacific actions. Individual unit diaries and action reports may establish more patrol contacts and identify unnamed aircraft or small vessels.",
         "The August review covers the Solomons and related South and Southwest Pacific operations. Unit diaries and action reports may date additional patrol contacts, clarify vessel identities, and establish individual aircraft losses.",
         "The September review covers the Solomons and related Pacific operations. Unit diaries and action reports may identify additional patrol contacts and resolve dates, vessel identities, and aircraft losses.",
-        "This October pass covers the first half of the month in the Solomons, New Guinea, and related Pacific waters. Additional unit diaries and action reports may refine smaller encounters, dates, and outcomes. The late-October Treasury Islands and Choiseul fighting and the later Finschhafen counterattack remain for another pass."
+        "This October pass covers the first half of the month in the Solomons, New Guinea, and related Pacific waters. Additional unit diaries and action reports may refine smaller encounters, dates, and outcomes. The late-October Treasury Islands and Choiseul fighting and the later Finschhafen counterattack remain for another pass.",
+        "October 16–31 focuses on the Solomons, New Guinea, Rabaul and related Pacific operations. Formation-level records are more detailed than some patrol and aircraft records. Date and attribution differences are identified in individual entries."
       ]
     },
     {
@@ -53783,7 +53844,7 @@
     "scopeEnd": 2026,
     "stage": "inventory-first",
     "policy": "List identifiable individual actions before detailed research. Published lists are discovery provenance, not independent verification. Preserve unknown dates, captures without confirmed fighting, campaigns versus component actions, and unresolved aliases.",
-    "newRecords": 16556,
+    "newRecords": 16788,
     "reviewedDateCorrections": [
       {
         "id": "burning-of-uss-philadelphia",
@@ -58165,6 +58226,44 @@
         ],
         "sourceUrl": "https://www.washingtonpost.com/national-security/2026/11/16/third-us-aircraft-carrier-arrives-middle-east-iran-blockade-continues/",
         "note": "Dated the carrier’s arrival to November 15 based on U.S. officials quoted November 16. Kept the CENTCOM confirmation as a source."
+      },
+      {
+        "id": "finschhafen-engineer-beach-defense-1943",
+        "asOf": "2026-12-02",
+        "fields": [
+          "summary",
+          "sources",
+          "aliases",
+          "researchNotes",
+          "parentId"
+        ],
+        "sourceUrl": "https://www.army.mil/MEDALOFHONOR/citations23.html",
+        "note": "Added named participants and Australian and U.S. accounts of the October 17 beach defense."
+      },
+      {
+        "id": "ww2nav-1943-10-27-naval-bombardment-and-air-defense-at-the-treasury-landings",
+        "asOf": "2026-12-02",
+        "fields": [
+          "summary",
+          "sources",
+          "aliases",
+          "researchNotes",
+          "parentId"
+        ],
+        "sourceUrl": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf",
+        "note": "Expanded the naval support entry with the Office of Naval Intelligence combat account and the Marine Corps monograph."
+      },
+      {
+        "id": "ww2marine-1943-10-28-marine-diversionary-raid-on-choiseul",
+        "asOf": "2026-12-02",
+        "fields": [
+          "summary",
+          "sources",
+          "aliases",
+          "researchNotes"
+        ],
+        "sourceUrl": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-2.html",
+        "note": "Added the raid code name, Voza landing, Sangigai action, and the local support and withdrawal chronology."
       }
     ],
     "inventorySources": [
@@ -90979,6 +91078,361 @@
         "title": "The Washington Post, November 16 report citing U.S. officials on the carrier’s arrival",
         "url": "https://www.washingtonpost.com/national-security/2026/11/16/third-us-aircraft-carrier-arrives-middle-east-iran-blockade-continues/",
         "access": "Reviewed for the November 2026 monthly audit. See the entries for action dates and source attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 3)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=3",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 34)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=34",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Australian 9th Division, narrative of operations on the Huon Peninsula, Phase II",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1023730/document/4534093.PDF#page=13",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 7)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=7",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, in the Ramu Valley (scan page 27)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070191/document/5519517.PDF#page=27",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, in the Ramu Valley (scan page 30)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070191/document/5519517.PDF#page=30",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, in the Ramu Valley (scan page 35)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070191/document/5519517.PDF#page=35",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, in the Ramu Valley (scan page 28)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070191/document/5519517.PDF#page=28",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, Treasury Islands and Choiseul",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-4.html",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "New Zealand official history, Medical Services in New Zealand and the Pacific, Treasury Islands",
+        "url": "https://www.22battalion.org.nz/publications/histories/medicalnz.pdf#page=117",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "George Odgers, Air War Against Japan, Australian official history, air attacks in October 1943",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070555/document/5519838.PDF#page=6",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 4)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=4",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 6)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=6",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 8)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=8",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 9)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=9",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 10)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=10",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, in the Ramu Valley (scan page 29)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070191/document/5519517.PDF#page=29",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Army Air Forces Combat Chronology, October 17, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=233",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 11)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=11",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 12)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=12",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 13)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=13",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 14)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=14",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 21)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=21",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, in the Ramu Valley (scan page 33)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070191/document/5519517.PDF#page=33",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "George Odgers, Air War Against Japan, Australian official history, Rabaul raids in October 1943",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070555/document/5519838.PDF#page=7",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "USS Flying Fish, seventh war patrol report, carrier contact",
+        "url": "https://wwiisubs.com/download/SS-229_FLYING_FISH_Part1.pdf#page=179",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 17)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=17",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 18)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=18",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 20)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=20",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 22)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=22",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Army Center of Military History, Chronology 1941–1945, October 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo90095/pdf/GOVPUB-D114-PURL-gpo90095.pdf#page=154",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Army Air Forces Combat Chronology, October 19, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=234",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 23)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=23",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 25)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=25",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 27)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=27",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 26)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=26",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Strategic Bombing Survey, The Fifth Air Force in the War Against Japan",
+        "url": "https://www.ibiblio.org/hyperwar/NHC/NewPDFs/USAAF/United%20States%20Strategic%20Bombing%20Survey/USSBS%20Fifth%20Air%20Force%20in%20the%20War%20Against%20Japan.pdf#page=137",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, preparations for the landing",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-1.html",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Army Air Forces Combat Chronology, October 21, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=235",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, in the Ramu Valley (scan page 32)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070191/document/5519517.PDF#page=32",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, preliminary operations at the Treasuries and Choiseul",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-2.html",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 28)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=28",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 29)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=29",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 30)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=30",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Army Air Forces Combat Chronology, October 23, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=236",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "CombinedFleet ship chronology, Japanese destroyer Mochizuki",
+        "url": "https://www.combinedfleet.com/mochiz_t.htm",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 31)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=31",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Australian War Memorial, Roll of Honour entry for Leonard George Siffleet",
+        "url": "https://www.awm.gov.au/collection/R1698393",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Australian War Memorial, Aitape photograph catalogue record identifying the three prisoners",
+        "url": "https://collection.awm.gov.au/C381165",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 33)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=33",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, in the Ramu Valley (scan page 31)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070191/document/5519517.PDF#page=31",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Army Air Forces Combat Chronology, October 25 continuation",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=237",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Oliver A. Gillespie, The Pacific, New Zealand official history, the Treasury Islands",
+        "url": "https://www.22battalion.org.nz/publications/histories/pacific.pdf#page=265",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "New Zealand Ministry for Culture and Heritage, the October 27 landing on Mono",
+        "url": "https://nzhistory.govt.nz/first-opposed-new-zealand-landing-since-gallipoli",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Army, Cartwheel: The Reduction of Rabaul, the Treasury Islands and Bougainville",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-13.html",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of Naval Intelligence, The Bougainville Landing and the Battle of Empress Augusta Bay",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, the attack on USS Cony",
+        "url": "https://www.marines.mil/Portals/1/Publications/History%20of%20the%20U.S.%20Marine%20Corps%20in%20WWII%20Vol%20II%20-%20Isolation%20on%20Rabaul%20%20PCN%2019000262500_3.pdf#page=72",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Air Force Museum of New Zealand, the New Zealand Fighter Wing and Mono Island",
+        "url": "https://airforcemuseum.co.nz/blog/the-new-zealand-fighter-wing-and-mono-island-1943/",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "USS Flying Fish, seventh war patrol report and assessment, October 27–28",
+        "url": "https://wwiisubs.com/download/SS-229_FLYING_FISH_Part1.pdf#page=199",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Oliver A. Gillespie, The Pacific, Logan Force and George Luoni",
+        "url": "https://www.22battalion.org.nz/publications/histories/pacific.pdf#page=273",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, round Sattelberg and Pabu (scan page 1)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=1",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Army Air Forces Combat Chronology, October 28, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=238",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, round Sattelberg and Pabu (scan page 2)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=2",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, round Sattelberg and Pabu (scan page 3)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=3",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Army Air Forces Combat Chronology, October 30, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=239",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Navy All Hands, USS Rasher's wartime patrols",
+        "url": "https://media.defense.gov/2019/Jul/25/2002162314/-1/-1/0/AH196811.PDF#page=38",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "CINCPAC command summary, October 31, 1943 (Oahu date)",
+        "url": "https://www.ibiblio.org/anrs/docs/Volumes/Nimitz_Graybook%20Volume%204.pdf#page=69",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, chronology appendix",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-D.html",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Army, Medal of Honor citation for Junior Van Noy",
+        "url": "https://www.army.mil/MEDALOFHONOR/citations23.html",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Japanese counterattack (scan page 5)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070598/document/5519881.PDF#page=5",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Army, The Corps of Engineers: The War Against Japan, Scarlet Beach",
+        "url": "https://history.army.mil/portals/143/Images/Publications/catalog/10-6.pdf#page=270",
+        "access": "Reviewed for October 16–31 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
       }
     ],
     "coverageNotes": [
@@ -91653,7 +92107,8 @@
       "The September 1–30 review added 335 sourced entries on September 1943, from the Arundel fighting and the Lae–Nadzab offensive to the Allied operations at Vella Lavella, Kaiapit, and Finschhafen.",
       "The November 1–30 review added 39 sourced records in November 2026 and rechecked the six existing entries. Action dates were compared with publication dates.",
       "The October 1–15 review added 176 sourced records for the first half of October 1943, including the final Central Solomons actions, fighting near Finschhafen, and operations around Rabaul.",
-      "The November follow-up added 3 sourced records on two U.S.-supported French Atlantic interdictions and joint Black Sands trials, and corrected the Theodore Roosevelt arrival date."
+      "The November follow-up added 3 sourced records on two U.S.-supported French Atlantic interdictions and joint Black Sands trials, and corrected the Theodore Roosevelt arrival date.",
+      "The October 16–31 review added 232 sourced records for October 16–31, 1943, including the Finschhafen counterattack, Operation Goodtime, Operation Blissful, and the final approach to Bougainville."
     ],
     "resolvedLeads": 26,
     "addenda": [
@@ -100106,6 +100561,260 @@
           "2026": 242
         },
         "coverageStatus": "November 2026 follow-up on international maritime interdictions, a carrier arrival date, and defense development."
+      },
+      {
+        "id": "ww2-solomons-oct16-31-20261202",
+        "asOf": "2026-12-02",
+        "years": [
+          1943
+        ],
+        "newRecords": 232,
+        "newRecordIds": [
+          "ww2-solomons-oct16-31-finsch-counterattack-1943-10-16",
+          "ww2-solomons-oct16-31-japanese-song-force-passes-pioneer-companies-1943-10-16",
+          "ww2-solomons-oct16-31-logaweng-observes-sattelberg-signal-1943-10-16",
+          "ww2-solomons-oct16-31-ramu-patrols-1943-10-16",
+          "ww2-solomons-oct16-31-clampett-patrol-inspects-green-pinnacle-1943-10-16",
+          "ww2-solomons-oct16-31-new-zealand-brigade-receives-goodtime-orders-1943-10-16",
+          "ww2-solomons-oct16-31-wewak-midmonth-attack-1943-10-16",
+          "ww2-solomons-oct16-31-liberator-sinks-cha31-cape-lambert-1943-10-16",
+          "ww2-solomons-oct16-31-mingo-attacks-chuyo-1943-10-16",
+          "ww2-solomons-oct16-31-mitchells-attack-alexishafen-and-huon-coast-1943-10-16",
+          "ww2-solomons-oct16-31-no8-squadron-gasmata-and-hoskins-night-raid-1943-10-16",
+          "ww2-solomons-oct16-31-gusika-lookout-reports-japanese-barges-1943-10-17",
+          "ww2-solomons-oct16-31-song-crossing-fleming-intercepts-landing-survivors-1943-10-17",
+          "ww2-solomons-oct16-31-pioneer-patrols-meet-79th-at-katika-1943-10-17",
+          "ww2-solomons-oct16-31-daylight-attacks-on-pioneer-hq-1943-10-17",
+          "ww2-solomons-oct16-31-pioneers-lose-headquarters-hill-1943-10-17",
+          "ww2-solomons-oct16-31-morshead-requests-finschhafen-reinforcement-1943-10-17",
+          "ww2-solomons-oct16-31-northern-australian-companies-withdraw-to-song-1943-10-17",
+          "ww2-solomons-oct16-31-21st-and-25th-brigade-patrols-link-up-1943-10-17",
+          "ww2-solomons-oct16-31-mckenzie-patrol-tries-to-reach-2-16-1943-10-17",
+          "ww2-solomons-oct16-31-dougherty-flies-wirraway-reconnaissance-1943-10-17",
+          "ww2-solomons-oct16-31-sattelberg-bombers-support-australian-defense-1943-10-17",
+          "ww2-solomons-oct16-31-wewak-boram-low-level-strike-1943-10-17",
+          "ww2-solomons-oct16-31-finschhafen-fighter-interception-1943-10-17",
+          "ww2-solomons-oct16-31-oro-bay-fighter-interception-1943-10-17",
+          "ww2-solomons-oct16-31-ternate-heavy-bomber-raid-1943-10-17",
+          "ww2-solomons-oct16-31-tarpon-sinks-german-raider-michel-1943-10-17",
+          "ww2-solomons-oct16-31-hakusan-maru-damaged-near-kavieng-1943-10-17",
+          "ww2-solomons-oct16-31-2-28-repels-japanese-infantry-near-katika-1943-10-18",
+          "ww2-solomons-oct16-31-siki-gunners-repulse-infantry-thrust-1943-10-18",
+          "ww2-solomons-oct16-31-gordon-company-engages-while-moving-into-line-1943-10-18",
+          "ww2-solomons-oct16-31-wedgwood-platoon-secures-katika-track-position-1943-10-18",
+          "ww2-solomons-oct16-31-attacks-on-10th-light-aa-battery-1943-10-18",
+          "ww2-solomons-oct16-31-scarlet-dressing-station-withdrawal-under-fire-1943-10-18",
+          "ww2-solomons-oct16-31-katika-withdrawal-to-shorten-scarlet-perimeter-1943-10-18",
+          "ww2-solomons-oct16-31-papuan-intelligence-rice-wareo-patrol-1943-10-18",
+          "ww2-solomons-oct16-31-suters-holds-japanese-attacks-from-siki-1943-10-18",
+          "ww2-solomons-oct16-31-australian-commandos-occupy-kesawai-1943-10-18",
+          "ww2-solomons-oct16-31-rabaul-followup-1943-10-18",
+          "ww2-solomons-oct16-31-rabaul-mitchell-town-airfields-shipping-1943-10-18",
+          "ww2-solomons-oct16-31-cape-hoskins-heavy-bombers-diversion-1943-10-18",
+          "ww2-solomons-oct16-31-cape-gloucester-sio-heavy-bombers-1943-10-18",
+          "ww2-solomons-oct16-31-bogadjim-road-mitchell-strike-1943-10-18",
+          "ww2-solomons-oct16-31-solomons-pre-invasion-air-offensive-1943-10-18",
+          "ww2-solomons-oct16-31-ballale-mixed-air-formation-1943-10-18",
+          "ww2-solomons-oct16-31-kakasa-p39-and-navy-raid-1943-10-18",
+          "ww2-solomons-oct16-31-flying-fish-attacks-chuyo-1943-10-18",
+          "ww2-solomons-oct16-31-lapon-sinks-taichu-maru-1943-10-18",
+          "ww2-solomons-oct16-31-silversides-sinks-tairin-maru-1943-10-18",
+          "ww2-solomons-oct16-31-pt-maintenance-base-moves-to-kana-kopa-1943-10-18",
+          "ww2-solomons-oct16-31-portunus-reaches-milne-bay-1943-10-18",
+          "ww2-solomons-oct16-31-beauforts-return-to-cape-hoskins-1943-10-18",
+          "ww2-solomons-oct16-31-siekmann-pioneers-stop-takehama-party-1943-10-19",
+          "ww2-solomons-oct16-31-2-28-retakes-katika-high-ground-1943-10-19",
+          "ww2-solomons-oct16-31-allman-guides-jivevaneng-wounded-evacuation-1943-10-19",
+          "ww2-solomons-oct16-31-richmond-knott-patrol-jivevaneng-track-1943-10-19",
+          "ww2-solomons-oct16-31-dunn-pioneers-repel-attacks-on-katika-track-1943-10-19",
+          "ww2-solomons-oct16-31-26th-brigade-sealift-lae-to-langemak-1943-10-19",
+          "ww2-solomons-oct16-31-submarine-fires-on-langemak-convoy-1943-10-19",
+          "ww2-solomons-oct16-31-sattelberg-a20-raaf-attack-1943-10-19",
+          "ww2-solomons-oct16-31-gasmata-air-attack-oct19-1943-10-19",
+          "ww2-solomons-oct16-31-fuiloro-allied-raid-1943-10-19",
+          "ww2-solomons-oct16-31-japanese-air-raid-finschhafen-oct19-1943-10-19",
+          "ww2-solomons-oct16-31-kara-kahili-mixed-air-raid-1943-10-19",
+          "ww2-solomons-oct16-31-australian-tanks-unload-at-langemak-1943-10-20",
+          "ww2-solomons-oct16-31-boomerang-contacts-cut-off-pioneers-1943-10-20",
+          "ww2-solomons-oct16-31-dunn-company-clashes-on-withdrawal-1943-10-20",
+          "ww2-solomons-oct16-31-green-pinnacle-direct-attack-deferred-1943-10-20",
+          "ww2-solomons-oct16-31-bogadjim-mitchell-raids-oct20-1943-10-20",
+          "ww2-solomons-oct16-31-gasmata-a20-raid-oct20-1943-10-20",
+          "ww2-solomons-oct16-31-manokwari-shipping-and-land-raid-1943-10-20",
+          "ww2-solomons-oct16-31-japanese-oct20-finschhafen-air-raid-1943-10-20",
+          "ww2-solomons-oct16-31-kakasa-three-attacks-1943-10-20",
+          "ww2-solomons-oct16-31-kahili-corsair-fighter-sweep-1943-10-20",
+          "ww2-solomons-oct16-31-gato-sinks-tsunushima-maru-1943-10-20",
+          "ww2-solomons-oct16-31-first-units-reach-gusap-by-air-1943-10-20",
+          "ww2-solomons-oct16-31-kingfish-sinks-sana-maru-1943-10-20",
+          "ww2-solomons-oct16-31-siekmann-company-rejoins-scarlet-beach-1943-10-21",
+          "ww2-solomons-oct16-31-ration-party-reaches-katika-1943-10-21",
+          "ww2-solomons-oct16-31-fresh-26th-brigade-battalions-take-heldsbach-sector-1943-10-21",
+          "ww2-solomons-oct16-31-australian-artillery-shells-green-pinnacle-1943-10-21",
+          "ww2-solomons-oct16-31-mono-island-first-october-reconnaissance-1943-10-21",
+          "ww2-solomons-oct16-31-row-issues-final-goodtime-orders-1943-10-21",
+          "ww2-solomons-oct16-31-sattelberg-b24-and-b25-strikes-1943-10-21",
+          "ww2-solomons-oct16-31-bogadjim-road-sweep-oct21-1943-10-21",
+          "ww2-solomons-oct16-31-gasmata-p40-bombing-oct21-1943-10-21",
+          "ww2-solomons-oct16-31-new-ireland-light-cruiser-attack-1943-10-21",
+          "ww2-solomons-oct16-31-kara-mitchell-bombing-oct21-1943-10-21",
+          "ww2-solomons-oct16-31-steelhead-damages-goshu-maru-1943-10-21",
+          "ww2-solomons-oct16-31-boku-river-commando-fight-1943-10-22",
+          "ww2-solomons-oct16-31-kesawai-commando-air-supply-1943-10-22",
+          "ww2-solomons-oct16-31-operation-blissful-order-1943-10-22",
+          "ww2-solomons-oct16-31-wewak-barges-and-freighters-1943-10-22",
+          "ww2-solomons-oct16-31-madang-p39-boomerang-strafing-1943-10-22",
+          "ww2-solomons-oct16-31-gasmata-p40-raid-oct22-1943-10-22",
+          "ww2-solomons-oct16-31-pombelaa-nickel-mines-first-raid-1943-10-22",
+          "ww2-solomons-oct16-31-kahili-large-combined-strike-1943-10-22",
+          "ww2-solomons-oct16-31-choiseul-b24-and-navy-strike-1943-10-22",
+          "ww2-solomons-oct16-31-kara-navy-air-strike-oct22-1943-10-22",
+          "ww2-solomons-oct16-31-b24-carrier-sighting-buka-1943-10-22",
+          "ww2-solomons-oct16-31-grayback-sinks-awata-maru-1943-10-22",
+          "ww2-solomons-oct16-31-shad-attacks-rabaul-bound-cruisers-1943-10-22",
+          "ww2-solomons-oct16-31-australian-beauforts-strike-japanese-cruisers-1943-10-22",
+          "ww2-solomons-oct16-31-rooke-platoon-repulses-night-assaults-katika-1943-10-22",
+          "ww2-solomons-oct16-31-scott-section-drives-back-katika-patrol-1943-10-23",
+          "ww2-solomons-oct16-31-2-32-holds-katika-ridge-against-evening-attacks-1943-10-23",
+          "ww2-solomons-oct16-31-engineers-land-to-build-dreger-harbour-base-1943-10-23",
+          "ww2-solomons-oct16-31-papuan-company-assigned-across-finschhafen-front-1943-10-23",
+          "ww2-solomons-oct16-31-garnock-platoon-occupies-green-pinnacle-outpost-1943-10-23",
+          "ww2-solomons-oct16-31-doig-patrol-crosses-flooded-ramu-1943-10-23",
+          "ww2-solomons-oct16-31-rapopo-b24-raid-and-interception-1943-10-23",
+          "ww2-solomons-oct16-31-bogadjim-strike-oct23-1943-10-23",
+          "ww2-solomons-oct16-31-kahili-two-escorted-liberator-raids-1943-10-23",
+          "ww2-solomons-oct16-31-kara-two-dive-bomber-raids-1943-10-23",
+          "ww2-solomons-oct16-31-kakasa-six-liberators-1943-10-23",
+          "ww2-solomons-oct16-31-silversides-attacks-three-ship-convoy-1943-10-23",
+          "ww2-solomons-oct16-31-liberator-hits-kinpo-maru-1943-10-23",
+          "ww2-solomons-oct16-31-u-s-aircraft-sink-kyowa-maru-near-buka-1943-10-23",
+          "ww2-solomons-oct16-31-seton-guides-brief-paramarines-1943-10-24",
+          "ww2-solomons-oct16-31-rabaul-three-airfield-mitchell-strike-1943-10-24",
+          "ww2-solomons-oct16-31-lae-a20-positions-oct24-1943-10-24",
+          "ww2-solomons-oct16-31-manokwari-light-liberator-attack-1943-10-24",
+          "ww2-solomons-oct16-31-kahili-new-zealand-american-two-waves-1943-10-24",
+          "ww2-solomons-oct16-31-johore-and-kazan-sink-after-silversides-attack-1943-10-24",
+          "ww2-solomons-oct16-31-mochizuki-loss-and-uzuki-damage-1943-10-24",
+          "ww2-solomons-oct16-31-b24-sinks-nagaragawa-maru-manokwari-1943-10-24",
+          "ww2-solomons-oct16-31-sattelberg-japanese-air-supply-observed-1943-10-24",
+          "ww2-solomons-oct16-31-scanlan-guards-wounded-siki-patrol-1943-10-24",
+          "ww2-solomons-oct16-31-aitape-execution-of-three-coastwatching-prisoners-1943-10-24",
+          "ww2-solomons-oct16-31-2-32-repels-late-october-katika-infiltration-1943-10-25",
+          "ww2-solomons-oct16-31-mitchells-support-mainstream-action-1943-10-25",
+          "ww2-solomons-oct16-31-johnston-patrol-mainstream-faria-crossing-fight-1943-10-25",
+          "ww2-solomons-oct16-31-doig-and-tapper-skirmish-orgoruna-1943-10-25",
+          "ww2-solomons-oct16-31-haydon-patrol-seeks-paipa-kankiryo-track-1943-10-25",
+          "ww2-solomons-oct16-31-cowan-advance-party-returns-to-mono-1943-10-25",
+          "ww2-solomons-oct16-31-rabaul-heavy-bombers-oct25-1943-10-25",
+          "ww2-solomons-oct16-31-tullibee-and-teisho-maru-escort-1943-10-25",
+          "ww2-solomons-oct16-31-japanese-air-raid-kills-goodwin-at-finschhafen-1943-10-25",
+          "ww2-solomons-oct16-31-lae-a20-positions-oct25-1943-10-25",
+          "ww2-solomons-oct16-31-manokwari-liberator-strike-oct25-1943-10-25",
+          "ww2-solomons-oct16-31-joy-papuan-patrol-clashes-near-pino-hill-1943-10-26",
+          "ww2-solomons-oct16-31-australian-patrols-harry-79th-division-withdrawal-1943-10-26",
+          "ww2-solomons-oct16-31-pombelaa-raid-two-b24s-lost-1943-10-26",
+          "ww2-solomons-oct16-31-tanimbar-mitchell-attack-oct26-1943-10-26",
+          "ww2-solomons-oct16-31-kahili-two-combined-raids-oct26-1943-10-26",
+          "ww2-solomons-oct16-31-buka-fighter-and-mitchell-strikes-1943-10-26",
+          "ww2-solomons-oct16-31-kara-army-and-navy-air-strike-1943-10-26",
+          "ww2-solomons-oct16-31-pby-attacks-satsuki-off-teop-1943-10-26",
+          "ww2-solomons-oct16-31-p38s-damage-cha20-off-buka-1943-10-26",
+          "ww2-solomons-oct16-31-song-river-patrol-finds-new-japanese-position-1943-10-27",
+          "ww2-solomons-oct16-31-four-papuan-scouts-reconnoiter-bonga-1943-10-27",
+          "ww2-solomons-oct16-31-goodtime-1943-10-27",
+          "ww2-solomons-oct16-31-treasury-minesweepers-escort-second-landing-wave-1943-10-27",
+          "ww2-solomons-oct16-31-falamai-29th-and-36th-land-under-fire-1943-10-27",
+          "ww2-solomons-oct16-31-landing-craft-draw-cummings-point-fire-1943-10-27",
+          "ww2-solomons-oct16-31-stirling-34th-battalion-lands-1943-10-27",
+          "ww2-solomons-oct16-31-watson-island-mortar-support-1943-10-27",
+          "ww2-solomons-oct16-31-loganforce-lands-at-soanotalu-1943-10-27",
+          "ww2-solomons-oct16-31-two-lsts-hit-by-mono-shore-fire-1943-10-27",
+          "ww2-solomons-oct16-31-new-zealand-engineer-clears-lst399-pillbox-1943-10-27",
+          "ww2-solomons-oct16-31-philip-eaton-answer-mono-mortars-1943-10-27",
+          "ww2-solomons-oct16-31-saveke-headquarters-first-new-zealand-attack-1943-10-27",
+          "ww2-solomons-oct16-31-booth-platoon-captures-saveke-guns-1943-10-27",
+          "ww2-solomons-oct16-31-falamai-ammunition-dump-explosion-1943-10-27",
+          "ww2-solomons-oct16-31-bomb-damage-to-cony-off-mono-1943-10-27",
+          "ww2-solomons-oct16-31-late-air-attack-after-lst399-retracts-1943-10-27",
+          "ww2-solomons-oct16-31-stirling-field-hospital-and-evacuation-1943-10-27",
+          "ww2-solomons-oct16-31-first-night-falamai-perimeter-contacts-1943-10-27",
+          "ww2-solomons-oct16-31-choiseul-transport-and-japanese-near-miss-1943-10-27",
+          "ww2-solomons-oct16-31-marine-coastwatcher-landing-at-atsinima-1943-10-27",
+          "ww2-solomons-oct16-31-sattelberg-japanese-air-supply-interception-1943-10-27",
+          "ww2-solomons-oct16-31-gasmata-harbor-supply-dump-raid-1943-10-27",
+          "ww2-solomons-oct16-31-kahili-kara-b24-raids-and-interception-1943-10-27",
+          "ww2-solomons-oct16-31-treasury-landings-fighter-cover-1943-10-27",
+          "ww2-solomons-oct16-31-flying-fish-sinks-nanman-maru-1943-10-27",
+          "ww2-solomons-oct16-31-shad-and-grayback-attack-fuji-maru-convoy-1943-10-27",
+          "ww2-solomons-oct16-31-two-pt-boats-screen-fourth-treasury-group-1943-10-27",
+          "ww2-solomons-oct16-31-mono-islanders-bring-george-luoni-to-loganforce-1943-10-27",
+          "ww2-solomons-oct16-31-fourth-brigade-ordered-to-finschhafen-1943-10-28",
+          "ww2-solomons-oct16-31-pioneers-take-over-kumbarum-flank-1943-10-28",
+          "ww2-solomons-oct16-31-choiseul-native-bearers-and-voza-base-1943-10-28",
+          "ww2-solomons-oct16-31-japanese-air-attacks-on-voza-1943-10-28",
+          "ww2-solomons-oct16-31-soanotalu-radar-equipment-lands-1943-10-28",
+          "ww2-solomons-oct16-31-soanotalu-western-patrol-skirmishes-1943-10-28",
+          "ww2-solomons-oct16-31-saveke-water-point-infiltration-1943-10-28",
+          "ww2-solomons-oct16-31-treasury-night-raid-and-anti-aircraft-fire-1943-10-28",
+          "ww2-solomons-oct16-31-gasmata-p40-attack-oct28-1943-10-28",
+          "ww2-solomons-oct16-31-talasea-barge-and-shore-attack-1943-10-28",
+          "ww2-solomons-oct16-31-sio-to-fortification-point-thunderbolts-1943-10-28",
+          "ww2-solomons-oct16-31-kara-ballale-combined-oct28-1943-10-28",
+          "ww2-solomons-oct16-31-flying-fish-makes-second-convoy-attack-1943-10-28",
+          "ww2-solomons-oct16-31-kelly-opens-stirling-pt-base-1943-10-28",
+          "ww2-solomons-oct16-31-coconut-grove-and-cemetery-corner-occupied-1943-10-29",
+          "ww2-solomons-oct16-31-field-artillery-shifts-to-dumpu-brigade-support-1943-10-29",
+          "ww2-solomons-oct16-31-falamai-36th-battalion-sniper-contacts-1943-10-29",
+          "ww2-solomons-oct16-31-row-inspects-and-reinforces-soanotalu-1943-10-29",
+          "ww2-solomons-oct16-31-renewed-falamai-left-flank-contact-1943-10-29",
+          "ww2-solomons-oct16-31-vunakanau-b24-strike-oct29-1943-10-29",
+          "ww2-solomons-oct16-31-madang-mitchell-strike-oct29-1943-10-29",
+          "ww2-solomons-oct16-31-hansa-bay-shipping-thunderbolts-1943-10-29",
+          "ww2-solomons-oct16-31-cape-gloucester-strafing-oct29-1943-10-29",
+          "ww2-solomons-oct16-31-tanimbar-shipping-and-selaroe-strikes-1943-10-29",
+          "ww2-solomons-oct16-31-buka-bonis-army-and-navy-air-strikes-1943-10-29",
+          "ww2-solomons-oct16-31-seawolf-sinks-wuhu-maru-1943-10-29",
+          "ww2-solomons-oct16-31-corsairs-attack-kiku-maru-near-tonolei-1943-10-29",
+          "ww2-solomons-oct16-31-sherman-carriers-depart-for-buka-1943-10-29",
+          "ww2-solomons-oct16-31-martin-platoon-repulses-soanotalu-probe-1943-10-29",
+          "ww2-solomons-oct16-31-cemetery-corner-birmingham-patrol-clash-1943-10-30",
+          "ww2-solomons-oct16-31-coconut-grove-suters-clears-positions-1943-10-30",
+          "ww2-solomons-oct16-31-malsi-occupied-by-new-zealand-patrol-1943-10-30",
+          "ww2-solomons-oct16-31-laifa-point-patrol-recovers-japanese-gun-1943-10-30",
+          "ww2-solomons-oct16-31-falamai-single-aircraft-night-attack-1943-10-30",
+          "ww2-solomons-oct16-31-sangigai-marine-attack-1943-10-30",
+          "ww2-solomons-oct16-31-company-f-sangigai-inland-action-1943-10-30",
+          "ww2-solomons-oct16-31-sangigai-company-e-destroys-barge-base-1943-10-30",
+          "ww2-solomons-oct16-31-rein-bay-mitchell-barge-attack-1943-10-30",
+          "ww2-solomons-oct16-31-kara-two-bombing-attacks-oct30-1943-10-30",
+          "ww2-solomons-oct16-31-kieta-airfield-mixed-strike-1943-10-30",
+          "ww2-solomons-oct16-31-tonolai-harbor-air-strike-1943-10-30",
+          "ww2-solomons-oct16-31-b24-attacks-satsuki-off-mussau-1943-10-30",
+          "ww2-solomons-oct16-31-allied-aircraft-mistakenly-hit-choiseul-landing-craft-1943-10-30",
+          "ww2-solomons-oct16-31-tbf-air-strike-before-sangigai-assault-1943-10-30",
+          "ww2-solomons-oct16-31-paramarines-repel-vagara-outposts-1943-10-30",
+          "ww2-solomons-oct16-31-marine-boats-evacuate-vagara-column-1943-10-31",
+          "ww2-solomons-oct16-31-bigger-nukiki-first-patrol-1943-10-31",
+          "ww2-solomons-oct16-31-soanotalu-radar-enters-service-1943-10-31",
+          "ww2-solomons-oct16-31-new-britain-p40-barge-sinking-1943-10-31",
+          "ww2-solomons-oct16-31-kara-escorted-mitchell-raid-oct31-1943-10-31",
+          "ww2-solomons-oct16-31-rasher-sinks-koryu-maru-1943-10-31",
+          "ww2-solomons-oct16-31-merrill-sails-for-buka-bonis-bombardment-1943-10-31",
+          "ww2-solomons-oct16-31-bougainville-invasion-convoy-sails-1943-10-31",
+          "ww2-solomons-oct16-31-hall-platoon-fights-near-coconut-grove-1943-10-31"
+        ],
+        "enrichedRecordIds": [
+          "finschhafen-engineer-beach-defense-1943",
+          "ww2nav-1943-10-27-naval-bombardment-and-air-defense-at-the-treasury-landings",
+          "ww2marine-1943-10-28-marine-diversionary-raid-on-choiseul"
+        ],
+        "newHeldLeads": 0,
+        "resolvedLeads": 0,
+        "refreshedLeadNotes": 0,
+        "yearCounts": {
+          "1943": 2997
+        },
+        "coverageStatus": "Focused review of October 16–31, 1943, covering the Solomons and related New Guinea and Southwest Pacific operations."
       }
     ],
     "reviewedCandidateChanges": [
