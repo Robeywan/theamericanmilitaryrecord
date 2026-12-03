@@ -233108,14 +233108,14 @@
     "id": "ww2marine-1943-11-07-battle-of-koromokina-lagoon",
     "title": "Battle of Koromokina Lagoon",
     "startDate": "1943-11-07",
-    "endDate": "1943-11-08",
+    "endDate": "1943-11-09",
     "category": "battle",
     "conflict": "World War II",
     "location": "Cape Torokina beachhead, Bougainville",
     "branches": [
       "Marine Corps"
     ],
-    "summary": "Japanese troops came ashore beyond the Marine left flank near the Laruma River at dawn on November 7. The 9th Marines checked the attack and elements of the 3rd Marines advanced with support. The 1st Battalion, 21st Marines continued the counterattack on November 8.",
+    "summary": "Japanese troops landed near the Laruma River at dawn on November 7 and attacked the Marine left flank. The 9th and 3rd Marines held the line. The 1st Battalion, 21st Marines counterattacked with artillery and tank support on November 8. A follow-up air strike hit the Laruma area on November 9.",
     "sources": [
       {
         "title": "Carolyn A. Tyson — A Chronology of the United States Marine Corps, 1935–1946",
@@ -233136,6 +233136,10 @@
       {
         "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
         "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, campaign chronology",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-III.html"
       }
     ],
     "researchStatus": "listed",
@@ -233145,8 +233149,8 @@
       "Laruma River counterlanding"
     ],
     "researchNotes": [
-      "The Navy chronology lists the landing operation under November 6. Marine and Army histories distinguish the November 6 departure from the November 7 morning landing.",
-      "Marine and Japanese sources give different landing strength estimates. The archive records the local date without assigning a single exact troop total."
+      "The Navy chronology puts the landing operation under November 6. Marine and Army histories distinguish the November 6 departure from the November 7 morning landing.",
+      "Ground accounts often end the battle on November 8. This record includes the November 9 follow-up strike, when Rentz’s chronology closes the action. Published estimates of the landing force differ."
     ],
     "inventoryProvenance": {
       "sourceUrl": "https://www.ibiblio.org/hyperwar/USMC/USMC-Chron1935-1946/index.html#page56",
@@ -233167,7 +233171,7 @@
     "branches": [
       "Marine Corps"
     ],
-    "summary": "Marine Raider companies defended a trail block on the approaches to Piva. They defeated successive Japanese attacks with support from the 9th Marines and advanced beyond the trail junction.",
+    "summary": "Marine Raider companies held the Piva trail block against successive Japanese attacks. They fought through the swamp corridor and took the Piva–Numa Numa trail junction on November 9. Supported by torpedo bombers from Munda, the 9th Marines occupied Piva Village on November 10.",
     "sources": [
       {
         "title": "Carolyn A. Tyson — A Chronology of the United States Marine Corps, 1935–1946",
@@ -233184,6 +233188,10 @@
       {
         "title": "U.S. Army, Cartwheel: The Reduction of Rabaul, Bougainville and the first carrier raids",
         "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-13.html"
+      },
+      {
+        "title": "U.S. Air Force Historical Study No. 86, air support of the Torokina beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/AAF/AAFHS/AAFHS-86.pdf#page=102"
       }
     ],
     "researchStatus": "listed",
@@ -233192,7 +233200,8 @@
       "Piva trail-block battle"
     ],
     "researchNotes": [
-      "The named battle follows the Marine chronology’s November 7–10 dates. The preliminary attacks began during the night of November 5–6 and have a linked record."
+      "The named battle follows the Marine chronology’s November 7–10 dates. The preliminary attacks began during the night of November 5–6 and have a linked record.",
+      "The junction was reached on November 9 and Piva Village was entered on November 10. Day-level entries identify the supporting actions."
     ],
     "inventoryProvenance": {
       "sourceUrl": "https://www.ibiblio.org/hyperwar/USMC/USMC-Chron1935-1946/index.html#page56",
@@ -233289,18 +233298,41 @@
     "branches": [
       "Navy"
     ],
-    "summary": "Aircraft damaged Birmingham and American attack transports.",
+    "summary": "Japanese aircraft attacked U.S. transports unloading at the Bougainville beachhead and damaged USS Fuller during daylight. A separate evening attack damaged USS Birmingham with bombs and a torpedo. DuBose’s formation fought off another attack after midnight.",
     "sources": [
       {
         "title": "Robert J. Cressman — Official Chronology of the U.S. Navy in World War II, 1943",
         "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      },
+      {
+        "title": "U.S. Navy Bureau of Ships, USS Birmingham War Damage Report No. 48, November 8, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/WarDamageReports/WarDamageReportCL62/WarDamageReportCL62.html"
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 32)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=32"
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 33)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=33"
+      },
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      },
+      {
+        "title": "Robert J. Bulkley Jr., At Close Quarters, Treasury and Bougainville operations",
+        "url": "https://www.ibiblio.org/hyperwar/USN/CloseQuarters/PT-3.html"
       }
     ],
     "researchStatus": "listed",
-    "parentId": null,
-    "aliases": [],
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [
+      "November 8 air attacks on Bougainville shipping"
+    ],
     "researchNotes": [
-      "Identification from the official Navy chronology; source-level results and attribution remain subject to comparison with original action reports."
+      "The dated entry covers the daylight and evening attacks of November 8. The separate November 9 attack during the withdrawal is linked to the Birmingham action.",
+      "The Navy chronology names both Fuller and President Jackson as transport targets. The Marine history specifically documents damage to Fuller."
     ],
     "inventoryProvenance": {
       "sourceUrl": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html",
@@ -233321,18 +233353,41 @@
     "branches": [
       "Navy"
     ],
-    "summary": "Aircraft from American carriers attacked the Japanese warships and harbor.",
+    "summary": "Aircraft from Saratoga and Princeton and from Essex, Bunker Hill and Independence attacked Japanese shipping at Rabaul. The Navy chronology identifies the destroyer Suzunami as sunk and lists damage to five other warships. Japanese aircraft later counterattacked Montgomery’s group.",
     "sources": [
       {
         "title": "Robert J. Cressman — Official Chronology of the U.S. Navy in World War II, 1943",
         "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 35)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=35"
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 46)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=46"
+      },
+      {
+        "title": "U.S. Strategic Bombing Survey, The Campaigns of the Pacific War, Rabaul carrier strike of November 11",
+        "url": "https://www.ibiblio.org/hyperwar/NHC/NewPDFs/USAAF/United%20States%20Strategic%20Bombing%20Survey/USSBS%20Campaigns%20of%20Pacific%20War.pdf#page=185"
+      },
+      {
+        "title": "U.S. Army, Cartwheel: The Reduction of Rabaul, Bougainville and the first carrier raids",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-13.html"
+      },
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 11, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=245"
       }
     ],
     "researchStatus": "listed",
     "parentId": null,
-    "aliases": [],
+    "aliases": [
+      "November 11 carrier raid on Rabaul"
+    ],
     "researchNotes": [
-      "Identification from the official Navy chronology; source-level results and attribution remain subject to comparison with original action reports."
+      "The two carrier forces attacked separately. The Thirteenth Air Force chronology records its first Rabaul strike on the same day.",
+      "The wartime air groups reported more ship losses than the later Navy chronology confirms. The related entries distinguish aircrew claims from identified damage."
     ],
     "inventoryProvenance": {
       "sourceUrl": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html",
@@ -233353,18 +233408,37 @@
     "branches": [
       "Marine Corps"
     ],
-    "summary": "Marines attacked and overran the Japanese position threatening the advance.",
+    "summary": "Company E, 21st Marines was ambushed near the East–West and Numa Numa trail junction on November 13. The battalion disengaged and regrouped. On November 14 air, artillery and tank support helped the Marines clear the grove and occupy the junction.",
     "sources": [
       {
         "title": "Carolyn A. Tyson — A Chronology of the United States Marine Corps, 1935–1946",
         "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-Chron1935-1946/index.html"
+      },
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, the Torokina landings",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-2.html"
+      },
+      {
+        "title": "U.S. Army, Cartwheel: The Reduction of Rabaul, Bougainville and the first carrier raids",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-13.html"
+      },
+      {
+        "title": "U.S. Air Force Historical Study No. 86, air support of the Torokina beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/AAF/AAFHS/AAFHS-86.pdf#page=102"
       }
     ],
     "researchStatus": "listed",
     "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
-    "aliases": [],
+    "aliases": [
+      "Coconut Grove and the East–West Trail junction"
+    ],
     "researchNotes": [
-      "Named action identified in the official Marine chronology. Published unit designations, casualties and final-secured declarations require comparison with the detailed campaign history before numerical or exhaustive claims."
+      "The detailed Marine account and Tyson date the fighting November 13–14. A patrol order was issued November 12, and Rentz’s summary table begins the episode on that date.",
+      "The official accounts give different aircraft totals and unit descriptions for the November 14 strike."
     ],
     "inventoryProvenance": {
       "sourceUrl": "https://www.ibiblio.org/hyperwar/USMC/USMC-Chron1935-1946/index.html#page57",
@@ -233385,18 +233459,28 @@
     "branches": [
       "Navy"
     ],
-    "summary": "Japanese aircraft torpedoed the cruiser.",
+    "summary": "A Japanese aerial torpedo struck USS Denver during an attack on Merrill’s force off Bougainville. Twenty crewmen were killed. Denver retained limited propulsion, and the fleet tug USS Sioux took the cruiser in tow the following morning.",
     "sources": [
       {
         "title": "Robert J. Cressman — Official Chronology of the U.S. Navy in World War II, 1943",
         "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      },
+      {
+        "title": "U.S. Navy Bureau of Ships, USS Denver War Damage Report No. 52, November 13, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/NHC/WarDamageReports/WarDamageReportCL58-CVL22/WarDamageReportCL58-CVL22.html"
+      },
+      {
+        "title": "U.S. Navy Dictionary of American Naval Fighting Ships, Denver II (CL-58)",
+        "url": "https://www.ibiblio.org/hyperwar/USN/ships/dafs/CL/cl58.html"
       }
     ],
     "researchStatus": "listed",
-    "parentId": null,
-    "aliases": [],
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [
+      "November 13 torpedo damage to USS Denver"
+    ],
     "researchNotes": [
-      "Identification from the official Navy chronology; source-level results and attribution remain subject to comparison with original action reports."
+      "The Navy ship history and the damage report concern the November 13 aerial torpedo hit. The earlier gunfire damage at Empress Augusta Bay is recorded under November 2."
     ],
     "inventoryProvenance": {
       "sourceUrl": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html",
@@ -545404,5 +545488,3525 @@
     "researchNotes": [
       "The arrival date follows the Army's official campaign history."
     ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-fry-counterattacks-koromokina-1943-11-08",
+    "title": "The 1st Battalion, 21st Marines counterattacks at Koromokina",
+    "startDate": "1943-11-08",
+    "endDate": null,
+    "category": "skirmish",
+    "conflict": "World War II",
+    "location": "Koromokina Lagoon, Bougainville",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "Lieutenant Colonel Ernest Fry's battalion passed through the line of the 3rd Marines after Marine artillery shelled the Japanese positions. Infantry and light tanks drove off the remaining defenders and broke up organized resistance along the lagoon.",
+    "sources": [
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, the Torokina landings",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-2.html"
+      },
+      {
+        "title": "U.S. Army, Cartwheel: The Reduction of Rabaul, Bougainville and the first carrier raids",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-13.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-11-07-battle-of-koromokina-lagoon",
+    "aliases": [],
+    "researchNotes": [
+      "The Marine Corps account separates this ground action from the November 9 air strike around the Laruma River."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-fry-battalion-clears-shore-to-lagoon-1943-11-08",
+    "title": "The 21st Marines advance beyond the Koromokina fighting",
+    "startDate": "1943-11-08",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Coastal plain between Koromokina and Laruma, Bougainville",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "After the morning counterattack, Fry's Marines moved along the coast and established a line behind a lagoon. Patrols searched the surrounding jungle without meeting another Japanese party that afternoon.",
+    "sources": [
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, the Torokina landings",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-2.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-11-07-battle-of-koromokina-lagoon",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-company-g-holds-piva-trail-against-morning-assault-1943-11-08",
+    "title": "Company G faces the main morning attack at the Piva trail block",
+    "startDate": "1943-11-08",
+    "endDate": null,
+    "category": "skirmish",
+    "conflict": "World War II",
+    "location": "Piva Trail, Bougainville",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "Japanese troops from the 23rd Infantry pressed the trail block, where Company G of the 2nd Raiders held the center. Companies E and L reinforced the flanks, and the Marines repelled attempts to get around them.",
+    "sources": [
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, the Torokina landings",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-2.html"
+      },
+      {
+        "title": "Jon T. Hoffman, From Makin to Bougainville: Marine Raiders in the Pacific War",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-C-Raiders/index.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-11-07-battle-of-piva-trail",
+    "aliases": [],
+    "researchNotes": [
+      "The supporting Marine Corps accounts differ in emphasis about the reliefs. The detailed operational history identifies Company G as holding the center."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-companies-e-and-f-counterattack-at-piva-1943-11-08",
+    "title": "Raider Companies E and F counterattack at Piva",
+    "startDate": "1943-11-08",
+    "endDate": null,
+    "category": "skirmish",
+    "conflict": "World War II",
+    "location": "Piva Trail, Bougainville",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "The two companies tried to turn the Japanese flank in the early afternoon and met another Japanese force in the swampy ground. Company G repelled a renewed Japanese attack near the trail.",
+    "sources": [
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, the Torokina landings",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-2.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-11-07-battle-of-piva-trail",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-piva-armored-support-turns-to-casualty-evacuation-1943-11-08",
+    "title": "Armored crews evacuate wounded Raiders at Piva",
+    "startDate": "1943-11-08",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Piva Trail, Bougainville",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "Marine tanks and half-tracks came forward in support of the Raiders. Mud and dense vegetation blocked the vehicles from the front lines, so their crews helped carry the wounded back.",
+    "sources": [
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-nov08-14-companies-e-and-f-counterattack-at-piva-1943-11-08",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-company-f-covers-piva-evening-withdrawal-1943-11-08",
+    "title": "Company F repels another attack as the Raiders pull back at dusk",
+    "startDate": "1943-11-08",
+    "endDate": null,
+    "category": "skirmish",
+    "conflict": "World War II",
+    "location": "Piva Trail, Bougainville",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "The Raiders returned to their prepared trail position at the end of the day. Company F covered the withdrawal and fought off a final Japanese thrust before the line settled for the night.",
+    "sources": [
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, the Torokina landings",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-2.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-11-07-battle-of-piva-trail",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-148th-regimental-combat-team-lands-1943-11-08",
+    "title": "The Army's 148th Regimental Combat Team reaches Bougainville",
+    "startDate": "1943-11-08",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Cape Torokina, Bougainville",
+    "branches": [
+      "Army",
+      "Marine Corps",
+      "Navy"
+    ],
+    "summary": "The first substantial Army reinforcement for the beachhead came ashore. The 148th Infantry and supporting elements of the 37th Division prepared to take over the Marines' western sector.",
+    "sources": [
+      {
+        "title": "U.S. Army, Cartwheel: The Reduction of Rabaul, Bougainville and the first carrier raids",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-13.html"
+      },
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, the Torokina landings",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-2.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [],
+    "researchNotes": [
+      "The landings occurred on November 8 and the sector relief began the following day."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-chandler-patrol-fights-west-of-soanotalu-1943-11-08",
+    "title": "A New Zealand patrol engages Japanese troops west of Soanotalu",
+    "startDate": "1943-11-08",
+    "endDate": null,
+    "category": "skirmish",
+    "conflict": "World War II",
+    "location": "West of Soanotalu, Mono, Treasury Islands",
+    "branches": [
+      "New Zealand Army"
+    ],
+    "summary": "Lieutenant E. C. Chandler's patrol from the 29th Battalion found a Japanese party sheltering in caves and fought it. The New Zealand official history reports twelve Japanese killed.",
+    "sources": [
+      {
+        "title": "Oliver A. Gillespie, The Pacific, New Zealand official history, closing actions on Mono (scan page 277)",
+        "url": "https://www.22battalion.org.nz/publications/histories/pacific.pdf#page=277"
+      },
+      {
+        "title": "Oliver A. Gillespie, The Pacific, New Zealand official history, declaration of clearance on Mono",
+        "url": "https://www.22battalion.org.nz/publications/histories/pacific.pdf#page=278"
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, Treasury Islands and Choiseul",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-4.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-oct16-31-goodtime-1943-10-27",
+    "aliases": [],
+    "researchNotes": [
+      "The patrol fought on November 8, after the earlier attacks on Logan Force's perimeter had ended."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-gregory-patrol-fights-at-white-rock-1943-11-08",
+    "title": "Gregory's Australian patrol engages Japanese troops at White Rock",
+    "startDate": "1943-11-08",
+    "endDate": null,
+    "category": "skirmish",
+    "conflict": "World War II",
+    "location": "White Rock, Huon Peninsula, New Guinea",
+    "branches": [
+      "Australian forces"
+    ],
+    "summary": "Lieutenant Gregory of the 2/48th Battalion led a patrol forward from the Jivevaneng area and engaged a Japanese party. Dexter reports nine Japanese killed.",
+    "sources": [
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 12)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=12"
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 13)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=13"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-oct16-31-finsch-counterattack-1943-10-16",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-landing-craft-and-tanks-form-up-for-sattelberg-1943-11-08",
+    "title": "Australian tanks move forward toward Jivevaneng",
+    "startDate": "1943-11-08",
+    "endDate": "1943-11-10",
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Kedam Beach to Jivevaneng, Huon Peninsula, New Guinea",
+    "branches": [
+      "Australian forces"
+    ],
+    "summary": "Landing craft carried five tanks to Launch Jetty. The tanks had difficulty moving up the road. By the night of November 9–10 nine were in the forward area for the Sattelberg operation.",
+    "sources": [
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 12)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=12"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-oct16-31-finsch-counterattack-1943-10-16",
+    "aliases": [],
+    "researchNotes": [
+      "The first move from Kedam Beach occurred on November 8."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-gilmour-patrol-observes-sattelberg-road-1943-11-08",
+    "title": "Gilmour's patrol observes Japanese parties on the Sattelberg Road",
+    "startDate": "1943-11-08",
+    "endDate": "1943-11-09",
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Sattelberg Road, Huon Peninsula, New Guinea",
+    "branches": [
+      "Australian forces"
+    ],
+    "summary": "Lieutenant Gilmour of the 2/23rd Battalion watched Japanese traffic on the road. Several Japanese parties passed close to the patrol, which returned with observations of the movements.",
+    "sources": [
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 13)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=13"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-oct16-31-finsch-counterattack-1943-10-16",
+    "aliases": [],
+    "researchNotes": [
+      "Dexter dates the patrol November 8–9 and places the closest encounter on the morning of November 9."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-white-advances-beyond-toms-post-1943-11-08",
+    "title": "White's pioneer patrol finds a Japanese position beyond Toms' Post",
+    "startDate": "1943-11-08",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "East of Kankiryo Saddle, Ramu Valley, New Guinea",
+    "branches": [
+      "Australian forces"
+    ],
+    "summary": "The Australian pioneers and their local guides followed the route beyond Toms' Post and sighted a defended position astride it. Lieutenant White continued scouting the area over the following days.",
+    "sources": [
+      {
+        "title": "David Dexter, The New Guinea Offensives, In the Ramu Valley (scan page 38)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070191/document/5519517.PDF#page=38"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-nov01-07-white-pioneer-patrol-sets-out-east-of-kankiryo-1943-11-07",
+    "aliases": [],
+    "researchNotes": [
+      "The patrol set out on November 7 and detected the position on November 8."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-macdougal-reinforces-scotts-kankiryo-patrol-1943-11-08",
+    "title": "MacDougal's company joins Scott's patrol west of Kankiryo",
+    "startDate": "1943-11-08",
+    "endDate": "1943-11-09",
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Western Kankiryo approaches, Ramu Valley, New Guinea",
+    "branches": [
+      "Australian forces"
+    ],
+    "summary": "Major MacDougal's 2/33rd Battalion company joined Lieutenant Scott's forward patrol. MacDougal reported that an attack was impracticable with the force available. The company returned to battalion lines by November 9.",
+    "sources": [
+      {
+        "title": "David Dexter, The New Guinea Offensives, In the Ramu Valley (scan page 38)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070191/document/5519517.PDF#page=38"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-nov01-07-scott-patrol-reconnoiters-western-kankiryo-1943-11-02",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-liberators-bomb-garove-1943-11-08",
+    "title": "Fifth Air Force Liberators bomb Garove Island",
+    "startDate": "1943-11-08",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Garove Island, Vitu Islands, Bismarck Archipelago",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "B-24s of the Fifth Air Force bombed Garove Island during an armed reconnaissance mission.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 8, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=244"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-liberators-hit-kaimana-1943-11-08",
+    "title": "Fifth Air Force Liberators attack Kaimana",
+    "startDate": "1943-11-08",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Kaimana, western New Guinea",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "U.S. B-24s hit Kaimana during armed reconnaissance over the Southwest Pacific.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 8, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=244"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-22-liberators-bomb-bonis-airfield-1943-11-08",
+    "title": "Twenty-two Liberators strike Bonis airfield",
+    "startDate": "1943-11-08",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Bonis Peninsula, northern Bougainville",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Thirteenth Air Force B-24s bombed the Japanese airfield at Bonis. The official air chronology records twenty-two aircraft in the mission.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 8, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=244"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-mitchells-strike-at-laruma-and-torokina-island-1943-11-08",
+    "title": "Army Mitchells attack near the Laruma River mouth and Torokina Island",
+    "startDate": "1943-11-08",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Western Bougainville coast",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Six Thirteenth Air Force Mitchells struck targets near the river mouth and northwest of Torokina Island.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 8, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=244"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-11-07-battle-of-koromokina-lagoon",
+    "aliases": [],
+    "researchNotes": [
+      "This November 8 mission is separate from the dive-bomber strike from Munda on November 9."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-mitchells-hit-kieta-november-eighth-1943-11-08",
+    "title": "Thirteenth Air Force Mitchells bomb Kieta on November 8",
+    "startDate": "1943-11-08",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Kieta, Bougainville",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Six Mitchells bombed Japanese positions at Kieta while other aircraft in the day's effort operated on the western coast.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 8, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=244"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-raaf-reconnaissance-over-rabaul-before-night-raid-1943-11-08",
+    "title": "Australian Beaufort reconnaissance meets fighters over Rabaul",
+    "startDate": "1943-11-08",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Rabaul and St. George's Channel, New Britain",
+    "branches": [
+      "Royal Australian Air Force",
+      "Royal Australian Navy"
+    ],
+    "summary": "A Beaufort reconnoitered the harbor late in the afternoon and was pursued by Japanese fighters. Its crew reported the harbor weather and disposition of the ships to No. 8 Squadron at Kiriwina.",
+    "sources": [
+      {
+        "title": "George Odgers, Air War Against Japan, Australian official history, air assault on Rabaul (scan page 14)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070555/document/5519838.PDF#page=14"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The Australian official history dates the reconnaissance before the torpedo strike early on November 9."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-no-6-squadron-diversion-on-rabaul-airfields-1943-11-08",
+    "title": "Australian Beauforts fly a diversion against Rabaul airfields",
+    "startDate": "1943-11-08",
+    "endDate": "1943-11-09",
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Vunakanau and Rapopo airfields, New Britain",
+    "branches": [
+      "Royal Australian Air Force"
+    ],
+    "summary": "No. 6 Squadron aircraft were sent against Japanese airfields while No. 8 Squadron prepared a torpedo attack against ships in Simpson Harbor.",
+    "sources": [
+      {
+        "title": "George Odgers, Air War Against Japan, Australian official history, air assault on Rabaul (scan page 14)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070555/document/5519838.PDF#page=14"
+      },
+      {
+        "title": "George Odgers, Air War Against Japan, Australian official history, air assault on Rabaul (scan page 15)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070555/document/5519838.PDF#page=15"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The Australian official history places the mission during the night of November 8–9."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-anthony-and-hudson-fire-on-u-s-pt-boats-1943-11-08",
+    "title": "U.S. destroyers and PT boats exchange friendly fire off Torokina",
+    "startDate": "1943-11-08",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Empress Augusta Bay, Bougainville",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "USS Anthony and USS Hudson mistook U.S. PT boats for enemy craft and opened fire. PT-163 fired a torpedo that missed. The ships identified each other and ended the encounter without damage.",
+    "sources": [
+      {
+        "title": "Robert J. Bulkley Jr., At Close Quarters, Treasury and Bougainville operations",
+        "url": "https://www.ibiblio.org/hyperwar/USN/CloseQuarters/PT-3.html"
+      },
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [],
+    "researchNotes": [
+      "Bulkley's PT boat history dates the first contact to the early morning of November 8, after the night patrol began on November 7."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-daylight-japanese-raid-on-fuller-and-president-jackson-1943-11-08",
+    "title": "Japanese aircraft attack the Torokina transports in daylight",
+    "startDate": "1943-11-08",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Cape Torokina roadstead, Bougainville",
+    "branches": [
+      "Navy",
+      "Allied aviation"
+    ],
+    "summary": "Japanese aircraft attacked as a reinforcement echelon unloaded. USS Fuller was damaged and suffered casualties. The official Navy chronology also names USS President Jackson as a target.",
+    "sources": [
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      },
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      },
+      {
+        "title": "Robert J. Bulkley Jr., At Close Quarters, Treasury and Bougainville operations",
+        "url": "https://www.ibiblio.org/hyperwar/USN/CloseQuarters/PT-3.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-08-japanese-air-attack-on-the-torokina-fleet",
+    "aliases": [],
+    "researchNotes": [
+      "This daylight action preceded the evening attack that damaged USS Birmingham."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-japanese-air-attack-damages-birmingham-1943-11-08",
+    "title": "Bombs and a torpedo damage USS Birmingham",
+    "startDate": "1943-11-08",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Waters off Bougainville, Solomons",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Japanese aircraft struck Rear Admiral DuBose's cruiser and destroyer force in the evening. USS Birmingham sustained bomb and aerial torpedo damage and remained afloat and under power.",
+    "sources": [
+      {
+        "title": "U.S. Navy Bureau of Ships, USS Birmingham War Damage Report No. 48, November 8, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/WarDamageReports/WarDamageReportCL62/WarDamageReportCL62.html"
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 32)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=32"
+      },
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-08-japanese-air-attack-on-the-torokina-fleet",
+    "aliases": [],
+    "researchNotes": [
+      "The ship's damage report confirms a torpedo hit in addition to the bomb damage."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-montgomery-carrier-group-sorties-from-espiritu-santo-1943-11-08",
+    "title": "Montgomery's carriers sail from Espiritu Santo for the Rabaul operation",
+    "startDate": "1943-11-08",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Espiritu Santo, New Hebrides",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Essex, Bunker Hill and Independence got underway with their screen for the coordinated attack on Rabaul.",
+    "sources": [
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 35)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=35"
+      },
+      {
+        "title": "U.S. Army, Cartwheel: The Reduction of Rabaul, Bougainville and the first carrier raids",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-13.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-11-second-carrier-strike-on-rabaul",
+    "aliases": [],
+    "researchNotes": [
+      "The Office of Naval Intelligence dates the departure to November 8."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-bluefish-attacks-japanese-convoy-and-sinks-kyokuei-maru-1943-11-08",
+    "title": "USS Bluefish sinks the tanker Kyokuei Maru",
+    "startDate": "1943-11-08",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "South China Sea",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Bluefish attacked a Japanese convoy and sank the tanker Kyokuei Maru. The escort Tsushima counterattacked without damaging the submarine.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The Navy chronology records one confirmed sinking and rejects the additional hits reported by Bluefish."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-rasher-sinks-tango-maru-and-evades-escort-1943-11-08",
+    "title": "USS Rasher sinks Tango Maru and evades its escort",
+    "startDate": "1943-11-08",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Makassar Strait, Netherlands East Indies",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Rasher torpedoed and sank the Japanese tanker Tango Maru. Japanese auxiliary submarine chaser Cha 41 counterattacked, and the submarine escaped.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The action occurred on November 8, before Rasher's separate attack the next day."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-munda-dive-bombers-strike-laruma-survivors-1943-11-09",
+    "title": "Allied dive bombers strike the Laruma River area",
+    "startDate": "1943-11-09",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Laruma River, Bougainville",
+    "branches": [
+      "U.S. naval aviation",
+      "U.S. Marine Corps aviation"
+    ],
+    "summary": "Aircraft from Munda bombed and strafed the ground between the Marine lines and the Laruma. Patrols from the 21st Marines subsequently searched the area where survivors of the Japanese landing had withdrawn.",
+    "sources": [
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, the Torokina landings",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-2.html"
+      },
+      {
+        "title": "U.S. Army, Chronology 1941–1945, Pacific operations in November 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-11-07-battle-of-koromokina-lagoon",
+    "aliases": [],
+    "researchNotes": [
+      "The Marine and Army histories date this follow-up strike to November 9."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-raiders-repel-dawn-approach-to-piva-trail-block-1943-11-09",
+    "title": "Japanese troops come under fire near the Piva trail block at dawn",
+    "startDate": "1943-11-09",
+    "endDate": null,
+    "category": "skirmish",
+    "conflict": "World War II",
+    "location": "Piva Trail, Bougainville",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "Companies M and I held the block overnight. Japanese troops advanced close to it by first light. Marine artillery shelled the approaches, and Japanese parties closer to the line fired on the Raiders when they began advancing.",
+    "sources": [
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, the Torokina landings",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-2.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-11-07-battle-of-piva-trail",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-companies-l-and-f-fight-for-the-piva-corridor-1943-11-09",
+    "title": "Raider Companies L and F fight through the Piva corridor",
+    "startDate": "1943-11-09",
+    "endDate": null,
+    "category": "skirmish",
+    "conflict": "World War II",
+    "location": "Piva Trail, Bougainville",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "The two Raider companies attacked after an artillery preparation by the 12th Marines. Japanese fire and the narrow ground between swamps held up the advance before the Marines resumed it later in the morning.",
+    "sources": [
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, the Torokina landings",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-2.html"
+      },
+      {
+        "title": "U.S. Army, Cartwheel: The Reduction of Rabaul, Bougainville and the first carrier raids",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-13.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-11-07-battle-of-piva-trail",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-company-k-counters-piva-flank-attack-1943-11-09",
+    "title": "Company K helps stop a Japanese counterattack on the Piva right flank",
+    "startDate": "1943-11-09",
+    "endDate": null,
+    "category": "skirmish",
+    "conflict": "World War II",
+    "location": "Piva Trail, Bougainville",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "Colonel Edward Craig sent Company K into the gap between the advancing Raiders. The 9th Marines' Weapons Company reinforced the line and helped stop the Japanese attack on that flank.",
+    "sources": [
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-nov08-14-companies-l-and-f-fight-for-the-piva-corridor-1943-11-09",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-raiders-reach-piva-numa-numa-junction-1943-11-09",
+    "title": "Marine Raiders seize the Piva–Numa Numa trail junction",
+    "startDate": "1943-11-09",
+    "endDate": null,
+    "category": "skirmish",
+    "conflict": "World War II",
+    "location": "Piva and Numa Numa trail junction, Bougainville",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "Japanese resistance gave way around midday. The Raiders fought through scattered opposition, reached the junction in the afternoon and found a Japanese camp abandoned nearby.",
+    "sources": [
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, the Torokina landings",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-2.html"
+      },
+      {
+        "title": "U.S. Army, Chronology 1941–1945, Pacific operations in November 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-11-07-battle-of-piva-trail",
+    "aliases": [],
+    "researchNotes": [
+      "Piva Village itself was entered on November 10."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-company-k-scouts-piva-village-overnight-1943-11-09",
+    "title": "A Marine Raider patrol scouts the route to Piva Village overnight",
+    "startDate": "1943-11-09",
+    "endDate": "1943-11-10",
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Piva Trail and Piva Village, Bougainville",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "Company K of the 3rd Raiders sent a patrol ahead of the planned air strike and infantry move. It returned on November 10 without reporting enemy contact.",
+    "sources": [
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-11-07-battle-of-piva-trail",
+    "aliases": [],
+    "researchNotes": [
+      "The Marine account describes this as an overnight patrol before the November 10 strike."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-148th-infantry-relieves-marine-western-flank-1943-11-09",
+    "title": "The 148th Infantry takes over Bougainville's western perimeter",
+    "startDate": "1943-11-09",
+    "endDate": "1943-11-10",
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Laruma and Koromokina sector, Bougainville",
+    "branches": [
+      "Army",
+      "Marine Corps"
+    ],
+    "summary": "The 148th Infantry took responsibility for the western sector, freeing Marine units to shift east. Fry's 1st Battalion, 21st Marines remained temporarily under Army control there.",
+    "sources": [
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      },
+      {
+        "title": "U.S. Army, Cartwheel: The Reduction of Rabaul, Bougainville and the first carrier raids",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-13.html"
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, the Torokina landings",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-2.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-nov08-14-148th-regimental-combat-team-lands-1943-11-08",
+    "aliases": [],
+    "researchNotes": [
+      "The handover began November 9 and the relief was completed November 10."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-geiger-assumes-first-marine-amphibious-corps-command-1943-11-09",
+    "title": "Roy Geiger assumes command of I Marine Amphibious Corps on Bougainville",
+    "startDate": "1943-11-09",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Cape Torokina, Bougainville",
+    "branches": [
+      "Marine Corps",
+      "Army"
+    ],
+    "summary": "Major General Roy S. Geiger relieved Lieutenant General Alexander A. Vandegrift and assumed command of Allied forces ashore on Bougainville.",
+    "sources": [
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, the Torokina landings",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-2.html"
+      },
+      {
+        "title": "U.S. Army, Cartwheel: The Reduction of Rabaul, Bougainville and the first carrier raids",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-13.html"
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, campaign chronology",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-III.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [],
+    "researchNotes": [
+      "The November 9 assumption of command and the November 8 arrival of the Army's first echelon were distinct events."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-captain-hill-occupies-white-rock-1943-11-09",
+    "title": "Captain Hill's Australian company takes over White Rock",
+    "startDate": "1943-11-09",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "White Rock, Huon Peninsula, New Guinea",
+    "branches": [
+      "Australian forces"
+    ],
+    "summary": "A 2/48th Battalion company led by Captain D. P. Hill occupied White Rock after Gregory's patrol fought there the previous day.",
+    "sources": [
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 13)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=13"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-nov08-14-gregory-patrol-fights-at-white-rock-1943-11-08",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-papuan-patrol-observes-bonga-and-lakona-movements-1943-11-09",
+    "title": "Papuan soldiers scout Japanese movement north of Bonga",
+    "startDate": "1943-11-09",
+    "endDate": "1943-11-11",
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Bonga and Lakona approaches, Huon Peninsula, New Guinea",
+    "branches": [
+      "Papuan Infantry Battalion"
+    ],
+    "summary": "Five Papuan soldiers watched Japanese troops moving along the coastal route toward Bonga and Lakona. They withdrew when Japanese sentries spotted the patrol and raised an alarm.",
+    "sources": [
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 14)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=14"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-oct16-31-finsch-counterattack-1943-10-16",
+    "aliases": [],
+    "researchNotes": [
+      "Dexter dates the patrol between November 9 and 11."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-no-8-squadron-beaufort-torpedo-raid-rabaul-1943-11-09",
+    "title": "Three Australian Beauforts attack shipping in Simpson Harbor",
+    "startDate": "1943-11-09",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Simpson Harbor, Rabaul, New Britain",
+    "branches": [
+      "Royal Australian Air Force",
+      "Royal Australian Navy"
+    ],
+    "summary": "Three No. 8 Squadron Beauforts reached the harbor after midnight and attacked Japanese shipping under heavy antiaircraft fire. The aircraft flown by Squadron Leader Owen Price was lost with its crew. The other two returned to Kiriwina.",
+    "sources": [
+      {
+        "title": "George Odgers, Air War Against Japan, Australian official history, air assault on Rabaul (scan page 15)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070555/document/5519838.PDF#page=15"
+      },
+      {
+        "title": "George Odgers, Air War Against Japan, Australian official history, air assault on Rabaul (scan page 16)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070555/document/5519838.PDF#page=16"
+      },
+      {
+        "title": "Aviation Heritage Museum, Owen Price and his wartime citation",
+        "url": "https://aviationmuseumwa.org.au/afcraaf-roll/price-owen-271702/"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The operation was planned for the night of November 8. The Australian official history dates the crew losses to November 9."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-alexishafen-combined-bomber-fighter-raid-1943-11-09",
+    "title": "Fifth Air Force bombers hit Alexishafen and engage Japanese fighters",
+    "startDate": "1943-11-09",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Alexishafen, New Guinea",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "More than forty B-25s and A-20s attacked Alexishafen with P-38 and P-47 escort. U.S. records report aircraft destroyed on the field and fighter combat with Japanese interceptors.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 9, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=244"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "Air victory figures in the chronology are wartime claims."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-fighters-engage-over-sek-harbor-and-lae-1943-11-09",
+    "title": "U.S. fighters report air battles from Sek Harbor to the Markham Valley",
+    "startDate": "1943-11-09",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Sek Harbor, Markham Valley and Lae, New Guinea",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Fifth Air Force fighter patrols engaged Japanese aircraft near Sek Harbor, in the Markham Valley and at Lae.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 9, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=244"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The air chronology groups the several contacts, and the claims are attributed to U.S. crews."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-mitchells-attack-fuel-and-shipping-at-rein-bay-1943-11-09",
+    "title": "Army Mitchells strike fuel and shipping at Rein Bay",
+    "startDate": "1943-11-09",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Rein Bay, north coast of New Britain",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Fifth Air Force B-25s attacked a fuel dump and Japanese shipping in the Rein Bay area.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 9, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=244"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-warhawks-hit-gasmata-dumps-1943-11-09",
+    "title": "P-40s bomb Japanese dumps near Gasmata",
+    "startDate": "1943-11-09",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Gasmata, New Britain",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Fifth Air Force P-40s attacked Japanese supply dumps in the Gasmata area.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 9, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=244"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-liberator-patrol-reports-attack-near-kavieng-1943-11-09",
+    "title": "Army B-24 patrol attacks a reported destroyer near Kavieng",
+    "startDate": "1943-11-09",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Near Kavieng, New Ireland",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "B-24 crews on patrol reported attacking and sinking a vessel they identified as a Japanese destroyer.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 9, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=244"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The combat chronology records the sinking as an aircrew claim. The ship's identity and loss remain unconfirmed."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-mitchells-hit-kieta-and-buka-november-ninth-1943-11-09",
+    "title": "Army Mitchells strike Kieta and Buka on November 9",
+    "startDate": "1943-11-09",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Kieta and Buka, Bougainville area",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Thirteenth Air Force B-25s bombed Kieta and attacked Buka airfield.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 9, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=244"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-liberators-strike-kara-and-kahili-november-ninth-1943-11-09",
+    "title": "U.S. Liberators bomb Kara and Kahili airfields",
+    "startDate": "1943-11-09",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Kara and Kahili, southern Bougainville",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "More than twenty Thirteenth Air Force B-24s struck the two Japanese airfields during Allied efforts to limit attacks on the Bougainville beachhead.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 9, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=244"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-airacobras-join-naval-aircraft-at-kara-and-ballale-1943-11-09",
+    "title": "Army and Navy aircraft strike Kara and Ballale",
+    "startDate": "1943-11-09",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Kara, Bougainville, and Ballale, Shortland Islands",
+    "branches": [
+      "U.S. Army Air Forces",
+      "U.S. naval aviation"
+    ],
+    "summary": "U.S. P-39 fighters joined Navy aircraft in attacks on the Kara and Ballale airfields.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 9, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=244"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [],
+    "researchNotes": [
+      "This mission is listed separately from the heavy bomber strike on Kara and Kahili."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-du-bose-repels-overnight-attack-off-treasuries-1943-11-09",
+    "title": "USS Mobile and DuBose's ships repel a second air attack",
+    "startDate": "1943-11-09",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Waters off the Treasury Islands, Solomons",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Japanese bombers renewed their attack after midnight. USS Mobile evaded an apparent torpedo, and the cruiser and destroyer group came through the later attacks without additional hits.",
+    "sources": [
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 33)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=33"
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 34)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=34"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-nov08-14-japanese-air-attack-damages-birmingham-1943-11-08",
+    "aliases": [],
+    "researchNotes": [
+      "The Office of Naval Intelligence dates the renewed fighting to the early hours of November 9."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-sherman-sails-for-second-rabaul-carrier-raid-1943-11-09",
+    "title": "Saratoga and Princeton depart for the second Rabaul strike",
+    "startDate": "1943-11-09",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Espiritu Santo, New Hebrides",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Sherman's carrier force sailed from Espiritu Santo after replenishing. It proceeded north separately from Montgomery's carrier group for the November 11 operation.",
+    "sources": [
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 35)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=35"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-11-second-carrier-strike-on-rabaul",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-rasher-attacks-toa-maru-1943-11-09",
+    "title": "USS Rasher attacks the Japanese oiler Toa Maru",
+    "startDate": "1943-11-09",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Makassar Strait, en route to Balikpapan",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "The U.S. submarine attempted to torpedo the Japanese fleet oiler Toa Maru. The oiler was undamaged.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-sargo-sinks-taga-maru-1943-11-09",
+    "title": "USS Sargo sinks the Japanese cargo ship Taga Maru",
+    "startDate": "1943-11-09",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Luzon Strait approaches, south of Taiwan",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "The Navy chronology credits Sargo with the sinking of the Japanese Army cargo ship Taga Maru.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-seawolf-attacks-hokuriku-maru-1943-11-09",
+    "title": "USS Seawolf attacks Hokuriku Maru",
+    "startDate": "1943-11-09",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "South China Sea, southwest of Taiwan",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Seawolf attacked the Japanese cargo ship Hokuriku Maru. The Navy chronology records no damage to the vessel.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-munda-marine-aircraft-support-piva-advance-1943-11-10",
+    "title": "Marine torpedo bombers strike ahead of the advance to Piva Village",
+    "startDate": "1943-11-10",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Numa Numa Trail, Bougainville",
+    "branches": [
+      "U.S. Marine Corps aviation",
+      "Marine Corps"
+    ],
+    "summary": "Aircraft from Marine squadrons VMTB-143 and VMTB-233 attacked ahead of the 9th Marines after the overnight scout patrol returned. A Marine liaison party helped guide the aircraft from the ground.",
+    "sources": [
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      },
+      {
+        "title": "U.S. Air Force Historical Study No. 86, air support of the Torokina beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/AAF/AAFHS/AAFHS-86.pdf#page=102"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-11-07-battle-of-piva-trail",
+    "aliases": [],
+    "researchNotes": [
+      "The Marine operational history gives twelve aircraft. The Air Force study also records the strike in close support of the infantry."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-ninth-marines-occupy-piva-village-1943-11-10",
+    "title": "The 9th Marines take Piva Village",
+    "startDate": "1943-11-10",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Piva Village and Numa Numa Trail, Bougainville",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "The 2nd and 1st Battalions, 9th Marines passed through the Raider lines and advanced into Piva Village without organized opposition. They established positions beyond the village and sent out patrols.",
+    "sources": [
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, the Torokina landings",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-2.html"
+      },
+      {
+        "title": "U.S. Army, Cartwheel: The Reduction of Rabaul, Bougainville and the first carrier raids",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-13.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-11-07-battle-of-piva-trail",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-raid-regiment-withdraws-into-torokina-reserve-1943-11-10",
+    "title": "The 2nd Raider Regiment returns to reserve after the Piva fighting",
+    "startDate": "1943-11-10",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Torokina perimeter, Bougainville",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "The 9th Marines took over the forward position. The 2nd Raider Regiment pulled back from the trail block and became the division reserve.",
+    "sources": [
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      },
+      {
+        "title": "Jon T. Hoffman, From Makin to Bougainville: Marine Raiders in the Pacific War",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-C-Raiders/index.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-11-07-battle-of-piva-trail",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-lieutenant-white-lost-near-kankiryo-1943-11-10",
+    "title": "Japanese fire hits Lieutenant White's patrol near Kankiryo",
+    "startDate": "1943-11-10",
+    "endDate": null,
+    "category": "skirmish",
+    "conflict": "World War II",
+    "location": "Japanese Mule Track, Ramu Valley, New Guinea",
+    "branches": [
+      "Australian forces"
+    ],
+    "summary": "White and two Australian pioneers advanced along the track after earlier reconnaissance. They came under machine-gun fire and White was hit. He was presumed killed on November 10.",
+    "sources": [
+      {
+        "title": "David Dexter, The New Guinea Offensives, In the Ramu Valley (scan page 38)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070191/document/5519517.PDF#page=38"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-nov08-14-white-advances-beyond-toms-post-1943-11-08",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-bena-force-stands-down-1943-11-10",
+    "title": "Bena Force is disbanded in the New Guinea highlands",
+    "startDate": "1943-11-10",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Bena and Faita, New Guinea",
+    "branches": [
+      "Australian forces"
+    ],
+    "summary": "Bena Force stood down and the 2/2nd Commando Squadron came under the Australian 7th Division for reconnaissance and protection duties in the highlands.",
+    "sources": [
+      {
+        "title": "David Dexter, The New Guinea Offensives, In the Ramu Valley (scan page 39)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070191/document/5519517.PDF#page=39"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The official history records the scheduled change at 6 a.m. on November 10."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-army-liberators-bomb-lakunai-november-tenth-1943-11-10",
+    "title": "Fifth Air Force Liberators bomb Lakunai airfield",
+    "startDate": "1943-11-10",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Lakunai, Rabaul, New Britain",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "U.S. B-24s struck the Japanese airfield at Lakunai during the buildup to the second carrier raid.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 10, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=245"
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 35)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=35"
+      },
+      {
+        "title": "U.S. Army, Cartwheel: The Reduction of Rabaul, Bougainville and the first carrier raids",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-13.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-liberators-hit-duke-of-york-airstrip-1943-11-10",
+    "title": "U.S. Liberators attack a new landing ground in the Duke of York Islands",
+    "startDate": "1943-11-10",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Duke of York Islands, Bismarck Archipelago",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Fifth Air Force B-24s attacked a newly identified Japanese landing ground between New Britain and New Ireland.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 10, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=245"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-beauforts-bomb-vunakanau-after-dark-1943-11-10",
+    "title": "No. 6 Squadron Beauforts bomb Vunakanau at night",
+    "startDate": "1943-11-10",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Vunakanau airfield, New Britain",
+    "branches": [
+      "Royal Australian Air Force"
+    ],
+    "summary": "Australian Beauforts struck the airfield and aircraft dispersal areas. The raid preceded the heavier coordinated effort against Rabaul on November 11.",
+    "sources": [
+      {
+        "title": "George Odgers, Air War Against Japan, Australian official history, air assault on Rabaul (scan page 17)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070555/document/5519838.PDF#page=17"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "Odgers dates the mission to the night of November 10."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-fifth-air-force-returns-to-alexishafen-1943-11-10",
+    "title": "Fifth Air Force Mitchells return to Alexishafen",
+    "startDate": "1943-11-10",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Alexishafen, New Guinea",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "U.S. B-25s bombed the Japanese airfield following a larger Allied attack there the previous day.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 10, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=245"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-thirteenth-air-force-strikes-kara-and-ballale-1943-11-10",
+    "title": "Army Mitchells strike Kara and Ballale on November 10",
+    "startDate": "1943-11-10",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Kara, Bougainville, and Ballale, Shortland Islands",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "More than twenty Thirteenth Air Force B-25s took part in operations against Kara and Ballale airfields and coastal shipping.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 10, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=245"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-mitchells-strike-shipping-off-tarlena-1943-11-10",
+    "title": "U.S. Mitchells attack shipping between Suhane Island and Tarlena",
+    "startDate": "1943-11-10",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Southern Bougainville coastal waters",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "U.S. B-25s attacked Japanese shipping in the Suhane Island–Tarlena area during the day's operations.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 10, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=245"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-nov08-14-thirteenth-air-force-strikes-kara-and-ballale-1943-11-10",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-u-s-bomber-accidentally-damages-albacore-1943-11-10",
+    "title": "A U.S. bomber mistakenly attacks USS Albacore",
+    "startDate": "1943-11-10",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Off New Ireland, Bismarck Archipelago",
+    "branches": [
+      "Navy",
+      "U.S. Army Air Forces"
+    ],
+    "summary": "An American four-engine bomber damaged the submarine Albacore in a mistaken attack. The submarine remained on patrol.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The Navy chronology identifies the attacker as American but gives no squadron."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-scamp-torpedoes-tokyo-maru-1943-11-10",
+    "title": "USS Scamp torpedoes Tokyo Maru north of New Ireland",
+    "startDate": "1943-11-10",
+    "endDate": "1943-11-12",
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Bismarck Sea approaches between Kavieng and Truk",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Scamp torpedoed the Japanese transport Tokyo Maru. Mitakesan Maru took the transport in tow, and Tokyo Maru sank on November 12.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      },
+      {
+        "title": "USS Scamp, fifth war patrol report and Navy assessment",
+        "url": "https://www.wwiisubs.com/download/SS-277_SCAMP.pdf#page=126"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The Navy chronology gives two positions for the same November 12 loss. The attack and sinking are documented as a single episode."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-barb-attacks-keelung-sasebo-convoy-1943-11-10",
+    "title": "USS Barb damages Nishi Maru in a Japanese convoy",
+    "startDate": "1943-11-10",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "East China Sea, on the Keelung–Sasebo route",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Barb damaged Nishi Maru and attacked Yamahagi Maru without hitting that ship. Japanese auxiliary minesweeper No. 7 Toshi Maru counterattacked without damaging Barb.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-giyu-maru-sinks-at-matchin-bay-1943-11-10",
+    "title": "Giyu Maru sinks in Matchin Bay after the November 4 air attack",
+    "startDate": "1943-11-10",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Matchin Bay, Bougainville",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "The Japanese cargo ship sank in Matchin Bay six days after U.S. Navy fighters damaged it there.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-nov01-07-navy-fighters-damage-giyu-maru-1943-11-04",
+    "aliases": [],
+    "researchNotes": [
+      "The November 4 attack and the November 10 loss are separately dated in the Navy chronology."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-narwhal-attacks-japanese-escorts-in-mindanao-sea-1943-11-10",
+    "title": "USS Narwhal exchanges fire with Japanese escorts in the Mindanao Sea",
+    "startDate": "1943-11-10",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Mindanao Sea, Philippines",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Narwhal attacked an escort while submerged on its way to a supply rendezvous. The submarine's patrol report records gunfire and depth charges from the Japanese vessels. Its attack had no confirmed result.",
+    "sources": [
+      {
+        "title": "USS Narwhal, seventh war patrol report, encounters in the Mindanao Sea",
+        "url": "https://www.wwiisubs.com/download/SS-167_NARWHAL_Part1.pdf#page=146"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The patrol report dates this encounter on the evening of November 10."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-second-battalion-21st-marines-lands-torokina-1943-11-11",
+    "title": "The 2nd Battalion, 21st Marines lands at Torokina",
+    "startDate": "1943-11-11",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Cape Torokina, Bougainville",
+    "branches": [
+      "Marine Corps",
+      "Navy"
+    ],
+    "summary": "Lieutenant Colonel Eustace Smoak's battalion and the 21st Marines regimental command group arrived at the beachhead. The battalion would soon move to support the inland advance.",
+    "sources": [
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, the Torokina landings",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-2.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-third-battalion-clears-lateral-road-bougainville-1943-11-11",
+    "title": "The 3rd Marines extend the lateral road across the Bougainville perimeter",
+    "startDate": "1943-11-11",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Between the 37th Division and 9th Marines sectors, Bougainville",
+    "branches": [
+      "Marine Corps",
+      "Army"
+    ],
+    "summary": "The 3rd Battalion, 3rd Marines worked on the lateral road while the regiment's 2nd Battalion moved to cover the road and the interval between adjoining sectors.",
+    "sources": [
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, the Torokina landings",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-2.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-pabu-leads-civilians-to-australian-lines-1943-11-11",
+    "title": "Papuan scout Pabu leads civilians from Bonga to Australian lines",
+    "startDate": "1943-11-11",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Bonga area, Huon Peninsula, New Guinea",
+    "branches": [
+      "Australian forces",
+      "New Guinean scouts and carriers"
+    ],
+    "summary": "A local scout named Pabu brought approximately ninety people into the 2/32nd Battalion's lines. Pabu and two Australian New Guinea Administrative Unit scouts also reported Japanese supply movement near the Sowi and Masaweng rivers.",
+    "sources": [
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 14)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=14"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-oct16-31-finsch-counterattack-1943-10-16",
+    "aliases": [],
+    "researchNotes": [
+      "The official history names Pabu and dates the group's arrival to November 11."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-fifth-air-force-returns-to-lakunai-1943-11-11",
+    "title": "Fifth Air Force Liberators attack Lakunai on November 11",
+    "startDate": "1943-11-11",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Lakunai, Rabaul, New Britain",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Fifth Air Force B-24s bombed Lakunai during the day's Allied operations against Rabaul.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 11, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=245"
+      },
+      {
+        "title": "U.S. Army, Cartwheel: The Reduction of Rabaul, Bougainville and the first carrier raids",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-13.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-11-second-carrier-strike-on-rabaul",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-matchin-bay-barge-and-shore-strafing-1943-11-11",
+    "title": "Army and Navy aircraft attack barges in Matchin Bay",
+    "startDate": "1943-11-11",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Matchin Bay, Bougainville",
+    "branches": [
+      "U.S. Army Air Forces",
+      "U.S. naval aviation"
+    ],
+    "summary": "Thirteenth Air Force B-25s and Navy Corsairs attacked barges and shore installations in Matchin Bay.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 11, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=245"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-p39s-strafe-bogadjim-1943-11-11",
+    "title": "Fifth Air Force P-39s strafe near Bogadjim",
+    "startDate": "1943-11-11",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Bogadjim, New Guinea",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "American Airacobras attacked targets near Bogadjim while other Fifth Air Force units operated against Madang.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 11, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=245"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-mitchells-hit-madang-area-1943-11-11",
+    "title": "Fifth Air Force Mitchells bomb the Madang area",
+    "startDate": "1943-11-11",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Madang, New Guinea",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Fifth Air Force B-25s struck targets in the Madang area during Allied air operations along the New Guinea coast.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 11, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=245"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-japanese-aircraft-bomb-nanumea-1943-11-11",
+    "title": "Japanese aircraft bomb the Seventh Air Force base on Nanumea",
+    "startDate": "1943-11-11",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Nanumea, Ellice Islands (Tuvalu)",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Japanese aircraft struck the Nanumea airfield and damaged or destroyed several aircraft, including a B-24 reported in the Seventh Air Force account.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 11, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=245"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The strike preceded the U.S. bomber offensive supporting the Gilbert Islands landings."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-japanese-ships-fire-at-narwhal-after-midnight-1943-11-11",
+    "title": "Japanese ships fire on USS Narwhal after midnight",
+    "startDate": "1943-11-11",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Mindanao Sea approaches to the Sulu Sea, Philippines",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Narwhal encountered two vessels astern and came under gunfire after midnight. The submarine broke contact and continued toward Mindoro.",
+    "sources": [
+      {
+        "title": "USS Narwhal, seventh war patrol report, encounters in the Mindanao Sea",
+        "url": "https://www.wwiisubs.com/download/SS-167_NARWHAL_Part1.pdf#page=146"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-nov08-14-narwhal-attacks-japanese-escorts-in-mindanao-sea-1943-11-10",
+    "aliases": [],
+    "researchNotes": [
+      "The patrol report records this as a renewed contact early on November 11 local time."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-saratoga-and-princeton-attack-rabaul-november-eleventh-1943-11-11",
+    "title": "Saratoga and Princeton send the first carrier strike of the day against Rabaul",
+    "startDate": "1943-11-11",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Simpson Harbor and approaches, Rabaul",
+    "branches": [
+      "U.S. naval aviation"
+    ],
+    "summary": "Sherman's aircraft attacked Japanese warships in the Rabaul area in poor weather. His fighter escort fought Japanese interceptors on the return through St. George's Channel.",
+    "sources": [
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 35)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=35"
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 37)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=37"
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 38)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=38"
+      },
+      {
+        "title": "U.S. Army, Cartwheel: The Reduction of Rabaul, Bougainville and the first carrier raids",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-13.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-11-second-carrier-strike-on-rabaul",
+    "aliases": [],
+    "researchNotes": [
+      "Aircrew reports described several ships struck. Vessel names and confirmed damage follow the later naval accounts."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-essex-air-group-strikes-rabaul-1943-11-11",
+    "title": "USS Essex aircraft attack ships and waterfront targets at Rabaul",
+    "startDate": "1943-11-11",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Simpson Harbor, Karavia Bay and Matupi, Rabaul",
+    "branches": [
+      "U.S. naval aviation"
+    ],
+    "summary": "Air Group 9 began Montgomery's attack. Its bombers attacked Japanese cruisers and destroyers and its fighters strafed shipping and dock areas.",
+    "sources": [
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 38)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=38"
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 39)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=39"
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 40)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=40"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-11-second-carrier-strike-on-rabaul",
+    "aliases": [],
+    "researchNotes": [
+      "This entry follows the ship and shore targets reported in Essex's wartime account."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-bunker-hill-air-group-attacks-rabaul-1943-11-11",
+    "title": "USS Bunker Hill aircraft attack Japanese ships and meet fighters at Rabaul",
+    "startDate": "1943-11-11",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Rabaul, Blanche Bay and approaches",
+    "branches": [
+      "U.S. naval aviation"
+    ],
+    "summary": "Bunker Hill's dive bombers and torpedo aircraft attacked Japanese ships. Returning crews fought Japanese fighters. The torpedo squadron reported release failures and no observed torpedo explosions.",
+    "sources": [
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 41)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=41"
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 42)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=42"
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 43)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=43"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-11-second-carrier-strike-on-rabaul",
+    "aliases": [],
+    "researchNotes": [
+      "The ONI account distinguishes the Bunker Hill group's reports from the results of the other air groups."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-independence-air-group-attacks-off-duke-of-york-islands-1943-11-11",
+    "title": "USS Independence aircraft attack warships near the Duke of York Islands",
+    "startDate": "1943-11-11",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Approaches to the Duke of York Islands, Bismarck Archipelago",
+    "branches": [
+      "U.S. naval aviation"
+    ],
+    "summary": "Independence's torpedo bombers and fighters attacked a Japanese cruiser and destroyer. Japanese fighters engaged the group during its withdrawal.",
+    "sources": [
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 43)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=43"
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 44)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=44"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-11-second-carrier-strike-on-rabaul",
+    "aliases": [],
+    "researchNotes": [
+      "The Office of Naval Intelligence recorded uncertain results on the ships and aircraft losses from the encounter."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-independence-fighter-pilot-marsh-lost-on-return-1943-11-11",
+    "title": "A Hellcat pilot from Independence is lost while escorting returning Avengers",
+    "startDate": "1943-11-11",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Waters between New Britain and New Ireland",
+    "branches": [
+      "U.S. naval aviation"
+    ],
+    "summary": "Lieutenant E. W. Marsh fought Japanese fighters while escorting a group of returning torpedo bombers. His damaged aircraft crashed after he bailed out, and the wartime report could not establish his fate.",
+    "sources": [
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 44)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=44"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-nov08-14-independence-air-group-attacks-off-duke-of-york-islands-1943-11-11",
+    "aliases": [],
+    "researchNotes": [
+      "The Office of Naval Intelligence described this as a separate air combat during the withdrawal."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-land-fighters-cover-the-november-eleventh-carrier-groups-1943-11-11",
+    "title": "Land-based fighters cover the Rabaul carrier groups",
+    "startDate": "1943-11-11",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Waters off Bougainville and New Britain",
+    "branches": [
+      "U.S. naval aviation"
+    ],
+    "summary": "Navy fighters from bases in the Solomons provided part of the air cover for the two carrier forces. Aircraft from Munda and Segi Point took part in defending Montgomery's ships.",
+    "sources": [
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 46)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=46"
+      },
+      {
+        "title": "U.S. Army, Cartwheel: The Reduction of Rabaul, Bougainville and the first carrier raids",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-13.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-11-second-carrier-strike-on-rabaul",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-japanese-planes-attack-montgomery-carrier-group-1943-11-11",
+    "title": "Japanese aircraft counterattack Montgomery's carrier group",
+    "startDate": "1943-11-11",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Solomon Sea, west of Bougainville",
+    "branches": [
+      "U.S. naval aviation",
+      "Navy"
+    ],
+    "summary": "Japanese aircraft attacked the carrier force after the morning strike. Carrier fighters, land-based fighters and the ships' guns repelled the attack, and the planned afternoon strike was abandoned.",
+    "sources": [
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 46)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=46"
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 47)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=47"
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 48)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=48"
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 49)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=49"
+      },
+      {
+        "title": "U.S. Army, Cartwheel: The Reduction of Rabaul, Bougainville and the first carrier raids",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-13.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-11-second-carrier-strike-on-rabaul",
+    "aliases": [],
+    "researchNotes": [
+      "The wartime and postwar accounts give different air victory totals. The ships avoided serious damage."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-suzunami-sunk-in-second-rabaul-raid-1943-11-11",
+    "title": "U.S. carrier aircraft sink the destroyer Suzunami",
+    "startDate": "1943-11-11",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Rabaul harbor, New Britain",
+    "branches": [
+      "U.S. naval aviation"
+    ],
+    "summary": "Suzunami was sunk by U.S. carrier aircraft during the November 11 attacks on Rabaul.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      },
+      {
+        "title": "U.S. Strategic Bombing Survey, The Campaigns of the Pacific War, Rabaul carrier strike of November 11",
+        "url": "https://www.ibiblio.org/hyperwar/NHC/NewPDFs/USAAF/United%20States%20Strategic%20Bombing%20Survey/USSBS%20Campaigns%20of%20Pacific%20War.pdf#page=185"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-11-second-carrier-strike-on-rabaul",
+    "aliases": [],
+    "researchNotes": [
+      "This is the named Japanese destroyer loss recorded in the Navy chronology. The wartime U.S. report claimed additional losses."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-agano-yubari-and-destroyers-damaged-at-rabaul-1943-11-11",
+    "title": "U.S. air strikes damage Agano, Yubari and three Japanese destroyers",
+    "startDate": "1943-11-11",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Rabaul harbor and approaches, New Britain",
+    "branches": [
+      "U.S. naval aviation"
+    ],
+    "summary": "The Navy chronology lists damage to light cruisers Agano and Yubari and destroyers Naganami, Urakaze and Wakatsuki. Agano was torpedoed at sea by a U.S. submarine the following day.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      },
+      {
+        "title": "U.S. Strategic Bombing Survey, The Campaigns of the Pacific War, Rabaul carrier strike of November 11",
+        "url": "https://www.ibiblio.org/hyperwar/NHC/NewPDFs/USAAF/United%20States%20Strategic%20Bombing%20Survey/USSBS%20Campaigns%20of%20Pacific%20War.pdf#page=185"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-11-second-carrier-strike-on-rabaul",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-thirteenth-air-force-first-rabaul-strike-1943-11-11",
+    "title": "Thirteenth Air Force Liberators join the combined Rabaul attack",
+    "startDate": "1943-11-11",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Rabaul, New Britain",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "B-24s took part in the same day's Allied operations at Rabaul. The official Army Air Forces chronology identifies this as the Thirteenth Air Force's first strike on Rabaul.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 11, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=245"
+      },
+      {
+        "title": "U.S. Army, Cartwheel: The Reduction of Rabaul, Bougainville and the first carrier raids",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-13.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-11-second-carrier-strike-on-rabaul",
+    "aliases": [],
+    "researchNotes": [
+      "The Navy carrier groups, Fifth Air Force and Australian aircraft also operated against Rabaul that day. Weather limited coordination."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-drum-attacks-japanese-depot-ship-hie-maru-1943-11-11",
+    "title": "USS Drum attacks the Truk–Rabaul convoy carrying Hie Maru",
+    "startDate": "1943-11-11",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Waters north of New Ireland, on the Truk–Rabaul route",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Drum attacked the Japanese submarine depot ship Hie Maru and escaped a depth-charge counterattack. The submarine's crew reported possible hits. The Navy chronology records that Hie Maru escaped damage in this encounter.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      },
+      {
+        "title": "USS Drum, eighth war patrol report, November 11 convoy encounter",
+        "url": "https://www.wwiisubs.com/download/SS-228_DRUM_Part1.pdf#page=164"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "U.S. aircraft damaged the ship later the same day. The eventual sinking took place later in November."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-liberator-damages-hie-maru-1943-11-11",
+    "title": "A B-24 damages Hie Maru after Drum's attack",
+    "startDate": "1943-11-11",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Waters on the Truk–Rabaul route",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "A U.S. Liberator bombed the convoy Drum had attacked and damaged the Japanese depot ship Hie Maru. The convoy reached Rabaul the following day.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-nov08-14-drum-attacks-japanese-depot-ship-hie-maru-1943-11-11",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-cape-san-juan-torpedoed-by-i21-1943-11-11",
+    "title": "Japanese submarine I-21 torpedoes the troopship Cape San Juan",
+    "startDate": "1943-11-11",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "South Pacific near Fiji, en route to Australia",
+    "branches": [
+      "Navy",
+      "Army"
+    ],
+    "summary": "The American troop transport was torpedoed while carrying U.S. Army personnel to Australia. People were killed in the attack and abandonment, and Allied ships and aircraft went to the aid of survivors.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      },
+      {
+        "title": "Office of the Chief of Naval Operations, wartime report on the torpedoing of Cape San Juan",
+        "url": "https://vesselhistory.marad.dot.gov/documents/CapeSanJuan_7172_001.pdf#page=1"
+      },
+      {
+        "title": "Office of the Chief of Naval Operations, Cape San Juan survivor rescue report",
+        "url": "https://vesselhistory.marad.dot.gov/documents/CapeSanJuan_7172_001.pdf#page=2"
+      },
+      {
+        "title": "Roland W. Charles, Troopships of World War II, Cape San Juan and the ship-time date",
+        "url": "https://88thinfantrydivisionarchive.com/troopships/troopshipsofworldwar2-391pgs.pdf#page=186"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The wartime Navy report and Cressman list November 11. Roland W. Charles's troopship history gives November 12 by the ship's time."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-cape-san-juan-multi-ship-rescue-1943-11-11",
+    "title": "Allied ships and aircraft rescue Cape San Juan survivors",
+    "startDate": "1943-11-11",
+    "endDate": "1943-11-13",
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Waters near Fiji, South Pacific",
+    "branches": [
+      "Navy",
+      "Army",
+      "U.S. naval aviation"
+    ],
+    "summary": "The merchant ship Edwin T. Meredith, U.S. Navy vessels and aircraft recovered survivors of the torpedoed troopship. The rescuers carried survivors to Fiji and New Caledonia.",
+    "sources": [
+      {
+        "title": "Office of the Chief of Naval Operations, Cape San Juan survivor rescue report",
+        "url": "https://vesselhistory.marad.dot.gov/documents/CapeSanJuan_7172_001.pdf#page=2"
+      },
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-nov08-14-cape-san-juan-torpedoed-by-i21-1943-11-11",
+    "aliases": [],
+    "researchNotes": [
+      "The rescue followed the torpedoing. War records use differing time conventions for the attack and subsequent pickups."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-capelin-sinks-kunitama-maru-off-ambon-1943-11-11",
+    "title": "USS Capelin sinks Kunitama Maru northwest of Ambon",
+    "startDate": "1943-11-11",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Northwest of Ambon, Netherlands East Indies",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Capelin attacked and sank the Japanese Army cargo vessel Kunitama Maru.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-sargo-sinks-kosei-maru-1943-11-11",
+    "title": "USS Sargo sinks the transport Kosei Maru",
+    "startDate": "1943-11-11",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "East of the Nansei Islands",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "The U.S. submarine sank the Japanese transport Kosei Maru east of the Nansei Islands.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-turnage-orders-trail-junction-outpost-1943-11-12",
+    "title": "Turnage orders a Marine outpost at the East–West and Numa Numa trail junction",
+    "startDate": "1943-11-12",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Numa Numa Trail, Bougainville",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "Major General Allen Turnage directed the 21st Marines to send a company to the junction beyond Piva. The assignment grew and Lieutenant Colonel Smoak was authorized to use his entire battalion.",
+    "sources": [
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, the Torokina landings",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-2.html"
+      },
+      {
+        "title": "U.S. Army, Cartwheel: The Reduction of Rabaul, Bougainville and the first carrier raids",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-13.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-11-13-battle-of-the-coconut-grove",
+    "aliases": [],
+    "researchNotes": [
+      "The order preceded the November 13 advance that met the Japanese on the trail."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-new-zealand-troops-declare-mono-clear-1943-11-12",
+    "title": "New Zealand troops declare Mono clear after the last major patrol contacts",
+    "startDate": "1943-11-12",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Mono, Treasury Islands",
+    "branches": [
+      "New Zealand Army"
+    ],
+    "summary": "The 8th Brigade's patrols searched caves, streams and jungle after the main fighting at Soanotalu. The New Zealand official history dates the brigade's clearance of the island to November 12. Isolated Japanese soldiers were still seen later.",
+    "sources": [
+      {
+        "title": "Oliver A. Gillespie, The Pacific, New Zealand official history, declaration of clearance on Mono",
+        "url": "https://www.22battalion.org.nz/publications/histories/pacific.pdf#page=278"
+      },
+      {
+        "title": "New Zealand Ministry for Culture and Heritage, the October 27 landing on Mono",
+        "url": "https://nzhistory.govt.nz/first-opposed-new-zealand-landing-since-gallipoli"
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, Treasury Islands and Choiseul",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-4.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-oct16-31-goodtime-1943-10-27",
+    "aliases": [],
+    "researchNotes": [
+      "The New Zealand government's shorter chronology gives November 7. The official campaign history describes a November 8 encounter and the clearance by November 12."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-australian-patrol-locates-japanese-position-on-green-ridge-1943-11-12",
+    "title": "An Australian patrol finds Green Ridge occupied",
+    "startDate": "1943-11-12",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Green Ridge at the Sisi Track junction, Huon Peninsula, New Guinea",
+    "branches": [
+      "Australian forces"
+    ],
+    "summary": "A 2/48th Battalion patrol reached the vicinity of Green Ridge and reported that Japanese troops held the ground near the Sattelberg Road and Sisi Track junction.",
+    "sources": [
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 13)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=13"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-oct16-31-finsch-counterattack-1943-10-16",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-brigadier-porter-takes-command-of-australian-24th-brigade-1943-11-12",
+    "title": "Brigadier Porter takes over the Australian 24th Brigade on the Huon Peninsula",
+    "startDate": "1943-11-12",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Finschhafen area, Huon Peninsula, New Guinea",
+    "branches": [
+      "Australian forces"
+    ],
+    "summary": "Brigadier S. H. W. C. Porter assumed command of the 24th Brigade during preparations for the next Australian offensive. He had reached the area from Buna with Lieutenant General Frank Berryman.",
+    "sources": [
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 14)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=14"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-oct16-31-finsch-counterattack-1943-10-16",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-army-medium-bombers-strike-finschhafen-saidor-coast-1943-11-12",
+    "title": "U.S. medium bombers attack the coast between Finschhafen and Saidor",
+    "startDate": "1943-11-12",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Finschhafen–Saidor coast, New Guinea",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Fifth Air Force Mitchell and Marauder crews bombed villages along the northeastern New Guinea coast during operations against Japanese forces in the region.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 12, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=246"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-oct16-31-finsch-counterattack-1943-10-16",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-army-liberators-attack-surabaya-and-ambon-1943-11-12",
+    "title": "U.S. Liberators attack targets at Surabaya and Ambon",
+    "startDate": "1943-11-12",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Surabaya, Java, and Ambon, Netherlands East Indies",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Fifth Air Force B-24s attacked targets on Java and at Ambon. The Navy chronology records damage to Japanese submarine chasers Ch 6 and Ch 10 at Surabaya.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 12, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=246"
+      },
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-mitchells-bomb-tarlena-and-matchin-bay-1943-11-12",
+    "title": "Mitchells bomb Tarlena and the Matchin Bay area",
+    "startDate": "1943-11-12",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Tarlena and Matchin Bay, Bougainville",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Thirteenth Air Force B-25s attacked Tarlena. A smaller group of Mitchells bombed the Matchin Bay area.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 12, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=246"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-lightnings-strafe-bonis-airfield-1943-11-12",
+    "title": "Eight P-38s strafe Bonis airfield",
+    "startDate": "1943-11-12",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Bonis, northern Bougainville",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Thirteenth Air Force P-38 fighters attacked the Japanese airfield on the Bonis Peninsula.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 12, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=246"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-scamp-torpedoes-cruiser-agano-1943-11-12",
+    "title": "USS Scamp damages the Japanese cruiser Agano",
+    "startDate": "1943-11-12",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Waters between Rabaul and Truk",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Scamp struck the cruiser Agano, which was heading to Truk after suffering damage in the Rabaul raid. The Japanese towed the cruiser to safety for repairs.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      },
+      {
+        "title": "USS Scamp, fifth war patrol report and Navy assessment",
+        "url": "https://www.wwiisubs.com/download/SS-277_SCAMP.pdf#page=126"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-nov08-14-agano-yubari-and-destroyers-damaged-at-rabaul-1943-11-11",
+    "aliases": [],
+    "researchNotes": [
+      "The carrier attack on November 11 and the submarine attack on November 12 inflicted separate damage."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-thresher-sinks-muko-maru-and-is-depth-charged-1943-11-12",
+    "title": "USS Thresher sinks Muko Maru and takes depth-charge damage",
+    "startDate": "1943-11-12",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "North of Truk, Caroline Islands",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Thresher sank the Japanese transport Muko Maru. Depth charges damaged the submarine, which then ended its patrol.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-harder-attacks-japanese-convoy-off-mariana-approaches-1943-11-12",
+    "title": "USS Harder sinks No. 11 Misago Maru and damages Hei Maru",
+    "startDate": "1943-11-12",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "North of the Marianas, western Pacific",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Harder attacked a convoy and sank the Japanese auxiliary minesweeper No. 11 Misago Maru. The attack also damaged the motor sailing vessel Hei Maru.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-japan-withdraws-carrier-aircraft-from-rabaul-1943-11-12",
+    "title": "Japan withdraws surviving carrier air groups from Rabaul",
+    "startDate": "1943-11-12",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Rabaul, New Britain, to Truk",
+    "branches": [
+      "Imperial Japanese Navy aviation"
+    ],
+    "summary": "Following the losses in fighting over Bougainville and near the American carrier groups, Admiral Mineichi Koga recalled surviving Japanese carrier aircraft to Truk. Japanese aircraft continued to operate at Rabaul.",
+    "sources": [
+      {
+        "title": "U.S. Army, Cartwheel: The Reduction of Rabaul, Bougainville and the first carrier raids",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-13.html"
+      },
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 12, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=246"
+      },
+      {
+        "title": "George Odgers, Air War Against Japan, Australian official history, air assault on Rabaul (scan page 17)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070555/document/5519838.PDF#page=17"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-11-second-carrier-strike-on-rabaul",
+    "aliases": [],
+    "researchNotes": [
+      "The U.S. Army campaign history dates the withdrawal to November 12."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-company-e-ambushed-at-coconut-grove-1943-11-13",
+    "title": "Japanese fire stops Company E at the Coconut Grove",
+    "startDate": "1943-11-13",
+    "endDate": null,
+    "category": "skirmish",
+    "conflict": "World War II",
+    "location": "Coconut Grove, south of the East–West and Numa Numa trail junction, Bougainville",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "Company E of the 21st Marines moved ahead of the battalion and ran into a Japanese position in the grove. Machine-gun and mortar fire pinned the lead company on the trail.",
+    "sources": [
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, the Torokina landings",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-2.html"
+      },
+      {
+        "title": "U.S. Army, Cartwheel: The Reduction of Rabaul, Bougainville and the first carrier raids",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-13.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-11-13-battle-of-the-coconut-grove",
+    "aliases": [],
+    "researchNotes": [
+      "This contact on the morning of November 13 opens the battle in the Marine operational history."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-company-g-reinforces-company-e-in-coconut-grove-1943-11-13",
+    "title": "Companies G and H support Company E at the Coconut Grove",
+    "startDate": "1943-11-13",
+    "endDate": null,
+    "category": "skirmish",
+    "conflict": "World War II",
+    "location": "Coconut Grove, Bougainville",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "Smoak sent Company G forward to aid the lead company and directed Company H to provide mortar support. Conflicting reports and interrupted communications hampered the battalion's attempt to join the companies.",
+    "sources": [
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, the Torokina landings",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-2.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-11-13-battle-of-the-coconut-grove",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-company-f-fights-through-coconut-grove-1943-11-13",
+    "title": "Company F becomes separated in the fighting at the Coconut Grove",
+    "startDate": "1943-11-13",
+    "endDate": null,
+    "category": "skirmish",
+    "conflict": "World War II",
+    "location": "Coconut Grove, Bougainville",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "Company F advanced to relieve Company E, missed it and moved into the Japanese position. It took heavy casualties before a runner made contact with the battalion and helped guide the company back at dusk.",
+    "sources": [
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, the Torokina landings",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-2.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-11-13-battle-of-the-coconut-grove",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-smoak-disengages-and-holds-numa-numa-trail-1943-11-13",
+    "title": "Smoak's Marines establish a night position short of the Coconut Grove",
+    "startDate": "1943-11-13",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Numa Numa Trail south of Coconut Grove, Bougainville",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "The battalion disengaged and established a new line. After communications were restored, Marine artillery covered the perimeter and the 2nd Raider Battalion moved forward to protect the supply route.",
+    "sources": [
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, the Torokina landings",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-2.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-11-13-battle-of-the-coconut-grove",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-129th-regimental-combat-team-lands-1943-11-13",
+    "title": "The Army's 129th Regimental Combat Team lands on Bougainville",
+    "startDate": "1943-11-13",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Cape Torokina, Bougainville",
+    "branches": [
+      "Army",
+      "Navy"
+    ],
+    "summary": "The 129th Infantry and attached troops joined the 37th Division on Bougainville. The new echelon reinforced the Army-held sector of the beachhead.",
+    "sources": [
+      {
+        "title": "U.S. Army, Cartwheel: The Reduction of Rabaul, Bougainville and the first carrier raids",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-13.html"
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, the Torokina landings",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-2.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-green-patrol-reaches-josephstaal-1943-11-13",
+    "title": "Green's Australian and New Guinean reconnaissance patrol reaches Josephstaal",
+    "startDate": "1943-11-13",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Josephstaal, New Guinea",
+    "branches": [
+      "Australian forces",
+      "New Guinean scouts and carriers"
+    ],
+    "summary": "Lieutenant Green's long-range patrol reached Josephstaal and found it unoccupied. Local people reported occasional Japanese patrols in the area. The reconnaissance continued before the party returned to base later in November.",
+    "sources": [
+      {
+        "title": "David Dexter, The New Guinea Offensives, In the Ramu Valley (scan page 37)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070191/document/5519517.PDF#page=37"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The arrival followed the patrol's departure from Sepu on November 3."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-heavy-fifth-air-force-strike-on-alexishafen-1943-11-13",
+    "title": "Fifth Air Force mounts another large raid on Alexishafen",
+    "startDate": "1943-11-13",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Alexishafen, New Guinea",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Nearly 120 B-24 and B-25 bombers struck Alexishafen, according to the Army Air Forces chronology. P-40s strafed the area.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 13, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=247"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-liberators-hit-gasmata-kaukenau-and-timoeka-1943-11-13",
+    "title": "Army Liberators attack Gasmata, Kaukenau and Timoeka",
+    "startDate": "1943-11-13",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "New Britain and western New Guinea",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Fifth Air Force B-24s struck Gasmata and the western New Guinea targets of Kaukenau and Timoeka.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 13, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=247"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-mitchells-and-beaufighters-attack-off-tanimbar-1943-11-13",
+    "title": "U.S. and Australian aircraft attack a freighter off Tanimbar",
+    "startDate": "1943-11-13",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Tanimbar Islands, Netherlands East Indies",
+    "branches": [
+      "U.S. Army Air Forces",
+      "Royal Australian Air Force"
+    ],
+    "summary": "Fifth Air Force B-25s and RAAF Beaufighters attacked a small vessel and reported sinking it.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 13, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=247"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The postwar air chronology records the aircrews' claim without identifying the ship."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-17-liberators-bomb-bonis-november-thirteenth-1943-11-13",
+    "title": "Seventeen Liberators attack Bonis airfield",
+    "startDate": "1943-11-13",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Bonis, northern Bougainville",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "U.S. B-24s bombed antiaircraft positions, aircraft dispersal areas and the runway at Bonis.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 13, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=247"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-six-mitchells-raid-buka-at-low-level-1943-11-13",
+    "title": "Six Mitchells make a low-level raid on Buka airfield",
+    "startDate": "1943-11-13",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Buka, Bougainville area",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Six Thirteenth Air Force B-25s struck the Japanese airfield at Buka separately from the heavy bomber raid on Bonis.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 13, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=247"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-night-fighters-harass-shortland-kahili-and-bonis-1943-11-13",
+    "title": "U.S. night fighters attack Shortland, Kahili and Bonis",
+    "startDate": "1943-11-13",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Shortland Island and Bougainville",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Thirteenth Air Force night aircraft harassed Japanese positions around Shortland Island and the Kahili and Bonis airfields. Crews reported destroying aircraft on the ground at Bonis.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 13, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=247"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [],
+    "researchNotes": [
+      "The reported losses at Bonis are attributed to the U.S. aircrews."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-seventh-air-force-opens-galvanic-bomber-strikes-on-tarawa-1943-11-13",
+    "title": "Seventh Air Force Liberators begin Operation Galvanic strikes on Tarawa",
+    "startDate": "1943-11-13",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Tarawa, Gilbert Islands",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Eighteen B-24s from Funafuti bombed Tarawa in preparation for the landings. The Army Air Forces chronology reports the loss of one bomber.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 13, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=247"
+      },
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The naval chronology records the start of daily Gilberts and Marshalls attacks on November 13."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-narwhal-lands-guerrilla-supplies-at-paluan-1943-11-13",
+    "title": "USS Narwhal lands personnel and supplies at Paluan Bay",
+    "startDate": "1943-11-13",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Paluan Bay, Mindoro, Philippines",
+    "branches": [
+      "Navy",
+      "Philippine resistance forces"
+    ],
+    "summary": "Narwhal put Lieutenant Commander Charles Parsons's party ashore before dawn. The submarine returned toward the beach that afternoon, delivered supplies and landed a second party led by Major L. H. Phillips.",
+    "sources": [
+      {
+        "title": "USS Narwhal, seventh war patrol report, Paluan Bay landing",
+        "url": "https://www.wwiisubs.com/download/SS-167_NARWHAL_Part1.pdf#page=147"
+      },
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The patrol report spells the bay Puluan and the Navy chronology spells it Paluan."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-scorpion-damages-shiretoko-1943-11-13",
+    "title": "USS Scorpion damages the Japanese oiler Shiretoko",
+    "startDate": "1943-11-13",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Northwest of the Marianas",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Scorpion attacked and damaged the fleet oiler Shiretoko northwest of the Mariana Islands.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-trigger-sinks-nachizan-maru-1943-11-13",
+    "title": "USS Trigger sinks Nachizan Maru in the East China Sea",
+    "startDate": "1943-11-13",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "East China Sea",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Trigger sank the Japanese transport Nachizan Maru. Depth charges damaged the submarine, which continued its patrol.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-torpedo-bombers-support-coconut-grove-advance-1943-11-14",
+    "title": "U.S. torpedo bombers support the attack on Coconut Grove",
+    "startDate": "1943-11-14",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Coconut Grove, Bougainville",
+    "branches": [
+      "U.S. Marine Corps aviation",
+      "U.S. naval aviation"
+    ],
+    "summary": "Torpedo bombers attacked Japanese positions in and around the grove after Marine patrols returned to the friendly lines. An air-ground liaison team coordinated the strike before Smoak's battalion advanced.",
+    "sources": [
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, the Torokina landings",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-2.html"
+      },
+      {
+        "title": "U.S. Air Force Historical Study No. 86, air support of the Torokina beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/AAF/AAFHS/AAFHS-86.pdf#page=102"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-11-13-battle-of-the-coconut-grove",
+    "aliases": [],
+    "researchNotes": [
+      "The official accounts give differing aircraft totals and descriptions of service attribution."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-marine-tanks-take-damage-at-coconut-grove-1943-11-14",
+    "title": "Marine tanks take damage during the first Coconut Grove advance",
+    "startDate": "1943-11-14",
+    "endDate": null,
+    "category": "skirmish",
+    "conflict": "World War II",
+    "location": "Coconut Grove, Bougainville",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "Marine tanks supported the attack by Companies E and G. A mine disabled one tank and Japanese fire halted another. Smoak paused the advance and the infantry resumed after the remaining tanks were pulled back.",
+    "sources": [
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, the Torokina landings",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-2.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-11-13-battle-of-the-coconut-grove",
+    "aliases": [],
+    "researchNotes": [
+      "This describes the initial ground assault before the later clearance of the grove."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-second-battalion-21st-secures-coconut-grove-junction-1943-11-14",
+    "title": "The 21st Marines clear the Coconut Grove and hold the trail junction",
+    "startDate": "1943-11-14",
+    "endDate": null,
+    "category": "skirmish",
+    "conflict": "World War II",
+    "location": "Coconut Grove and East–West–Numa Numa trail junction, Bougainville",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "Smoak's battalion advanced with tank and air support, cleared the grove and took up positions covering the junction. The airfield site behind the new outpost was better protected.",
+    "sources": [
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, expanding the Bougainville beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html"
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, the Torokina landings",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-2.html"
+      },
+      {
+        "title": "U.S. Army, Cartwheel: The Reduction of Rabaul, Bougainville and the first carrier raids",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-13.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-11-13-battle-of-the-coconut-grove",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-148th-infantry-reverts-to-37th-division-1943-11-14",
+    "title": "The 148th Infantry returns to 37th Division control on Bougainville",
+    "startDate": "1943-11-14",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Western Torokina perimeter, Bougainville",
+    "branches": [
+      "Army",
+      "Marine Corps"
+    ],
+    "summary": "Following the arrival of the 129th Infantry the previous day, the 148th Infantry's temporary attachment to the 3rd Marine Division ended. Both Army regiments were available to the 37th Division in the western sector.",
+    "sources": [
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, the Torokina landings",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-2.html"
+      },
+      {
+        "title": "U.S. Army, Cartwheel: The Reduction of Rabaul, Bougainville and the first carrier raids",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-13.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-nov08-14-148th-regimental-combat-team-lands-1943-11-08",
+    "aliases": [],
+    "researchNotes": [
+      "The Marine monograph dates the reversion to November 14."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-australian-staff-reschedule-sattelberg-assault-1943-11-14",
+    "title": "Australian commanders move up the planned Sattelberg attack",
+    "startDate": "1943-11-14",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Finschhafen and Jivevaneng, Huon Peninsula, New Guinea",
+    "branches": [
+      "Australian forces"
+    ],
+    "summary": "With preparations for the attack substantially complete, Australian commanders changed the planned assault date from November 18 to November 17. Artillery and air support were being coordinated for the operation.",
+    "sources": [
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 13)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=13"
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 14)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=14"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-oct16-31-finsch-counterattack-1943-10-16",
+    "aliases": [],
+    "researchNotes": [
+      "The order change is dated November 14. The assault begins in the next interval."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-mitchells-attack-supply-area-west-of-sio-1943-11-14",
+    "title": "U.S. Mitchells strike a Japanese supply area west of Sio",
+    "startDate": "1943-11-14",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "West of Sio, Huon Peninsula, New Guinea",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Fifth Air Force B-25s bombed an area used for supplies and bivouacs west of Sio.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 14, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=247"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-oct16-31-finsch-counterattack-1943-10-16",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-night-fighters-shortland-faisi-november-fourteenth-1943-11-14",
+    "title": "P-70 night fighters attack the Shortland–Faisi area",
+    "startDate": "1943-11-14",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Shortland Island and Faisi, Solomons",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "U.S. night fighters attacked Japanese targets in the Shortland–Faisi area. The crews reported hits on a seaplane and two barges.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 14, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=247"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [],
+    "researchNotes": [
+      "The air chronology records the reported destruction as claims."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-seventh-air-force-nukufetau-tarawa-raid-1943-11-14",
+    "title": "B-24s from Nukufetau bomb Tarawa",
+    "startDate": "1943-11-14",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Tarawa, Gilbert Islands",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Nine Seventh Air Force B-24s flew from Nukufetau to bomb Tarawa as the preinvasion air effort continued.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 14, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=247"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-nov08-14-seventh-air-force-opens-galvanic-bomber-strikes-on-tarawa-1943-11-13",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-solomons-nov08-14-seventh-air-force-nanumea-to-mille-raid-1943-11-14",
+    "title": "B-24s from Nanumea bomb Mille",
+    "startDate": "1943-11-14",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Mille (Mili), Marshall Islands",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Nine Seventh Air Force Liberators launched from Nanumea and attacked Japanese positions on Mille.",
+    "sources": [
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 14, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=247"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The November 14 raid was part of the air offensive ahead of Operation Galvanic."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-no-6-squadron-attacks-rabaul-shipping-1943-11-14",
+    "title": "Australian Beauforts return to Simpson Harbor to bomb shipping",
+    "startDate": "1943-11-14",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Simpson Harbor and Lakunai approaches, Rabaul, New Britain",
+    "branches": [
+      "Royal Australian Air Force"
+    ],
+    "summary": "No. 6 Squadron crews attacked Japanese ships in and near Simpson Harbor. The Australian official history reports hits and possible near misses on vessels in the harbor.",
+    "sources": [
+      {
+        "title": "George Odgers, Air War Against Japan, Australian official history, air assault on Rabaul (scan page 17)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070555/document/5519838.PDF#page=17"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "This was the November 14 night raid, three days after the combined Allied carrier and land-based attacks."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-sioux-takes-damaged-denver-in-tow-1943-11-14",
+    "title": "USS Sioux takes USS Denver in tow after the air attack",
+    "startDate": "1943-11-14",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Treasury Islands and Bougainville waters, Solomons",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Denver's crew kept the cruiser underway after the torpedo hit, but the damage slowed the ship. The fleet tug Sioux took Denver in tow the following morning.",
+    "sources": [
+      {
+        "title": "U.S. Navy Bureau of Ships, USS Denver War Damage Report No. 52, November 13, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/NHC/WarDamageReports/WarDamageReportCL58-CVL22/WarDamageReportCL58-CVL22.html"
+      },
+      {
+        "title": "U.S. Navy Dictionary of American Naval Fighting Ships, Denver II (CL-58)",
+        "url": "https://www.ibiblio.org/hyperwar/USN/ships/dafs/CL/cl58.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-13-torpedo-bomber-attack-on-denver",
+    "aliases": [],
+    "researchNotes": [
+      "The damage report dates the torpedo attack to November 13 and the initial tow to November 14."
+    ]
+  },
+  {
+    "id": "ww2-solomons-nov08-14-apogon-attacks-truk-bound-convoy-1943-11-14",
+    "title": "USS Apogon attacks a Japanese convoy bound for Truk",
+    "startDate": "1943-11-14",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "North of Truk, Caroline Islands",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Apogon attacked the Japanese transports Akibasan Maru and Okitsu Maru and their escort. The Navy chronology records that its reported hit did not damage either transport.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, Official Chronology of the U.S. Navy in World War II, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
   }
 ]

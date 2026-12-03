@@ -1,6 +1,6 @@
 {
   "title": "The American Military Record — Source Discovery",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "scopeStart": 1775,
   "scopeEnd": 2026,
   "coverageStatus": "Incomplete discovery pass. Sources located do not imply that every engagement has been identified or every field verified.",
@@ -10722,7 +10722,7 @@
     {
       "year": 1943,
       "stage": "inventory-first",
-      "summary": "3136 provisional directory records are indexed for 1943, including 52 development milestones. The November 1–7 review added 139 sourced records on the Bougainville landings, Empress Augusta Bay, Choiseul and Mono, Rabaul and the fighting in New Guinea.",
+      "summary": "3267 provisional directory records are indexed for 1943, including 52 development milestones. The November 8–14 review added 131 sourced records on the Bougainville perimeter, the carrier strikes on Rabaul, Mono, New Guinea, and related Pacific air and naval operations.",
       "sources": [
         {
           "title": "National Park Service — Martial law in Hawaii",
@@ -11411,6 +11411,71 @@
           "title": "U.S. Air Force Historical Study No. 43, The Fifth Air Force in the Conquest of the Bismarck Archipelago",
           "url": "https://www.ibiblio.org/hyperwar/AAF/AAFHS/AAFHS-43.pdf#page=30",
           "checkedOn": "2026-12-02"
+        },
+        {
+          "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 35)",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=35",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 46)",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=46",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "title": "U.S. Navy Bureau of Ships, USS Birmingham War Damage Report No. 48, November 8, 1943",
+          "url": "https://www.ibiblio.org/hyperwar/USN/WarDamageReports/WarDamageReportCL62/WarDamageReportCL62.html",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "title": "U.S. Navy Bureau of Ships, USS Denver War Damage Report No. 52, November 13, 1943",
+          "url": "https://www.ibiblio.org/hyperwar/NHC/WarDamageReports/WarDamageReportCL58-CVL22/WarDamageReportCL58-CVL22.html",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "title": "U.S. Strategic Bombing Survey, The Campaigns of the Pacific War, Rabaul carrier strike of November 11",
+          "url": "https://www.ibiblio.org/hyperwar/NHC/NewPDFs/USAAF/United%20States%20Strategic%20Bombing%20Survey/USSBS%20Campaigns%20of%20Pacific%20War.pdf#page=185",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "title": "U.S. Air Force Historical Study No. 86, air support of the Torokina beachhead",
+          "url": "https://www.ibiblio.org/hyperwar/AAF/AAFHS/AAFHS-86.pdf#page=102",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "title": "Oliver A. Gillespie, The Pacific, New Zealand official history, declaration of clearance on Mono",
+          "url": "https://www.22battalion.org.nz/publications/histories/pacific.pdf#page=278",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 13)",
+          "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=13",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "title": "George Odgers, Air War Against Japan, Australian official history, air assault on Rabaul (scan page 15)",
+          "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070555/document/5519838.PDF#page=15",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "title": "Office of the Chief of Naval Operations, wartime report on the torpedoing of Cape San Juan",
+          "url": "https://vesselhistory.marad.dot.gov/documents/CapeSanJuan_7172_001.pdf#page=1",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 8, 1943",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=244",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 11, 1943",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=245",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 13, 1943",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=247",
+          "checkedOn": "2026-12-03"
         }
       ],
       "gaps": [
@@ -11428,7 +11493,8 @@
         "The September review covers the Solomons and related Pacific operations. Unit diaries and action reports may identify additional patrol contacts and resolve dates, vessel identities, and aircraft losses.",
         "This October pass covers the first half of the month in the Solomons, New Guinea, and related Pacific waters. Additional unit diaries and action reports may refine smaller encounters, dates, and outcomes. The late-October Treasury Islands and Choiseul fighting and the later Finschhafen counterattack remain for another pass.",
         "October 16–31 focuses on the Solomons, New Guinea, Rabaul and related Pacific operations. Formation-level records are more detailed than some patrol and aircraft records. Date and attribution differences are identified in individual entries.",
-        "November 1–7 coverage focuses on the Solomons, Rabaul and New Guinea. Unit-level claims and discrepancies in overnight dates are identified where they affect individual entries."
+        "November 1–7 coverage focuses on the Solomons, Rabaul and New Guinea. Unit-level claims and discrepancies in overnight dates are identified where they affect individual entries.",
+        "November 8–14 coverage focuses on Bougainville, the second Rabaul carrier strikes, Mono and New Guinea. The entries document date and identification differences in the military accounts."
       ]
     },
     {
@@ -53900,12 +53966,12 @@
     }
   ],
   "inventoryPass": {
-    "asOf": "2026-12-02",
+    "asOf": "2026-12-03",
     "scopeStart": 1775,
     "scopeEnd": 2026,
     "stage": "inventory-first",
     "policy": "List identifiable individual actions before detailed research. Published lists are discovery provenance, not independent verification. Preserve unknown dates, captures without confirmed fighting, campaigns versus component actions, and unresolved aliases.",
-    "newRecords": 16927,
+    "newRecords": 17058,
     "reviewedDateCorrections": [
       {
         "id": "burning-of-uss-philadelphia",
@@ -58532,6 +58598,79 @@
         ],
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:NDL4010126_Solomon_Islands_Campaign-_XII,_Bougainville_landing_and_Battle_of_Empress_Augusta_Bay._Re....pdf",
         "note": "Corrected the link from the mislinked Volume XIII to the cited Volume XII combat narrative."
+      },
+      {
+        "id": "ww2marine-1943-11-07-battle-of-koromokina-lagoon",
+        "asOf": "2026-12-03",
+        "fields": [
+          "summary",
+          "sources",
+          "researchNotes",
+          "endDate"
+        ],
+        "sourceUrl": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-III.html",
+        "note": "Added the November 8 counterattack and November 9 air follow-up and explained the date span."
+      },
+      {
+        "id": "ww2marine-1943-11-07-battle-of-piva-trail",
+        "asOf": "2026-12-03",
+        "fields": [
+          "summary",
+          "sources",
+          "researchNotes"
+        ],
+        "sourceUrl": "https://www.ibiblio.org/hyperwar/AAF/AAFHS/AAFHS-86.pdf#page=102",
+        "note": "Added the dated actions of the Raider companies, the village advance, and the supporting air strike."
+      },
+      {
+        "id": "ww2nav-1943-11-08-japanese-air-attack-on-the-torokina-fleet",
+        "asOf": "2026-12-03",
+        "fields": [
+          "summary",
+          "sources",
+          "aliases",
+          "researchNotes",
+          "parentId"
+        ],
+        "sourceUrl": "https://www.ibiblio.org/hyperwar/USN/WarDamageReports/WarDamageReportCL62/WarDamageReportCL62.html",
+        "note": "Separated the attacks on the unloading transport echelon and the cruiser force, and added the wartime damage report."
+      },
+      {
+        "id": "ww2nav-1943-11-11-second-carrier-strike-on-rabaul",
+        "asOf": "2026-12-03",
+        "fields": [
+          "summary",
+          "sources",
+          "aliases",
+          "researchNotes"
+        ],
+        "sourceUrl": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=35",
+        "note": "Added the five carriers and the separately documented raids, ship losses and Japanese counterattack."
+      },
+      {
+        "id": "ww2marine-1943-11-13-battle-of-the-coconut-grove",
+        "asOf": "2026-12-03",
+        "fields": [
+          "summary",
+          "sources",
+          "aliases",
+          "researchNotes"
+        ],
+        "sourceUrl": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-4.html",
+        "note": "Added the initial ambush, separate company actions, and the ground and air assaults on the second day."
+      },
+      {
+        "id": "ww2nav-1943-11-13-torpedo-bomber-attack-on-denver",
+        "asOf": "2026-12-03",
+        "fields": [
+          "summary",
+          "sources",
+          "aliases",
+          "researchNotes",
+          "parentId"
+        ],
+        "sourceUrl": "https://www.ibiblio.org/hyperwar/NHC/WarDamageReports/WarDamageReportCL58-CVL22/WarDamageReportCL58-CVL22.html",
+        "note": "Added the technical damage report and official ship history and linked the November 14 tow."
       }
     ],
     "inventorySources": [
@@ -91831,6 +91970,216 @@
         "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George",
         "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf",
         "access": "Reviewed for November 1–7 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Oliver A. Gillespie, The Pacific, New Zealand official history, declaration of clearance on Mono",
+        "url": "https://www.22battalion.org.nz/publications/histories/pacific.pdf#page=278",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 12)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=12",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 13)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=13",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 8, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=244",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "George Odgers, Air War Against Japan, Australian official history, air assault on Rabaul (scan page 14)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070555/document/5519838.PDF#page=14",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "George Odgers, Air War Against Japan, Australian official history, air assault on Rabaul (scan page 15)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070555/document/5519838.PDF#page=15",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Navy Bureau of Ships, USS Birmingham War Damage Report No. 48, November 8, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/WarDamageReports/WarDamageReportCL62/WarDamageReportCL62.html",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 32)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=32",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 35)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=35",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "John N. Rentz, Bougainville and the Northern Solomons, campaign chronology",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-III.html",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 14)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=14",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "George Odgers, Air War Against Japan, Australian official history, air assault on Rabaul (scan page 16)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070555/document/5519838.PDF#page=16",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Aviation Heritage Museum, Owen Price and his wartime citation",
+        "url": "https://aviationmuseumwa.org.au/afcraaf-roll/price-owen-271702/",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 33)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=33",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 34)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=34",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Air Force Historical Study No. 86, air support of the Torokina beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/AAF/AAFHS/AAFHS-86.pdf#page=102",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, In the Ramu Valley (scan page 39)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070191/document/5519517.PDF#page=39",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 10, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=245",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "George Odgers, Air War Against Japan, Australian official history, air assault on Rabaul (scan page 17)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070555/document/5519838.PDF#page=17",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "USS Scamp, fifth war patrol report and Navy assessment",
+        "url": "https://www.wwiisubs.com/download/SS-277_SCAMP.pdf#page=126",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "USS Narwhal, seventh war patrol report, encounters in the Mindanao Sea",
+        "url": "https://www.wwiisubs.com/download/SS-167_NARWHAL_Part1.pdf#page=146",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 37)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=37",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 38)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=38",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 39)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=39",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 40)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=40",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 41)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=41",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 42)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=42",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 43)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=43",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 44)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=44",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 46)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=46",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 47)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=47",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 48)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=48",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 49)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=49",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Strategic Bombing Survey, The Campaigns of the Pacific War, Rabaul carrier strike of November 11",
+        "url": "https://www.ibiblio.org/hyperwar/NHC/NewPDFs/USAAF/United%20States%20Strategic%20Bombing%20Survey/USSBS%20Campaigns%20of%20Pacific%20War.pdf#page=185",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "USS Drum, eighth war patrol report, November 11 convoy encounter",
+        "url": "https://www.wwiisubs.com/download/SS-228_DRUM_Part1.pdf#page=164",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of the Chief of Naval Operations, wartime report on the torpedoing of Cape San Juan",
+        "url": "https://vesselhistory.marad.dot.gov/documents/CapeSanJuan_7172_001.pdf#page=1",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of the Chief of Naval Operations, Cape San Juan survivor rescue report",
+        "url": "https://vesselhistory.marad.dot.gov/documents/CapeSanJuan_7172_001.pdf#page=2",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Roland W. Charles, Troopships of World War II, Cape San Juan and the ship-time date",
+        "url": "https://88thinfantrydivisionarchive.com/troopships/troopshipsofworldwar2-391pgs.pdf#page=186",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 12, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=246",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 13, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=247",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "USS Narwhal, seventh war patrol report, Paluan Bay landing",
+        "url": "https://www.wwiisubs.com/download/SS-167_NARWHAL_Part1.pdf#page=147",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Navy Bureau of Ships, USS Denver War Damage Report No. 52, November 13, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/NHC/WarDamageReports/WarDamageReportCL58-CVL22/WarDamageReportCL58-CVL22.html",
+        "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
       }
     ],
     "coverageNotes": [
@@ -92507,7 +92856,8 @@
       "The October 1–15 review added 176 sourced records for the first half of October 1943, including the final Central Solomons actions, fighting near Finschhafen, and operations around Rabaul.",
       "The November follow-up added 3 sourced records on two U.S.-supported French Atlantic interdictions and joint Black Sands trials, and corrected the Theodore Roosevelt arrival date.",
       "The October 16–31 review added 232 sourced records for October 16–31, 1943, including the Finschhafen counterattack, Operation Goodtime, Operation Blissful, and the final approach to Bougainville.",
-      "The November 1–7 review added 139 sourced records for November 1–7, 1943, including smaller beachhead, patrol, naval and air engagements."
+      "The November 1–7 review added 139 sourced records for November 1–7, 1943, including smaller beachhead, patrol, naval and air engagements.",
+      "The November 8–14 review added 131 sourced records for November 8–14, 1943, including company-level engagements and naval and air actions."
     ],
     "resolvedLeads": 26,
     "addenda": [
@@ -101392,6 +101742,162 @@
           "1943": 3136
         },
         "coverageStatus": "Focused review of November 1–7, 1943, covering the Solomons and related New Guinea and Southwest Pacific operations."
+      },
+      {
+        "id": "ww2-solomons-nov08-14-20261203",
+        "asOf": "2026-12-03",
+        "years": [
+          1943
+        ],
+        "newRecords": 131,
+        "newRecordIds": [
+          "ww2-solomons-nov08-14-fry-counterattacks-koromokina-1943-11-08",
+          "ww2-solomons-nov08-14-fry-battalion-clears-shore-to-lagoon-1943-11-08",
+          "ww2-solomons-nov08-14-company-g-holds-piva-trail-against-morning-assault-1943-11-08",
+          "ww2-solomons-nov08-14-companies-e-and-f-counterattack-at-piva-1943-11-08",
+          "ww2-solomons-nov08-14-piva-armored-support-turns-to-casualty-evacuation-1943-11-08",
+          "ww2-solomons-nov08-14-company-f-covers-piva-evening-withdrawal-1943-11-08",
+          "ww2-solomons-nov08-14-148th-regimental-combat-team-lands-1943-11-08",
+          "ww2-solomons-nov08-14-chandler-patrol-fights-west-of-soanotalu-1943-11-08",
+          "ww2-solomons-nov08-14-gregory-patrol-fights-at-white-rock-1943-11-08",
+          "ww2-solomons-nov08-14-landing-craft-and-tanks-form-up-for-sattelberg-1943-11-08",
+          "ww2-solomons-nov08-14-gilmour-patrol-observes-sattelberg-road-1943-11-08",
+          "ww2-solomons-nov08-14-white-advances-beyond-toms-post-1943-11-08",
+          "ww2-solomons-nov08-14-macdougal-reinforces-scotts-kankiryo-patrol-1943-11-08",
+          "ww2-solomons-nov08-14-liberators-bomb-garove-1943-11-08",
+          "ww2-solomons-nov08-14-liberators-hit-kaimana-1943-11-08",
+          "ww2-solomons-nov08-14-22-liberators-bomb-bonis-airfield-1943-11-08",
+          "ww2-solomons-nov08-14-mitchells-strike-at-laruma-and-torokina-island-1943-11-08",
+          "ww2-solomons-nov08-14-mitchells-hit-kieta-november-eighth-1943-11-08",
+          "ww2-solomons-nov08-14-raaf-reconnaissance-over-rabaul-before-night-raid-1943-11-08",
+          "ww2-solomons-nov08-14-no-6-squadron-diversion-on-rabaul-airfields-1943-11-08",
+          "ww2-solomons-nov08-14-anthony-and-hudson-fire-on-u-s-pt-boats-1943-11-08",
+          "ww2-solomons-nov08-14-daylight-japanese-raid-on-fuller-and-president-jackson-1943-11-08",
+          "ww2-solomons-nov08-14-japanese-air-attack-damages-birmingham-1943-11-08",
+          "ww2-solomons-nov08-14-montgomery-carrier-group-sorties-from-espiritu-santo-1943-11-08",
+          "ww2-solomons-nov08-14-bluefish-attacks-japanese-convoy-and-sinks-kyokuei-maru-1943-11-08",
+          "ww2-solomons-nov08-14-rasher-sinks-tango-maru-and-evades-escort-1943-11-08",
+          "ww2-solomons-nov08-14-munda-dive-bombers-strike-laruma-survivors-1943-11-09",
+          "ww2-solomons-nov08-14-raiders-repel-dawn-approach-to-piva-trail-block-1943-11-09",
+          "ww2-solomons-nov08-14-companies-l-and-f-fight-for-the-piva-corridor-1943-11-09",
+          "ww2-solomons-nov08-14-company-k-counters-piva-flank-attack-1943-11-09",
+          "ww2-solomons-nov08-14-raiders-reach-piva-numa-numa-junction-1943-11-09",
+          "ww2-solomons-nov08-14-company-k-scouts-piva-village-overnight-1943-11-09",
+          "ww2-solomons-nov08-14-148th-infantry-relieves-marine-western-flank-1943-11-09",
+          "ww2-solomons-nov08-14-geiger-assumes-first-marine-amphibious-corps-command-1943-11-09",
+          "ww2-solomons-nov08-14-captain-hill-occupies-white-rock-1943-11-09",
+          "ww2-solomons-nov08-14-papuan-patrol-observes-bonga-and-lakona-movements-1943-11-09",
+          "ww2-solomons-nov08-14-no-8-squadron-beaufort-torpedo-raid-rabaul-1943-11-09",
+          "ww2-solomons-nov08-14-alexishafen-combined-bomber-fighter-raid-1943-11-09",
+          "ww2-solomons-nov08-14-fighters-engage-over-sek-harbor-and-lae-1943-11-09",
+          "ww2-solomons-nov08-14-mitchells-attack-fuel-and-shipping-at-rein-bay-1943-11-09",
+          "ww2-solomons-nov08-14-warhawks-hit-gasmata-dumps-1943-11-09",
+          "ww2-solomons-nov08-14-liberator-patrol-reports-attack-near-kavieng-1943-11-09",
+          "ww2-solomons-nov08-14-mitchells-hit-kieta-and-buka-november-ninth-1943-11-09",
+          "ww2-solomons-nov08-14-liberators-strike-kara-and-kahili-november-ninth-1943-11-09",
+          "ww2-solomons-nov08-14-airacobras-join-naval-aircraft-at-kara-and-ballale-1943-11-09",
+          "ww2-solomons-nov08-14-du-bose-repels-overnight-attack-off-treasuries-1943-11-09",
+          "ww2-solomons-nov08-14-sherman-sails-for-second-rabaul-carrier-raid-1943-11-09",
+          "ww2-solomons-nov08-14-rasher-attacks-toa-maru-1943-11-09",
+          "ww2-solomons-nov08-14-sargo-sinks-taga-maru-1943-11-09",
+          "ww2-solomons-nov08-14-seawolf-attacks-hokuriku-maru-1943-11-09",
+          "ww2-solomons-nov08-14-munda-marine-aircraft-support-piva-advance-1943-11-10",
+          "ww2-solomons-nov08-14-ninth-marines-occupy-piva-village-1943-11-10",
+          "ww2-solomons-nov08-14-raid-regiment-withdraws-into-torokina-reserve-1943-11-10",
+          "ww2-solomons-nov08-14-lieutenant-white-lost-near-kankiryo-1943-11-10",
+          "ww2-solomons-nov08-14-bena-force-stands-down-1943-11-10",
+          "ww2-solomons-nov08-14-army-liberators-bomb-lakunai-november-tenth-1943-11-10",
+          "ww2-solomons-nov08-14-liberators-hit-duke-of-york-airstrip-1943-11-10",
+          "ww2-solomons-nov08-14-beauforts-bomb-vunakanau-after-dark-1943-11-10",
+          "ww2-solomons-nov08-14-fifth-air-force-returns-to-alexishafen-1943-11-10",
+          "ww2-solomons-nov08-14-thirteenth-air-force-strikes-kara-and-ballale-1943-11-10",
+          "ww2-solomons-nov08-14-mitchells-strike-shipping-off-tarlena-1943-11-10",
+          "ww2-solomons-nov08-14-u-s-bomber-accidentally-damages-albacore-1943-11-10",
+          "ww2-solomons-nov08-14-scamp-torpedoes-tokyo-maru-1943-11-10",
+          "ww2-solomons-nov08-14-barb-attacks-keelung-sasebo-convoy-1943-11-10",
+          "ww2-solomons-nov08-14-giyu-maru-sinks-at-matchin-bay-1943-11-10",
+          "ww2-solomons-nov08-14-narwhal-attacks-japanese-escorts-in-mindanao-sea-1943-11-10",
+          "ww2-solomons-nov08-14-second-battalion-21st-marines-lands-torokina-1943-11-11",
+          "ww2-solomons-nov08-14-third-battalion-clears-lateral-road-bougainville-1943-11-11",
+          "ww2-solomons-nov08-14-pabu-leads-civilians-to-australian-lines-1943-11-11",
+          "ww2-solomons-nov08-14-fifth-air-force-returns-to-lakunai-1943-11-11",
+          "ww2-solomons-nov08-14-matchin-bay-barge-and-shore-strafing-1943-11-11",
+          "ww2-solomons-nov08-14-p39s-strafe-bogadjim-1943-11-11",
+          "ww2-solomons-nov08-14-mitchells-hit-madang-area-1943-11-11",
+          "ww2-solomons-nov08-14-japanese-aircraft-bomb-nanumea-1943-11-11",
+          "ww2-solomons-nov08-14-japanese-ships-fire-at-narwhal-after-midnight-1943-11-11",
+          "ww2-solomons-nov08-14-saratoga-and-princeton-attack-rabaul-november-eleventh-1943-11-11",
+          "ww2-solomons-nov08-14-essex-air-group-strikes-rabaul-1943-11-11",
+          "ww2-solomons-nov08-14-bunker-hill-air-group-attacks-rabaul-1943-11-11",
+          "ww2-solomons-nov08-14-independence-air-group-attacks-off-duke-of-york-islands-1943-11-11",
+          "ww2-solomons-nov08-14-independence-fighter-pilot-marsh-lost-on-return-1943-11-11",
+          "ww2-solomons-nov08-14-land-fighters-cover-the-november-eleventh-carrier-groups-1943-11-11",
+          "ww2-solomons-nov08-14-japanese-planes-attack-montgomery-carrier-group-1943-11-11",
+          "ww2-solomons-nov08-14-suzunami-sunk-in-second-rabaul-raid-1943-11-11",
+          "ww2-solomons-nov08-14-agano-yubari-and-destroyers-damaged-at-rabaul-1943-11-11",
+          "ww2-solomons-nov08-14-thirteenth-air-force-first-rabaul-strike-1943-11-11",
+          "ww2-solomons-nov08-14-drum-attacks-japanese-depot-ship-hie-maru-1943-11-11",
+          "ww2-solomons-nov08-14-liberator-damages-hie-maru-1943-11-11",
+          "ww2-solomons-nov08-14-cape-san-juan-torpedoed-by-i21-1943-11-11",
+          "ww2-solomons-nov08-14-cape-san-juan-multi-ship-rescue-1943-11-11",
+          "ww2-solomons-nov08-14-capelin-sinks-kunitama-maru-off-ambon-1943-11-11",
+          "ww2-solomons-nov08-14-sargo-sinks-kosei-maru-1943-11-11",
+          "ww2-solomons-nov08-14-turnage-orders-trail-junction-outpost-1943-11-12",
+          "ww2-solomons-nov08-14-new-zealand-troops-declare-mono-clear-1943-11-12",
+          "ww2-solomons-nov08-14-australian-patrol-locates-japanese-position-on-green-ridge-1943-11-12",
+          "ww2-solomons-nov08-14-brigadier-porter-takes-command-of-australian-24th-brigade-1943-11-12",
+          "ww2-solomons-nov08-14-army-medium-bombers-strike-finschhafen-saidor-coast-1943-11-12",
+          "ww2-solomons-nov08-14-army-liberators-attack-surabaya-and-ambon-1943-11-12",
+          "ww2-solomons-nov08-14-mitchells-bomb-tarlena-and-matchin-bay-1943-11-12",
+          "ww2-solomons-nov08-14-lightnings-strafe-bonis-airfield-1943-11-12",
+          "ww2-solomons-nov08-14-scamp-torpedoes-cruiser-agano-1943-11-12",
+          "ww2-solomons-nov08-14-thresher-sinks-muko-maru-and-is-depth-charged-1943-11-12",
+          "ww2-solomons-nov08-14-harder-attacks-japanese-convoy-off-mariana-approaches-1943-11-12",
+          "ww2-solomons-nov08-14-japan-withdraws-carrier-aircraft-from-rabaul-1943-11-12",
+          "ww2-solomons-nov08-14-company-e-ambushed-at-coconut-grove-1943-11-13",
+          "ww2-solomons-nov08-14-company-g-reinforces-company-e-in-coconut-grove-1943-11-13",
+          "ww2-solomons-nov08-14-company-f-fights-through-coconut-grove-1943-11-13",
+          "ww2-solomons-nov08-14-smoak-disengages-and-holds-numa-numa-trail-1943-11-13",
+          "ww2-solomons-nov08-14-129th-regimental-combat-team-lands-1943-11-13",
+          "ww2-solomons-nov08-14-green-patrol-reaches-josephstaal-1943-11-13",
+          "ww2-solomons-nov08-14-heavy-fifth-air-force-strike-on-alexishafen-1943-11-13",
+          "ww2-solomons-nov08-14-liberators-hit-gasmata-kaukenau-and-timoeka-1943-11-13",
+          "ww2-solomons-nov08-14-mitchells-and-beaufighters-attack-off-tanimbar-1943-11-13",
+          "ww2-solomons-nov08-14-17-liberators-bomb-bonis-november-thirteenth-1943-11-13",
+          "ww2-solomons-nov08-14-six-mitchells-raid-buka-at-low-level-1943-11-13",
+          "ww2-solomons-nov08-14-night-fighters-harass-shortland-kahili-and-bonis-1943-11-13",
+          "ww2-solomons-nov08-14-seventh-air-force-opens-galvanic-bomber-strikes-on-tarawa-1943-11-13",
+          "ww2-solomons-nov08-14-narwhal-lands-guerrilla-supplies-at-paluan-1943-11-13",
+          "ww2-solomons-nov08-14-scorpion-damages-shiretoko-1943-11-13",
+          "ww2-solomons-nov08-14-trigger-sinks-nachizan-maru-1943-11-13",
+          "ww2-solomons-nov08-14-torpedo-bombers-support-coconut-grove-advance-1943-11-14",
+          "ww2-solomons-nov08-14-marine-tanks-take-damage-at-coconut-grove-1943-11-14",
+          "ww2-solomons-nov08-14-second-battalion-21st-secures-coconut-grove-junction-1943-11-14",
+          "ww2-solomons-nov08-14-148th-infantry-reverts-to-37th-division-1943-11-14",
+          "ww2-solomons-nov08-14-australian-staff-reschedule-sattelberg-assault-1943-11-14",
+          "ww2-solomons-nov08-14-mitchells-attack-supply-area-west-of-sio-1943-11-14",
+          "ww2-solomons-nov08-14-night-fighters-shortland-faisi-november-fourteenth-1943-11-14",
+          "ww2-solomons-nov08-14-seventh-air-force-nukufetau-tarawa-raid-1943-11-14",
+          "ww2-solomons-nov08-14-seventh-air-force-nanumea-to-mille-raid-1943-11-14",
+          "ww2-solomons-nov08-14-no-6-squadron-attacks-rabaul-shipping-1943-11-14",
+          "ww2-solomons-nov08-14-sioux-takes-damaged-denver-in-tow-1943-11-14",
+          "ww2-solomons-nov08-14-apogon-attacks-truk-bound-convoy-1943-11-14"
+        ],
+        "enrichedRecordIds": [
+          "ww2marine-1943-11-07-battle-of-koromokina-lagoon",
+          "ww2marine-1943-11-07-battle-of-piva-trail",
+          "ww2nav-1943-11-08-japanese-air-attack-on-the-torokina-fleet",
+          "ww2nav-1943-11-11-second-carrier-strike-on-rabaul",
+          "ww2marine-1943-11-13-battle-of-the-coconut-grove",
+          "ww2nav-1943-11-13-torpedo-bomber-attack-on-denver"
+        ],
+        "newHeldLeads": 0,
+        "resolvedLeads": 0,
+        "refreshedLeadNotes": 0,
+        "yearCounts": {
+          "1943": 3267
+        },
+        "coverageStatus": "Focused review of November 8–14, 1943, covering the Solomons and related New Guinea and Southwest Pacific operations."
       }
     ],
     "reviewedCandidateChanges": [
