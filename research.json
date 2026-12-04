@@ -1,6 +1,6 @@
 {
   "title": "The American Military Record — Source Discovery",
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "scopeStart": 1775,
   "scopeEnd": 2026,
   "coverageStatus": "Incomplete discovery pass. Sources located do not imply that every engagement has been identified or every field verified.",
@@ -10722,7 +10722,7 @@
     {
       "year": 1943,
       "stage": "inventory-first",
-      "summary": "3267 provisional directory records are indexed for 1943, including 52 development milestones. The November 8–14 review added 131 sourced records on the Bougainville perimeter, the carrier strikes on Rabaul, Mono, New Guinea, and related Pacific air and naval operations.",
+      "summary": "3438 provisional directory records are indexed for 1943, including 54 development milestones. The November 15–21 review added 171 sourced records on Piva Forks, the Sattelberg offensive, and the first two days of fighting at Tarawa and Makin.",
       "sources": [
         {
           "title": "National Park Service — Martial law in Hawaii",
@@ -11476,6 +11476,91 @@
           "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 13, 1943",
           "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=247",
           "checkedOn": "2026-12-03"
+        },
+        {
+          "title": "U.S. Marine Corps, Isolation of Rabaul, defense and expansion of the Bougainville perimeter",
+          "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-5.html",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 17)",
+          "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=17",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 29)",
+          "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=29",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "David Dexter, The New Guinea Offensives, the capture of Sattelberg, Australian War Memorial",
+          "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070193/document/5519519.PDF",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "U.S. Army, Seizure of the Gilberts and Marshalls, preliminary operations",
+          "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Gilberts/USA-P-Gilberts-3.html",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "U.S. Marine Corps, The Battle for Tarawa, chronology",
+          "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-Tarawa/USMC-M-Tarawa-D.html",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "U.S. Marine Corps, The Battle for Tarawa, first day on Betio",
+          "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-Tarawa/USMC-M-Tarawa-2.html",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "U.S. Marine Corps, The Battle for Tarawa, second day on Betio",
+          "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-Tarawa/USMC-M-Tarawa-3.html",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "U.S. Army, Seizure of the Gilberts and Marshalls, the Makin landings",
+          "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Gilberts/USA-P-Gilberts-5.html",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "U.S. Army, Seizure of the Gilberts and Marshalls, the West Tank Barrier",
+          "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Gilberts/USA-P-Gilberts-6.html",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "U.S. Army, Seizure of the Gilberts and Marshalls, consolidating the Makin beachhead",
+          "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Gilberts/USA-P-Gilberts-7.html",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "U.S. Marine Corps, Central Pacific Drive, operations on Tarawa and Abemama",
+          "url": "https://www.ibiblio.org/hyperwar/USMC/III/USMC-III-II-4.html",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 55)",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=55",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 63)",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=63",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "U.S. Navy Bureau of Ships, War Damage Report No. 52, USS Independence",
+          "url": "https://www.ibiblio.org/hyperwar/USN/WarDamageReports/WarDamageReportCL58-CVL22/WarDamageReportCL58-CVL22.html",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "U.S. Naval Historical Center, William Deane Hawkins and his Medal of Honor citation",
+          "url": "https://www.ibiblio.org/hyperwar/OnlineLibrary/photos/pers-us/uspers-h/w-hwkins.htm",
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 20, 1943",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=250",
+          "checkedOn": "2026-12-04"
         }
       ],
       "gaps": [
@@ -11494,7 +11579,8 @@
         "This October pass covers the first half of the month in the Solomons, New Guinea, and related Pacific waters. Additional unit diaries and action reports may refine smaller encounters, dates, and outcomes. The late-October Treasury Islands and Choiseul fighting and the later Finschhafen counterattack remain for another pass.",
         "October 16–31 focuses on the Solomons, New Guinea, Rabaul and related Pacific operations. Formation-level records are more detailed than some patrol and aircraft records. Date and attribution differences are identified in individual entries.",
         "November 1–7 coverage focuses on the Solomons, Rabaul and New Guinea. Unit-level claims and discrepancies in overnight dates are identified where they affect individual entries.",
-        "November 8–14 coverage focuses on Bougainville, the second Rabaul carrier strikes, Mono and New Guinea. The entries document date and identification differences in the military accounts."
+        "November 8–14 coverage focuses on Bougainville, the second Rabaul carrier strikes, Mono and New Guinea. The entries document date and identification differences in the military accounts.",
+        "November 15–21 coverage focuses on Bougainville, Sattelberg and Pabu, and the opening of Operation Galvanic. Date and attribution differences are identified in the related records."
       ]
     },
     {
@@ -53966,12 +54052,12 @@
     }
   ],
   "inventoryPass": {
-    "asOf": "2026-12-03",
+    "asOf": "2026-12-04",
     "scopeStart": 1775,
     "scopeEnd": 2026,
     "stage": "inventory-first",
     "policy": "List identifiable individual actions before detailed research. Published lists are discovery provenance, not independent verification. Preserve unknown dates, captures without confirmed fighting, campaigns versus component actions, and unresolved aliases.",
-    "newRecords": 17058,
+    "newRecords": 17229,
     "reviewedDateCorrections": [
       {
         "id": "burning-of-uss-philadelphia",
@@ -58671,6 +58757,132 @@
         ],
         "sourceUrl": "https://www.ibiblio.org/hyperwar/NHC/WarDamageReports/WarDamageReportCL58-CVL22/WarDamageReportCL58-CVL22.html",
         "note": "Added the technical damage report and official ship history and linked the November 14 tow."
+      },
+      {
+        "id": "ww2marine-1943-11-19-battle-of-piva-forks",
+        "asOf": "2026-12-04",
+        "fields": [
+          "summary",
+          "sources",
+          "aliases",
+          "researchNotes"
+        ],
+        "sourceUrl": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-5.html",
+        "note": "Added the named battalions and linked the first three days of ground actions."
+      },
+      {
+        "id": "ww2marine-1943-11-20-capture-of-cibik-ridge",
+        "asOf": "2026-12-04",
+        "fields": [
+          "summary",
+          "sources",
+          "aliases",
+          "researchNotes"
+        ],
+        "sourceUrl": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NSols/USMC-M-NSol-2.html",
+        "note": "Separated the discovery and occupation of the ridge from the following defensive actions."
+      },
+      {
+        "id": "ww2nav-1943-11-17-naval-bombardment-of-buka-airfield",
+        "asOf": "2026-12-04",
+        "fields": [
+          "summary",
+          "sources",
+          "aliases",
+          "researchNotes",
+          "parentId"
+        ],
+        "sourceUrl": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=55",
+        "note": "Added the destroyer group, related naval and air encounters and the contemporary Office of Naval Intelligence narrative."
+      },
+      {
+        "id": "ww2nav-1943-11-18-carrier-strike-on-nauru",
+        "asOf": "2026-12-04",
+        "fields": [
+          "summary",
+          "sources",
+          "aliases",
+          "researchNotes",
+          "parentId"
+        ],
+        "sourceUrl": "https://www.ibiblio.org/hyperwar/USA/USA-P-Gilberts/USA-P-Gilberts-3.html",
+        "note": "Identified the carrier group and linked the later Nauru strikes and Operation Galvanic."
+      },
+      {
+        "id": "battle-of-tarawa",
+        "asOf": "2026-12-04",
+        "fields": [
+          "summary",
+          "sources",
+          "aliases",
+          "researchNotes",
+          "parentId",
+          "endDate",
+          "startDate"
+        ],
+        "sourceUrl": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-Tarawa/USMC-M-Tarawa-D.html",
+        "note": "Replaced the year-only date with the documented dates of the main battle and linked the landing beaches and daily actions."
+      },
+      {
+        "id": "ww2marine-1943-11-21-marine-advance-across-betio-and-capture-of-the-airfield",
+        "asOf": "2026-12-04",
+        "fields": [
+          "summary",
+          "sources",
+          "researchNotes"
+        ],
+        "sourceUrl": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-Tarawa/USMC-M-Tarawa-3.html",
+        "note": "Added the actions at Red Beach 2, the airfield and south shore, and Green Beach."
+      },
+      {
+        "id": "ww2marine-1943-11-21-marine-landing-on-bairiki",
+        "asOf": "2026-12-04",
+        "fields": [
+          "summary",
+          "sources",
+          "researchNotes"
+        ],
+        "sourceUrl": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-Tarawa/USMC-M-Tarawa-3.html",
+        "note": "Added the landing team, the supporting attack and the documented sequence of the approach and landing."
+      },
+      {
+        "id": "ww2nav-1943-11-21-marine-reconnaissance-landing-on-abemama",
+        "asOf": "2026-12-04",
+        "fields": [
+          "summary",
+          "sources",
+          "aliases",
+          "researchNotes",
+          "parentId"
+        ],
+        "sourceUrl": "https://www.ibiblio.org/hyperwar/USMC/III/USMC-III-II-4.html",
+        "note": "Added the original Marine Company mission, the landing sequence and the related naval encounter."
+      },
+      {
+        "id": "makin-butaritari-army-assault-1943",
+        "asOf": "2026-12-04",
+        "fields": [
+          "summary",
+          "sources",
+          "researchNotes",
+          "parentId"
+        ],
+        "sourceUrl": "https://www.ibiblio.org/hyperwar/USA/USA-P-Gilberts/USA-P-Gilberts-6.html",
+        "note": "Added the western and lagoon landings, the two-sided advance at the West Tank Barrier and the operation link."
+      },
+      {
+        "id": "makin-west-tank-barrier-1943",
+        "asOf": "2026-12-04",
+        "fields": [
+          "summary",
+          "sources",
+          "aliases",
+          "researchNotes",
+          "endDate",
+          "startDate"
+        ],
+        "sourceUrl": "https://www.ibiblio.org/hyperwar/USA/USA-P-Gilberts/USA-P-Gilberts-7.html",
+        "note": "Dated the barrier actions from the Army history and linked both days of fighting."
       }
     ],
     "inventorySources": [
@@ -92180,6 +92392,266 @@
         "title": "U.S. Navy Bureau of Ships, USS Denver War Damage Report No. 52, November 13, 1943",
         "url": "https://www.ibiblio.org/hyperwar/NHC/WarDamageReports/WarDamageReportCL58-CVL22/WarDamageReportCL58-CVL22.html",
         "access": "Reviewed for November 8–14 Solomons and related South and Southwest Pacific operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, defense and expansion of the Bougainville perimeter",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-III-5.html",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 15)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=15",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 15–16, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=248",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Army, Seizure of the Gilberts and Marshalls, preliminary operations",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Gilberts/USA-P-Gilberts-3.html",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Marine Corps, Central Pacific Drive, preparations and approach to the Gilberts",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/III/USMC-III-II-1.html",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 16)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=16",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 17, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=249",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 58)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=58",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Navy, United States Submarine Losses in World War II, USS Corvina",
+        "url": "https://www.ibiblio.org/hyperwar/USN/SubLosses/SS_losses-corvina.html",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Naval History and Heritage Command, Dictionary of American Naval Fighting Ships, USS Corvina",
+        "url": "https://www.history.navy.mil/research/histories/ship-histories/danfs/c/corvina.html",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "CombinedFleet, Japanese submarine I-176 and the November 16–17 encounter",
+        "url": "https://www.combinedfleet.com/I-176.htm",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 56)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=56",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 57)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=57",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 17)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=17",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 29)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=29",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Australian War Memorial, Audacity, the capture of Sattelberg",
+        "url": "https://www.awm.gov.au/sites/default/files/audacity.pdf#page=27",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the capture of Sattelberg, Australian War Memorial",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070193/document/5519519.PDF",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 18)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=18",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 20)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=20",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 19)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=19",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 21)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=21",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 25)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=25",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 59)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=59",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 60)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=60",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 61)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=61",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 62)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=62",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 63)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=63",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 64)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=64",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "USS Drum, eighth war patrol report, November 17 convoy action",
+        "url": "https://www.wwiisubs.com/download/SS-228_DRUM_Part1.pdf#page=166",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 22)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=22",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 23)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=23",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 24)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=24",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 26)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=26",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 19, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=250",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Marine Corps, The Battle for Tarawa, chronology",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-Tarawa/USMC-M-Tarawa-D.html",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Navy Dictionary of American Naval Fighting Ships, USS Ringgold",
+        "url": "https://www.ibiblio.org/hyperwar/USN/ships/dafs/DD/dd500.html",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Marine Corps, Central Pacific Drive, operations on Tarawa and Abemama",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/III/USMC-III-II-4.html",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Navy, United States Submarine Losses in World War II, USS Sculpin",
+        "url": "https://www.ibiblio.org/hyperwar/USN/SubLosses/SS_losses-sculpin.html",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Naval Historical Center, USS Sculpin and the November 18–19 convoy contact",
+        "url": "https://www.ibiblio.org/hyperwar/OnlineLibrary/photos/sh-usn/usnsh-s/ss191.htm",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 27)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=27",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 28)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=28",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 30)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=30",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, Japanese counterattack against Pabu",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070193/document/5519519.PDF#page=1",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 31)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=31",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Marine Corps, The Battle for Tarawa, first day on Betio",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-Tarawa/USMC-M-Tarawa-2.html",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Naval Historical Center, William Deane Hawkins and his Medal of Honor citation",
+        "url": "https://www.ibiblio.org/hyperwar/OnlineLibrary/photos/pers-us/uspers-h/w-hwkins.htm",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Marine Corps, The Battle for Tarawa, second day on Betio",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-Tarawa/USMC-M-Tarawa-3.html",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Army, Seizure of the Gilberts and Marshalls, consolidating the Makin beachhead",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Gilberts/USA-P-Gilberts-7.html",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Navy Bureau of Ships, War Damage Report No. 52, USS Independence",
+        "url": "https://www.ibiblio.org/hyperwar/USN/WarDamageReports/WarDamageReportCL58-CVL22/WarDamageReportCL58-CVL22.html",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, Round Sattelberg and Pabu (scan page 32)",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070192/document/5519518.PDF#page=32",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, November 21, 1943",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=251",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Office of Naval Intelligence, Bougainville Operations and the Battle of Cape St. George (scan page 55)",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D221-PURL-gpo172671/pdf/GOVPUB-D221-PURL-gpo172671.pdf#page=55",
+        "access": "Reviewed for November 15–21 Bougainville, New Guinea and Gilbert Islands operations. See the entries for dates, sources and attribution."
       }
     ],
     "coverageNotes": [
@@ -92857,7 +93329,8 @@
       "The November follow-up added 3 sourced records on two U.S.-supported French Atlantic interdictions and joint Black Sands trials, and corrected the Theodore Roosevelt arrival date.",
       "The October 16–31 review added 232 sourced records for October 16–31, 1943, including the Finschhafen counterattack, Operation Goodtime, Operation Blissful, and the final approach to Bougainville.",
       "The November 1–7 review added 139 sourced records for November 1–7, 1943, including smaller beachhead, patrol, naval and air engagements.",
-      "The November 8–14 review added 131 sourced records for November 8–14, 1943, including company-level engagements and naval and air actions."
+      "The November 8–14 review added 131 sourced records for November 8–14, 1943, including company-level engagements and naval and air actions.",
+      "The November 15–21 review added 171 sourced records for November 15–21, 1943, including smaller Pacific ground, sea and air actions."
     ],
     "resolvedLeads": 26,
     "addenda": [
@@ -101898,6 +102371,206 @@
           "1943": 3267
         },
         "coverageStatus": "Focused review of November 8–14, 1943, covering the Solomons and related New Guinea and Southwest Pacific operations."
+      },
+      {
+        "id": "ww2-pacific-nov15-21-20261204",
+        "asOf": "2026-12-04",
+        "years": [
+          1943
+        ],
+        "newRecords": 171,
+        "newRecordIds": [
+          "ww2-pacific-nov15-21-torokina-perimeter-reaches-line-d-1943-11-15",
+          "ww2-pacific-nov15-21-pt-boats-engage-barges-off-cape-king-william-1943-11-15",
+          "ww2-pacific-nov15-21-heavy-bombers-strike-alexishafen-november-fifteenth-1943-11-15",
+          "ww2-pacific-nov15-21-wewak-bombers-intercepted-by-gusap-raiders-1943-11-15",
+          "ww2-pacific-nov15-21-p47s-engage-japanese-fighters-over-wewak-1943-11-15",
+          "ww2-pacific-nov15-21-thirteenth-liberators-hit-buka-and-kahili-1943-11-15",
+          "ww2-pacific-nov15-21-fighters-strafe-barges-and-tonolai-fuel-dumps-1943-11-15",
+          "ww2-pacific-nov15-21-seventh-air-force-bombs-jaluit-mille-and-makin-1943-11-15",
+          "ww2-pacific-nov15-21-night-fighters-harass-kahili-november-fifteenth-1943-11-15",
+          "ww2-pacific-nov15-21-us-navy-establishes-funafuti-advance-base-1943-11-15",
+          "ww2-pacific-nov15-21-narwhal-delivers-supplies-and-embarks-evacuees-at-nasipit-1943-11-15",
+          "ww2-pacific-nov15-21-crevalle-sinks-kyokko-maru-off-zambales-1943-11-15",
+          "ww2-pacific-nov15-21-lateral-road-connects-with-numa-numa-trail-1943-11-16",
+          "ww2-pacific-nov15-21-isaksson-takes-green-ridge-and-white-trunk-tree-1943-11-16",
+          "ww2-pacific-nov15-21-mitchells-strike-near-finschhafen-and-reiss-point-1943-11-16",
+          "ww2-pacific-nov15-21-airacobras-strafe-barges-between-saidor-and-madang-1943-11-16",
+          "ww2-pacific-nov15-21-lightnings-fight-japanese-interceptors-over-wewak-1943-11-16",
+          "ww2-pacific-nov15-21-mitchells-and-liberators-bomb-buka-daylight-1943-11-16",
+          "ww2-pacific-nov15-21-army-aircraft-sweep-coasts-and-shortland-airfields-1943-11-16",
+          "ww2-pacific-nov15-21-seventh-air-force-strikes-jaluit-maloelap-gilberts-1943-11-16",
+          "ww2-pacific-nov15-21-mitchells-and-liberators-strike-buka-overnight-1943-11-16",
+          "ww2-pacific-nov15-21-japanese-i176-torpedoes-uss-corvina-1943-11-16",
+          "ww2-pacific-nov15-21-pby-patrol-aircraft-sink-kyoritsu-maru-1943-11-16",
+          "ww2-pacific-nov15-21-converse-and-stanly-attack-submarine-contact-1943-11-16",
+          "ww2-pacific-nov15-21-oneil-and-railsback-occupy-numa-numa-roadblock-1943-11-17",
+          "ww2-pacific-nov15-21-battle-of-sattelberg-1943-11-17",
+          "ww2-pacific-nov15-21-morphett-and-matildas-open-sattelberg-road-attack-1943-11-17",
+          "ww2-pacific-nov15-21-harty-and-mackenzie-probe-2200-feature-1943-11-17",
+          "ww2-pacific-nov15-21-cudlipp-secures-green-ridge-after-reaching-sisi-1943-11-17",
+          "ww2-pacific-nov15-21-brown-company-contacts-japanese-south-of-steeple-tree-1943-11-17",
+          "ww2-pacific-nov15-21-odonnell-and-tomlins-tanks-disabled-on-coconut-ridge-1943-11-17",
+          "ww2-pacific-nov15-21-gregory-platoon-clears-reverse-slopes-of-kunai-knoll-1943-11-17",
+          "ww2-pacific-nov15-21-norton-platoon-checked-north-of-sattelberg-road-1943-11-17",
+          "ww2-pacific-nov15-21-buckley-and-robinson-attack-from-kunai-knoll-1943-11-17",
+          "ww2-pacific-nov15-21-japanese-gun-strikes-white-rock-1943-11-17",
+          "ww2-pacific-nov15-21-newcomb-takes-diversionary-force-toward-garabow-1943-11-17",
+          "ww2-pacific-nov15-21-allied-air-support-reaches-sattelberg-through-weather-1943-11-17",
+          "ww2-pacific-nov15-21-thunderbolts-strafe-shipping-between-saidor-and-finschhafen-1943-11-17",
+          "ww2-pacific-nov15-21-liberators-fly-overnight-strikes-in-java-and-bali-1943-11-17",
+          "ww2-pacific-nov15-21-tanimbar-small-ship-struck-by-mitchells-1943-11-17",
+          "ww2-pacific-nov15-21-liberators-renew-buka-airfield-strike-1943-11-17",
+          "ww2-pacific-nov15-21-three-mitchells-strike-kieta-1943-11-17",
+          "ww2-pacific-nov15-21-liberators-bomb-mille-maloelap-and-tarawa-1943-11-17",
+          "ww2-pacific-nov15-21-desron-23-fights-off-aircraft-during-buka-operation-1943-11-17",
+          "ww2-pacific-nov15-21-destroyers-shell-sohana-and-katitz-1943-11-17",
+          "ww2-pacific-nov15-21-japanese-torpedo-plane-sinks-uss-mckean-1943-11-17",
+          "ww2-pacific-nov15-21-talbot-waller-and-sigourney-rescue-mckean-survivors-1943-11-17",
+          "ww2-pacific-nov15-21-japanese-bombs-near-miss-conway-off-torokina-1943-11-17",
+          "ww2-pacific-nov15-21-japanese-aircraft-attack-unloading-torokina-lsts-1943-11-17",
+          "ww2-pacific-nov15-21-drum-sinks-hie-maru-on-separate-contact-1943-11-17",
+          "ww2-pacific-nov15-21-uss-capelin-departs-darwin-on-final-patrol-1943-11-17",
+          "ww2-pacific-nov15-21-marines-ambush-japanese-party-at-numa-numa-block-1943-11-18",
+          "ww2-pacific-nov15-21-first-battalion-21st-marines-finds-east-west-trail-position-1943-11-18",
+          "ww2-pacific-nov15-21-gregory-occupies-abandoned-position-on-coconut-ridge-1943-11-18",
+          "ww2-pacific-nov15-21-gray-and-brown-press-japanese-positions-from-kumawa-1943-11-18",
+          "ww2-pacific-nov15-21-isaksson-and-tanks-engage-roadside-positions-1943-11-18",
+          "ww2-pacific-nov15-21-overnight-skirmishing-ahead-of-coconut-ridge-1943-11-18",
+          "ww2-pacific-nov15-21-medium-bombers-strike-sattelberg-november-eighteenth-1943-11-18",
+          "ww2-pacific-nov15-21-liberators-raid-fak-fak-1943-11-18",
+          "ww2-pacific-nov15-21-us-liberators-pound-buka-and-kara-1943-11-18",
+          "ww2-pacific-nov15-21-seventh-air-force-strikes-mille-and-tarawa-1943-11-18",
+          "ww2-pacific-nov15-21-bluefish-sinks-sanae-and-damages-ondo-1943-11-18",
+          "ww2-pacific-nov15-21-crevalle-attacks-japanese-aircraft-transport-akitsu-maru-1943-11-18",
+          "ww2-pacific-nov15-21-king-battalion-advances-at-numa-numa-block-1943-11-19",
+          "ww2-pacific-nov15-21-second-battalion-3rd-marines-shelled-near-numa-numa-1943-11-19",
+          "ww2-pacific-nov15-21-japanese-air-raid-hits-3rd-battalion-21st-marines-bivouac-1943-11-19",
+          "ww2-pacific-nov15-21-145th-infantry-reinforces-bougainville-1943-11-19",
+          "ww2-pacific-nov15-21-tanks-and-sappers-reopen-sattelberg-road-ahead-of-fougasse-corner-1943-11-19",
+          "ww2-pacific-nov15-21-barry-and-mckinnon-seize-fougasse-corner-1943-11-19",
+          "ww2-pacific-nov15-21-mollard-leads-2-32nd-toward-pabu-1943-11-19",
+          "ww2-pacific-nov15-21-fifth-air-force-strikes-sattelberg-november-nineteenth-1943-11-19",
+          "ww2-pacific-nov15-21-havocs-strike-finschhafen-sector-1943-11-19",
+          "ww2-pacific-nov15-21-mitchells-strike-matchin-bay-and-ballale-1943-11-19",
+          "ww2-pacific-nov15-21-seventh-air-force-bombs-tarawa-and-makin-before-landings-1943-11-19",
+          "ww2-pacific-nov15-21-land-based-aircraft-follow-up-carrier-strike-on-nauru-1943-11-19",
+          "ww2-pacific-nov15-21-escort-carrier-aircraft-strike-makin-on-eve-of-landings-1943-11-19",
+          "ww2-pacific-nov15-21-carrier-aircraft-and-warships-strike-tarawa-1943-11-19",
+          "ww2-pacific-nov15-21-carriers-strike-jaluit-and-mille-to-cover-gilberts-1943-11-19",
+          "ww2-pacific-nov15-21-pt147-scuttled-after-grounding-under-shore-fire-1943-11-19",
+          "ww2-pacific-nov15-21-harder-sinks-hokko-and-udo-maru-1943-11-19",
+          "ww2-pacific-nov15-21-nautilus-damaged-by-friendly-fire-off-tarawa-1943-11-19",
+          "ww2-pacific-nov15-21-japanese-destroyer-yamagumo-forces-sculpin-to-scuttle-1943-11-19",
+          "ww2-pacific-nov15-21-king-repels-japanese-counterattack-on-numa-numa-1943-11-20",
+          "ww2-pacific-nov15-21-hendershaw-patrol-hit-by-mortars-1943-11-20",
+          "ww2-pacific-nov15-21-messer-patrol-hit-by-japanese-riflemen-1943-11-20",
+          "ww2-pacific-nov15-21-de-zayas-takes-position-between-piva-forks-1943-11-20",
+          "ww2-pacific-nov15-21-kay-patrol-locates-cibik-ridge-1943-11-20",
+          "ww2-pacific-nov15-21-australian-engineers-recover-tanks-at-fougasse-corner-1943-11-20",
+          "ww2-pacific-nov15-21-hill-company-takes-steeple-tree-hill-1943-11-20",
+          "ww2-pacific-nov15-21-brown-company-fights-up-steeple-tree-southern-approach-1943-11-20",
+          "ww2-pacific-nov15-21-australians-occupy-pabu-hill-1943-11-20",
+          "ww2-pacific-nov15-21-pabu-gunners-engage-japanese-party-at-dusk-1943-11-20",
+          "ww2-pacific-nov15-21-wright-and-papuan-scouts-take-fire-south-of-bonga-1943-11-20",
+          "ww2-pacific-nov15-21-operation-galvanic-landings-1943-11-20",
+          "ww2-pacific-nov15-21-betio-shore-batteries-open-fire-on-approaching-fleet-1943-11-20",
+          "ww2-pacific-nov15-21-aircraft-and-ships-bombard-betio-before-landings-1943-11-20",
+          "ww2-pacific-nov15-21-pursuit-and-requisite-sweep-tarawa-channel-under-fire-1943-11-20",
+          "ww2-pacific-nov15-21-ringgold-hit-by-japanese-shore-guns-inside-tarawa-lagoon-1943-11-20",
+          "ww2-pacific-nov15-21-hawkins-and-leslie-clear-betio-long-pier-1943-11-20",
+          "ww2-pacific-nov15-21-third-battalion-second-marines-fights-ashore-on-red-one-1943-11-20",
+          "ww2-pacific-nov15-21-amey-battalion-fights-for-red-two-foothold-1943-11-20",
+          "ww2-pacific-nov15-21-amey-killed-while-crossing-betio-reef-1943-11-20",
+          "ww2-pacific-nov15-21-crowe-battalion-lands-at-red-three-1943-11-20",
+          "ww2-pacific-nov15-21-crowe-company-f-attacks-steel-position-near-burns-philp-pier-1943-11-20",
+          "ww2-pacific-nov15-21-kyle-battalion-lands-to-reinforce-red-two-1943-11-20",
+          "ww2-pacific-nov15-21-ruud-reserve-battalion-fights-to-land-on-betio-1943-11-20",
+          "ww2-pacific-nov15-21-ryan-organizes-hold-on-western-betio-1943-11-20",
+          "ww2-pacific-nov15-21-butaritari-prelanding-air-and-naval-bombardment-1943-11-20",
+          "ww2-pacific-nov15-21-army-and-marine-detachment-lands-on-kotabu-1943-11-20",
+          "ww2-pacific-nov15-21-kelley-battalion-lands-on-red-one-butaritari-1943-11-20",
+          "ww2-pacific-nov15-21-hart-battalion-lands-on-red-two-butaritari-1943-11-20",
+          "ww2-pacific-nov15-21-company-l-secures-ukiangong-point-1943-11-20",
+          "ww2-pacific-nov15-21-company-k-fights-japanese-party-near-rita-lake-1943-11-20",
+          "ww2-pacific-nov15-21-second-battalion-165th-fights-ashore-at-yellow-beach-1943-11-20",
+          "ww2-pacific-nov15-21-assault-party-seizes-kings-wharf-1943-11-20",
+          "ww2-pacific-nov15-21-kasper-landing-craft-fires-on-on-chong-wrecks-1943-11-20",
+          "ww2-pacific-nov15-21-medium-tanks-engage-positions-beyond-yellow-beach-1943-11-20",
+          "ww2-pacific-nov15-21-company-f-advances-to-west-tank-barrier-1943-11-20",
+          "ww2-pacific-nov15-21-kelley-battalion-presses-west-tank-barrier-from-red-beaches-1943-11-20",
+          "ww2-pacific-nov15-21-conroy-killed-in-fight-near-west-tank-barrier-1943-11-20",
+          "ww2-pacific-nov15-21-company-e-holds-line-east-of-yellow-beach-1943-11-20",
+          "ww2-pacific-nov15-21-japanese-overnight-approaches-meet-company-e-and-detachment-z-1943-11-20",
+          "ww2-pacific-nov15-21-fifth-air-force-supports-steeple-tree-advance-1943-11-20",
+          "ww2-pacific-nov15-21-medium-bombers-attack-luggers-in-hansa-bay-1943-11-20",
+          "ww2-pacific-nov15-21-havocs-attack-lae-area-1943-11-20",
+          "ww2-pacific-nov15-21-fifty-liberators-bomb-gasmata-1943-11-20",
+          "ww2-pacific-nov15-21-combined-aircraft-raid-bonis-airfield-1943-11-20",
+          "ww2-pacific-nov15-21-mitchells-strafe-bougainville-coastal-villages-1943-11-20",
+          "ww2-pacific-nov15-21-us-naval-base-established-at-cairns-1943-11-20",
+          "ww2-pacific-nov15-21-mississippi-turret-explosion-during-makin-bombardment-1943-11-20",
+          "ww2-pacific-nov15-21-japanese-aircraft-torpedo-uss-independence-off-gilberts-1943-11-20",
+          "ww2-pacific-nov15-21-dashiell-grounds-during-tarawa-operations-1943-11-20",
+          "ww2-pacific-nov15-21-harder-follows-convoy-and-sinks-nikko-maru-1943-11-20",
+          "ww2-pacific-nov15-21-navy-patrol-planes-sink-naples-maru-1943-11-20",
+          "ww2-pacific-nov15-21-cibik-platoon-stops-dawn-return-to-ridge-1943-11-21",
+          "ww2-pacific-nov15-21-cibik-platoon-holds-through-daylight-attacks-1943-11-21",
+          "ww2-pacific-nov15-21-smith-scouts-seize-high-ground-across-west-fork-1943-11-21",
+          "ww2-pacific-nov15-21-twenty-first-marines-open-new-perimeter-sector-1943-11-21",
+          "ww2-pacific-nov15-21-twenty-first-marines-flank-platoon-repulses-patrol-1943-11-21",
+          "ww2-pacific-nov15-21-de-zayas-engages-east-fork-bunkers-1943-11-21",
+          "ww2-pacific-nov15-21-bailey-battalion-turns-back-east-west-trail-counterattack-1943-11-21",
+          "ww2-pacific-nov15-21-australian-battalions-link-at-steeple-tree-1943-11-21",
+          "ww2-pacific-nov15-21-brocksopp-company-fights-at-first-sattelberg-hairpin-1943-11-21",
+          "ww2-pacific-nov15-21-bieri-company-engages-patrol-near-2200-feature-1943-11-21",
+          "ww2-pacific-nov15-21-bell-patrol-finds-water-near-pabu-1943-11-21",
+          "ww2-pacific-nov15-21-keley-patrol-fights-west-of-pabu-1943-11-21",
+          "ww2-pacific-nov15-21-gordon-company-patrol-clashes-in-song-sector-1943-11-21",
+          "ww2-pacific-nov15-21-first-battalion-8th-marines-wades-to-red-two-1943-11-21",
+          "ww2-pacific-nov15-21-kyle-company-c-restores-contact-near-betio-airfield-1943-11-21",
+          "ww2-pacific-nov15-21-jordan-connects-with-marines-on-south-shore-1943-11-21",
+          "ww2-pacific-nov15-21-ryan-captures-green-beach-on-betio-1943-11-21",
+          "ww2-pacific-nov15-21-crowe-company-f-renews-advance-on-eastern-red-three-1943-11-21",
+          "ww2-pacific-nov15-21-crowe-patrol-defends-burns-philp-pier-overnight-1943-11-21",
+          "ww2-pacific-nov15-21-hawkins-mortally-wounded-during-betio-attacks-1943-11-21",
+          "ww2-pacific-nov15-21-bairiki-shore-position-engages-landing-party-1943-11-21",
+          "ww2-pacific-nov15-21-jones-battalion-lands-on-green-beach-after-ryan-secures-it-1943-11-21",
+          "ww2-pacific-nov15-21-marine-artillery-comes-ashore-at-betio-pier-1943-11-21",
+          "ww2-pacific-nov15-21-japanese-patrol-fires-between-companies-a-and-b-1943-11-21",
+          "ww2-pacific-nov15-21-defabees-and-company-c-clear-west-barrier-pocket-1943-11-21",
+          "ww2-pacific-nov15-21-mcginley-investigates-hulks-off-on-chong-1943-11-21",
+          "ww2-pacific-nov15-21-company-f-and-tanks-fight-japanese-party-in-coconut-grove-1943-11-21",
+          "ww2-pacific-nov15-21-navy-bomber-accidentally-hits-army-tank-force-at-makin-1943-11-21",
+          "ww2-pacific-nov15-21-marine-reconnaissance-company-meets-japanese-patrol-on-abemama-1943-11-21",
+          "ww2-pacific-nov15-21-havocs-strike-finschhafen-area-again-1943-11-21",
+          "ww2-pacific-nov15-21-fifth-air-force-bombs-gasmata-again-1943-11-21",
+          "ww2-pacific-nov15-21-liberators-and-mitchells-sink-shinwa-maru-1943-11-21",
+          "ww2-pacific-nov15-21-allied-bombers-sink-shinko-maru-1943-11-21",
+          "ww2-pacific-nov15-21-australian-bostons-sink-suisan-maru-1943-11-21",
+          "ww2-pacific-nov15-21-mitchells-strafe-kieta-on-shipping-search-1943-11-21",
+          "ww2-pacific-nov15-21-seventh-liberators-return-to-nauru-1943-11-21",
+          "ww2-pacific-nov15-21-trigger-sinks-eizan-maru-in-yellow-sea-1943-11-21"
+        ],
+        "enrichedRecordIds": [
+          "ww2marine-1943-11-19-battle-of-piva-forks",
+          "ww2marine-1943-11-20-capture-of-cibik-ridge",
+          "ww2nav-1943-11-17-naval-bombardment-of-buka-airfield",
+          "ww2nav-1943-11-18-carrier-strike-on-nauru",
+          "battle-of-tarawa",
+          "ww2marine-1943-11-21-marine-advance-across-betio-and-capture-of-the-airfield",
+          "ww2marine-1943-11-21-marine-landing-on-bairiki",
+          "ww2nav-1943-11-21-marine-reconnaissance-landing-on-abemama",
+          "makin-butaritari-army-assault-1943",
+          "makin-west-tank-barrier-1943"
+        ],
+        "newHeldLeads": 0,
+        "resolvedLeads": 0,
+        "refreshedLeadNotes": 0,
+        "yearCounts": {
+          "1943": 3438
+        },
+        "coverageStatus": "Focused review of November 15–21, 1943, covering Bougainville, New Guinea and the Gilbert Islands."
       }
     ],
     "reviewedCandidateChanges": [
