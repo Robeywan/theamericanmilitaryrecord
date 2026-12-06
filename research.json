@@ -1,6 +1,6 @@
 {
   "title": "The American Military Record — Source Discovery",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-06",
   "scopeStart": 1775,
   "scopeEnd": 2026,
   "coverageStatus": "Incomplete discovery pass. Sources located do not imply that every engagement has been identified or every field verified.",
@@ -10722,7 +10722,7 @@
     {
       "year": 1943,
       "stage": "inventory-first",
-      "summary": "3853 provisional directory records are indexed for 1943, including 71 development milestones. The November 29–December 5 review added 215 sourced records covering the Koiari raid, the Wareo–Gusika advance, the opening of the Winter Line offensive, the Bari raid and operations in the Gilberts and Marshalls.",
+      "summary": "4046 provisional directory records are indexed for 1943, including 81 development milestones. The December 6–12 review added 193 sourced records covering the fighting at Hellzapoppin Ridge, the final advance on Wareo, the first San Pietro attacks and the separate air and naval actions in the Pacific and Atlantic.",
       "sources": [
         {
           "title": "National Park Service — Martial law in Hawaii",
@@ -11746,6 +11746,96 @@
           "title": "U.S. Department of State, military agreement initialed at Tehran on December 1, 1943",
           "url": "https://history.state.gov/historicaldocuments/frus1943CairoTehran/d424",
           "checkedOn": "2026-12-04"
+        },
+        {
+          "title": "Charles D. Melson, U.S. Marine Corps, Top of the Ladder, Bougainville’s final battles",
+          "url": "https://npshistory.com/publications/wapa/npswapa/extContent/usmc/pcn-190-003141-00/sec10.htm",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "U.S. Navy Bureau of Yards and Docks, Building the Navy’s Bases in World War II, Bougainville",
+          "url": "https://www.ibiblio.org/hyperwar/USN/Building_Bases/bases-25.html",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "David Dexter, The New Guinea Offensives, the Wareo–Gusika advance, PDF page 20",
+          "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070060/document/5519389.PDF#page=20",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "David Dexter, The New Guinea Offensives, the Wareo–Gusika advance, PDF page 23",
+          "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070060/document/5519389.PDF#page=23",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "David Dexter, The New Guinea Offensives, On to Sio, PDF page 3",
+          "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070062/document/5519391.PDF#page=3",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "David Dexter, The New Guinea Offensives, On to Sio, PDF page 7",
+          "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070062/document/5519391.PDF#page=7",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "U.S. Army, Fifth Army at the Winter Line, II Corps at San Pietro",
+          "url": "https://webdoc.sub.gwdg.de/ebook/p/2005/CMH_2/www.army.mil/cmh-pg/books/wwii/winterline/winter-ii.htm",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "U.S. Fifth Army, Fifth Army History, Part III, The Winter Line, scan page 51",
+          "url": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=51",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "Martin Blumenson, U.S. Army in World War II, Salerno to Cassino, San Pietro",
+          "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Salerno/USA-MTO-Salerno-16.html",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, December 6, 1943, PDF page 261",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=261",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, December 9, 1943, PDF page 262",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=262",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, December 12, 1943, PDF page 264",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=264",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "U.S. Pacific Fleet communiqués and press releases, December 1943",
+          "url": "https://www.ibiblio.org/pha/comms/1943-12.html",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 89",
+          "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=89",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "U.S. Navy, Operational Experience of Fast Battleships, Nauru action reports",
+          "url": "https://www.ibiblio.org/hyperwar/NHC/OpExpFastBBs/OpExpFastBBs.htm",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "USS Bogue, VC-19 report of Lieutenant (junior grade) E. C. Gaylord’s attack, December 12, 1943",
+          "url": "https://www.uboatarchive.net/U-172A/U-172ASW6-5.htm",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "USS George E. Badger, commanding officer’s report on the sinking of U-172, December 17, 1943",
+          "url": "https://www.uboatarchive.net/U-172A/U-172BadgerSinkingReport.htm",
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "John Miller, Jr., U.S. Army, Cartwheel: The Reduction of Rabaul, patrols before the New Britain landings",
+          "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-14.html",
+          "checkedOn": "2026-12-06"
         }
       ],
       "gaps": [
@@ -11767,7 +11857,8 @@
         "November 8–14 coverage focuses on Bougainville, the second Rabaul carrier strikes, Mono and New Guinea. The entries document date and identification differences in the military accounts.",
         "November 15–21 coverage focuses on Bougainville, Sattelberg and Pabu, and the opening of Operation Galvanic. Date and attribution differences are identified in the related records.",
         "The November 22–28 review covers the later ground fighting on Bougainville and New Guinea, the Gilbert Islands, and selected Asian, European, Mediterranean and Atlantic operations. The archive identifies disputed dates and attributions where the sources disagree.",
-        "The November 29–December 5 review covers Bougainville, the Huon Peninsula, the opening fighting at Italy’s Winter Line and selected Pacific, European, Mediterranean and Atlantic actions. Entries retain competing dates when supported accounts disagree."
+        "The November 29–December 5 review covers Bougainville, the Huon Peninsula, the opening fighting at Italy’s Winter Line and selected Pacific, European, Mediterranean and Atlantic actions. Entries retain competing dates when supported accounts disagree.",
+        "The December 6–12 review covers Bougainville, the inland and coastal Huon Peninsula advances, the opening attacks at San Pietro, and selected air and naval actions. Entries identify date differences in the official histories."
       ]
     },
     {
@@ -54239,12 +54330,12 @@
     }
   ],
   "inventoryPass": {
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-06",
     "scopeStart": 1775,
     "scopeEnd": 2026,
     "stage": "inventory-first",
     "policy": "List identifiable individual actions before detailed research. Published lists are discovery provenance, not independent verification. Preserve unknown dates, captures without confirmed fighting, campaigns versus component actions, and unresolved aliases.",
-    "newRecords": 17644,
+    "newRecords": 17837,
     "reviewedDateCorrections": [
       {
         "id": "burning-of-uss-philadelphia",
@@ -59338,6 +59429,89 @@
         ],
         "sourceUrl": "https://history.state.gov/historicaldocuments/frus1943CairoTehran/d424",
         "note": "Added the date of the signed military conclusions and connected the opening to the documented agreement."
+      },
+      {
+        "id": "wwii-raincoat-1943",
+        "asOf": "2026-12-06",
+        "fields": [
+          "summary",
+          "sources",
+          "researchNotes"
+        ],
+        "sourceUrl": "https://webdoc.sub.gwdg.de/ebook/p/2005/CMH_2/www.army.mil/cmh-pg/books/wwii/winterline/winter-i-rain.htm",
+        "note": "Added the final British and U.S.–Canadian gains with links to the smaller actions."
+      },
+      {
+        "id": "wwii-monte-la-difensa-remetanea-1943",
+        "asOf": "2026-12-06",
+        "fields": [
+          "summary",
+          "sources",
+          "researchNotes"
+        ],
+        "sourceUrl": "https://webdoc.sub.gwdg.de/ebook/p/2005/CMH_2/www.army.mil/cmh-pg/books/wwii/winterline/winter-i-rain.htm",
+        "note": "Documented the final recapture and the transition to U.S. infantry and British X Corps."
+      },
+      {
+        "id": "wwii-monte-maggiore-1943",
+        "asOf": "2026-12-06",
+        "fields": [
+          "summary",
+          "sources",
+          "researchNotes",
+          "endDate"
+        ],
+        "sourceUrl": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=42",
+        "note": "Extended the documented defense through the December 7 counterattack on Hill 630."
+      },
+      {
+        "id": "wwii-monte-sammucro-1943",
+        "asOf": "2026-12-06",
+        "fields": [
+          "summary",
+          "sources",
+          "aliases",
+          "researchNotes"
+        ],
+        "sourceUrl": "https://webdoc.sub.gwdg.de/ebook/p/2005/CMH_2/www.army.mil/cmh-pg/books/wwii/winterline/winter-ii.htm",
+        "note": "Identified the Hill 1205 and Hill 950 actions and documented the differing dates for the Ranger recapture."
+      },
+      {
+        "id": "wwii-san-pietro-infine-1943",
+        "asOf": "2026-12-06",
+        "fields": [
+          "summary",
+          "sources",
+          "aliases",
+          "researchNotes"
+        ],
+        "sourceUrl": "https://webdoc.sub.gwdg.de/ebook/p/2005/CMH_2/www.army.mil/cmh-pg/books/wwii/winterline/winter-ii.htm",
+        "note": "Distinguished the opening attacks from the subsequent fighting and linked the company-level actions."
+      },
+      {
+        "id": "wwii-monte-lungo-1943",
+        "asOf": "2026-12-06",
+        "fields": [
+          "summary",
+          "sources",
+          "aliases",
+          "researchNotes"
+        ],
+        "sourceUrl": "https://webdoc.sub.gwdg.de/ebook/p/2005/CMH_2/www.army.mil/cmh-pg/books/wwii/winterline/winter-ii.htm",
+        "note": "Identified the Italian co-belligerent and American supporting actions in the opening phase."
+      },
+      {
+        "id": "ww2nav-1943-12-08-carrier-and-surface-bombardment-of-nauru",
+        "asOf": "2026-12-06",
+        "fields": [
+          "summary",
+          "sources",
+          "aliases",
+          "researchNotes",
+          "parentId"
+        ],
+        "sourceUrl": "https://www.ibiblio.org/hyperwar/NHC/OpExpFastBBs/OpExpFastBBs.htm",
+        "note": "Added the Navy ship histories and contemporary accounts for the separate actions that day."
       }
     ],
     "inventorySources": [
@@ -93627,6 +93801,211 @@
         "title": "Australian Department of Veterans’ Affairs, New Britain 1941–1945, Gasmata",
         "url": "https://anzacportal.dva.gov.au/resources/new-britain-1941-1945",
         "access": "Reviewed for the November 29–December 5 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Wareo–Gusika advance, PDF page 19",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070060/document/5519389.PDF#page=19",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, On to Sio, PDF page 2",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070062/document/5519391.PDF#page=2",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, On to Sio, PDF page 3",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070062/document/5519391.PDF#page=3",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, On to Sio, PDF page 6",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070062/document/5519391.PDF#page=6",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, On to Sio, PDF page 7",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070062/document/5519391.PDF#page=7",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, December 6, 1943, PDF page 261",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=261",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Fifth Army, Fifth Army History, Part III, The Winter Line, scan page 39",
+        "url": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=39",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Fifth Army, Fifth Army History, Part III, The Winter Line, scan page 46",
+        "url": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=46",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Fifth Army, Fifth Army History, Part III, The Winter Line, scan page 42",
+        "url": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=42",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Charles D. Melson, U.S. Marine Corps, Top of the Ladder, Bougainville’s final battles",
+        "url": "https://npshistory.com/publications/wapa/npswapa/extContent/usmc/pcn-190-003141-00/sec10.htm",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Wareo–Gusika advance, PDF page 20",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070060/document/5519389.PDF#page=20",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Fifth Army, Fifth Army History, Part III, The Winter Line, scan page 40",
+        "url": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=40",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Army, Fifth Army at the Winter Line, II Corps at San Pietro",
+        "url": "https://webdoc.sub.gwdg.de/ebook/p/2005/CMH_2/www.army.mil/cmh-pg/books/wwii/winterline/winter-ii.htm",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Fifth Army, Fifth Army History, Part III, The Winter Line, scan page 51",
+        "url": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=51",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Martin Blumenson, U.S. Army in World War II, Salerno to Cassino, San Pietro",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Salerno/USA-MTO-Salerno-16.html",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Fifth Army, Fifth Army History, Part III, The Winter Line, scan page 47",
+        "url": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=47",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 87",
+        "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=87",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Craven and Cate, The Army Air Forces in World War II, formation of the U.S. Strategic Air Forces in Europe",
+        "url": "https://www.ibiblio.org/hyperwar/AAF/II/AAF-II-22.html",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Pacific Fleet communiqués and press releases, December 1943",
+        "url": "https://www.ibiblio.org/pha/comms/1943-12.html",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Wareo–Gusika advance, PDF page 21",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070060/document/5519389.PDF#page=21",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Wareo–Gusika advance, PDF page 22",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070060/document/5519389.PDF#page=22",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, On to Sio, PDF page 5",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070062/document/5519391.PDF#page=5",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, December 8, 1943, PDF page 262",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=262",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Fifth Army, Fifth Army History, Part III, The Winter Line, scan page 52",
+        "url": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=52",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 88",
+        "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=88",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Navy Dictionary of American Naval Fighting Ships, USS Boyd",
+        "url": "https://www.ibiblio.org/hyperwar/USN/ships/dafs/DD/dd544.html",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, the Wareo–Gusika advance, PDF page 23",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070060/document/5519389.PDF#page=23",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, December 10, 1943, PDF page 263",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=263",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Navy, wartime naval chronology for December 1943",
+        "url": "https://www.ibiblio.org/pha/chr/chr43-12.html",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Navy Bureau of Yards and Docks, Building the Navy’s Bases in World War II, Bougainville",
+        "url": "https://www.ibiblio.org/hyperwar/USN/Building_Bases/bases-25.html",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "T. H. Vail Motter, U.S. Army, The Persian Corridor and Aid to Russia, the establishment of Persian Gulf Command",
+        "url": "https://webdoc.sub.gwdg.de/ebook/p/2005/CMH_2/www.army.mil/cmh-pg/books/wwii/persian/chapter11.htm",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, December 11, 1943, PDF page 264",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=264",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Fifth Army, Fifth Army History, Part III, The Winter Line, scan page 54",
+        "url": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=54",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Stephen W. Roskill, The War at Sea 1939–1945, Volume III, Part I, attacks on convoy KMS 34",
+        "url": "https://www.generalstaff.org/WW2/Hist_UK/WaratSea1939-1945Vol3-Part1.pdf#page=275",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Naval-History.Net, HMS Cuckmere service chronology, December 1943",
+        "url": "https://www.naval-history.net/xGM-Chrono-15Fr-River-Cuckmere.htm",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 89",
+        "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=89",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, On to Sio, PDF page 8",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070062/document/5519391.PDF#page=8",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "USS Bogue, VC-19 report of Lieutenant (junior grade) E. C. Gaylord’s attack, December 12, 1943",
+        "url": "https://www.uboatarchive.net/U-172A/U-172ASW6-5.htm",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "USS George E. Badger, commanding officer’s report on the sinking of U-172, December 17, 1943",
+        "url": "https://www.uboatarchive.net/U-172A/U-172BadgerSinkingReport.htm",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Romanus and Sunderland, U.S. Army, Stilwell’s Command Problems, Eastern Air Command, PDF page 105",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo107590/pdf/GOVPUB-D114-PURL-gpo107590.pdf#page=105",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Craven and Cate, The Army Air Forces in World War II, creation of Eastern Air Command",
+        "url": "https://www.ibiblio.org/hyperwar/AAF/IV/AAF-IV-13.html",
+        "access": "Reviewed for the December 6–12 World War II update. See the entries for dates, sources and attribution."
       }
     ],
     "coverageNotes": [
@@ -94307,7 +94686,8 @@
       "The November 8–14 review added 131 sourced records for November 8–14, 1943, including company-level engagements and naval and air actions.",
       "The November 15–21 review added 171 sourced records for November 15–21, 1943, including smaller Pacific ground, sea and air actions.",
       "The November 22–28 review added 200 sourced records for November 22–28, 1943, including smaller engagements and related operations.",
-      "The November 29–December 5 review added 215 sourced records, including smaller engagements, naval and air actions, and military developments."
+      "The November 29–December 5 review added 215 sourced records, including smaller engagements, naval and air actions, and military developments.",
+      "The December 6–12 review added 193 sourced records, including smaller engagements, naval and air actions, and military developments."
     ],
     "resolvedLeads": 26,
     "addenda": [
@@ -104023,6 +104403,225 @@
           "1943": 3853
         },
         "coverageStatus": "Focused review of November 29–December 5, 1943, covering the Pacific and selected other theaters."
+      },
+      {
+        "id": "ww2-dec06-12-20261206",
+        "asOf": "2026-12-06",
+        "years": [
+          1943
+        ],
+        "newRecords": 193,
+        "newRecordIds": [
+          "ww2-dec06-12-marines-advance-toward-inland-defense-line-h-1943-12-06",
+          "ww2-dec06-12-earthquake-damages-torokina-field-defenses-1943-12-06",
+          "ww2-dec06-12-second-32nd-renews-attack-on-christmas-hills-1943-12-06",
+          "ww2-dec06-12-shattock-patrol-cuts-kuanko-kwatingkoo-track-1943-12-06",
+          "ww2-dec06-12-bieris-company-stalled-on-peak-hill-1943-12-06",
+          "ww2-dec06-12-japanese-withdrawal-party-encounters-bieri-1943-12-06",
+          "ww2-dec06-12-eames-company-fights-near-the-lagoon-1943-12-06",
+          "ww2-dec06-12-petersen-and-tilley-advance-west-of-lagoon-1943-12-06",
+          "ww2-dec06-12-macforce-and-papuan-scouts-intercept-huon-patrol-1943-12-06",
+          "ww2-dec06-12-fourth-brigade-tunom-to-sowi-phase-1943-12-06",
+          "ww2-dec06-12-twelfth-air-force-bombs-ceprano-and-mignano-bridges-1943-12-06",
+          "ww2-dec06-12-fifteenth-bombers-attack-eleusis-and-kalamaki-1943-12-06",
+          "ww2-dec06-12-fourteenth-air-force-attacks-changte-throughout-day-1943-12-06",
+          "ww2-dec06-12-american-fighters-strafe-hsipaw-and-hopong-1943-12-06",
+          "ww2-dec06-12-fifth-air-force-cape-gloucester-borgen-bay-december6-1943-12-06",
+          "ww2-dec06-12-fifth-air-force-strikes-finschhafen-dumps-1943-12-06",
+          "ww2-dec06-12-medium-bombers-strike-monoitu-and-tarlena-1943-12-06",
+          "ww2-dec06-12-armed-reconnaissance-b24-bombs-kieta-1943-12-06",
+          "ww2-dec06-12-american-fighters-attack-arawa-bay-and-buka-1943-12-06",
+          "ww2-dec06-12-b24s-attack-maloelap-and-wotje-via-tarawa-1943-12-06",
+          "ww2-dec06-12-second-fifth-queens-occupies-monte-camino-1943-12-06",
+          "ww2-dec06-12-guards-brigade-takes-acquapendola-1943-12-06",
+          "ww2-dec06-12-forty-sixth-division-takes-calabritto-heights-1943-12-06",
+          "ww2-dec06-12-179th-infantry-takes-crests-of-hill-769-and-hill-750-1943-12-06",
+          "ww2-dec06-12-a36s-try-to-resupply-raincoat-troops-at-vallevona-1943-12-06",
+          "ww2-dec06-12-german-artillery-shells-135th-infantry-at-pantano-1943-12-06",
+          "ww2-dec06-12-uss-raven-rescues-touchet-survivors-1943-12-06",
+          "ww2-dec06-12-roosevelt-advises-stalin-of-eisenhower-appointment-1943-12-06",
+          "ww2-dec06-12-early-fighting-for-hellzapoppin-ridge-1943-12-07",
+          "ww2-dec06-12-provisional-parachutists-find-hellzapoppin-positions-1943-12-07",
+          "ww2-dec06-12-stevens-patrol-contacts-japanese-north-of-kwatingkoo-1943-12-07",
+          "ww2-dec06-12-second-23rd-and-second-24th-link-at-peak-hill-1943-12-07",
+          "ww2-dec06-12-grays-company-contacts-japanese-short-of-wareo-1943-12-07",
+          "ww2-dec06-12-australian-patrols-find-kwatingkoo-defended-1943-12-07",
+          "ww2-dec06-12-wilsons-company-fights-south-of-tunom-1943-12-07",
+          "ww2-dec06-12-tilley-platoon-cut-off-south-of-tunom-1943-12-07",
+          "ww2-dec06-12-mines-disable-more-tanks-on-huon-coast-1943-12-07",
+          "ww2-dec06-12-twelfth-air-force-bombs-civitavecchia-and-pescara-1943-12-07",
+          "ww2-dec06-12-allied-airmen-hit-orsogna-and-roveto-bridge-1943-12-07",
+          "ww2-dec06-12-lone-b26-attacks-arma-di-taggia-bridge-1943-12-07",
+          "ww2-dec06-12-fourteenth-air-force-twice-strikes-changte-1943-12-07",
+          "ww2-dec06-12-p40s-strafe-freight-cars-in-northern-burma-1943-12-07",
+          "ww2-dec06-12-fifth-air-force-cape-gloucester-borgen-bay-december7-1943-12-07",
+          "ww2-dec06-12-american-planes-hit-finschhafen-and-madang-traffic-1943-12-07",
+          "ww2-dec06-12-heavy-bombers-hit-haruku-airfield-1943-12-07",
+          "ww2-dec06-12-b25s-attack-kahili-and-kieta-harbor-1943-12-07",
+          "ww2-dec06-12-a24s-from-makin-attack-emidj-1943-12-07",
+          "ww2-dec06-12-nukufetau-b24s-strike-maloelap-and-mille-1943-12-07",
+          "ww2-dec06-12-germans-attack-hill-630-on-maggiore-1943-12-07",
+          "ww2-dec06-12-british-brigades-take-cocuruzzo-and-le-croci-1943-12-07",
+          "ww2-dec06-12-italian-motorized-group-relieves-141st-on-hill-253-1943-12-07",
+          "ww2-dec06-12-kline-establishes-ammunition-dump-before-san-pietro-assault-1943-12-07",
+          "ww2-dec06-12-company-a-143rd-seizes-hill-1205-on-sammucro-1943-12-07",
+          "ww2-dec06-12-third-ranger-battalion-first-assault-on-hill-950-1943-12-07",
+          "ww2-dec06-12-a36s-bomb-concacasale-on-vi-corps-front-1943-12-07",
+          "ww2-dec06-12-operation-ratchet-landing-at-regu-creek-1943-12-07",
+          "ww2-dec06-12-uss-pogy-sinks-soyo-maru-1943-12-07",
+          "ww2-dec06-12-japanese-aircraft-attacks-uss-sailfish-1943-12-07",
+          "ww2-dec06-12-japanese-bomber-raids-makin-lagoon-1943-12-07",
+          "ww2-dec06-12-four-japanese-aircraft-raid-tarawa-strip-1943-12-07",
+          "ww2-dec06-12-combined-chiefs-agree-us-strategic-air-command-europe-1943-12-07",
+          "ww2-dec06-12-second-cairo-conference-closes-1943-12-07",
+          "ww2-dec06-12-task-force-57-takes-gilberts-command-1943-12-07",
+          "ww2-dec06-12-navy-dive-bomber-collision-causes-marine-training-losses-on-maui-1943-12-07",
+          "ww2-dec06-12-japanese-fire-turns-back-two-parachute-patrol-attempts-1943-12-08",
+          "ww2-dec06-12-mcnamaras-company-occupies-kwatingkoo-1943-12-08",
+          "ww2-dec06-12-tietyens-and-gilmour-take-wareo-ridge-1943-12-08",
+          "ww2-dec06-12-bieri-and-greatorex-stopped-at-2200-feature-1943-12-08",
+          "ww2-dec06-12-japanese-counterattack-bieris-right-flank-1943-12-08",
+          "ww2-dec06-12-mcnamaras-company-ambushed-east-of-bazuluo-1943-12-08",
+          "ww2-dec06-12-petersen-patrol-contacts-japanese-on-tunom-approach-1943-12-08",
+          "ww2-dec06-12-eames-company-fights-at-tunom-chasm-1943-12-08",
+          "ww2-dec06-12-tilleys-company-skirmishes-on-tunom-flank-1943-12-08",
+          "ww2-dec06-12-innes-platoon-and-clapperton-fight-on-tunom-spur-1943-12-08",
+          "ww2-dec06-12-twelfth-air-force-strikes-rail-targets-at-pescara-ancona-and-laquila-1943-12-08",
+          "ww2-dec06-12-allied-aircraft-hit-santelias-gun-positions-and-miglianico-1943-12-08",
+          "ww2-dec06-12-allied-fighter-bombers-support-troops-around-orsogna-1943-12-08",
+          "ww2-dec06-12-fifteenth-air-force-attacks-tatoi-and-eleusis-1943-12-08",
+          "ww2-dec06-12-fifteenth-bombers-attack-orbetello-spoleto-and-orte-1943-12-08",
+          "ww2-dec06-12-b25s-bomb-changte-and-hofuh-1943-12-08",
+          "ww2-dec06-12-fifth-air-force-strikes-penfoei-koepang-1943-12-08",
+          "ww2-dec06-12-allied-airmen-attack-huon-supplies-and-barges-1943-12-08",
+          "ww2-dec06-12-fighters-and-scout-bombers-sweep-bougainville-1943-12-08",
+          "ww2-dec06-12-seventh-air-force-hits-jaluit-and-mille-1943-12-08",
+          "ww2-dec06-12-german-counterattack-nearly-retakes-hill-1205-1943-12-08",
+          "ww2-dec06-12-first-special-service-force-retakes-remetanea-1943-12-08",
+          "ww2-dec06-12-142nd-infantry-relieves-first-special-service-force-1943-12-08",
+          "ww2-dec06-12-italian-67th-infantry-attacks-hill-343-1943-12-08",
+          "ww2-dec06-12-bersaglieri-attack-along-peccia-railway-1943-12-08",
+          "ww2-dec06-12-american-artillery-covers-italian-reorganization-on-monte-lungo-1943-12-08",
+          "ww2-dec06-12-second-battalion-143rd-first-attack-on-san-pietro-1943-12-08",
+          "ww2-dec06-12-company-l-143rd-checked-on-san-pietro-road-1943-12-08",
+          "ww2-dec06-12-companies-i-and-k-143rd-attack-above-san-pietro-1943-12-08",
+          "ww2-dec06-12-fighters-attack-conca-casale-and-viticuso-1943-12-08",
+          "ww2-dec06-12-fast-carriers-raid-nauru-1943-12-08",
+          "ww2-dec06-12-lee-battleships-bombard-nauru-1943-12-08",
+          "ww2-dec06-12-battleship-floatplanes-attack-and-photograph-nauru-1943-12-08",
+          "ww2-dec06-12-uss-boyd-hit-rescuing-nauru-aviators-1943-12-08",
+          "ww2-dec06-12-uss-sawfish-sinks-sansei-maru-1943-12-08",
+          "ww2-dec06-12-american-avengers-hit-rabaul-bound-vessels-1943-12-08",
+          "ww2-dec06-12-navy-ventura-strafes-mille-installations-1943-12-08",
+          "ww2-dec06-12-japanese-fighters-attack-navy-liberator-at-mille-1943-12-08",
+          "ww2-dec06-12-fleet-air-wing-two-liberator-attacks-jaluit-1943-12-08",
+          "ww2-dec06-12-arnold-informs-spaatz-of-strategic-air-assignment-1943-12-08",
+          "ww2-dec06-12-three-third-parachute-patrols-probe-hellzapoppin-1943-12-09",
+          "ww2-dec06-12-company-k-fights-into-japanese-ridge-positions-1943-12-09",
+          "ww2-dec06-12-companies-i-and-l-checked-at-hellzapoppin-1943-12-09",
+          "ww2-dec06-12-twenty-first-and-ninth-marines-reinforce-hill-1000-1943-12-09",
+          "ww2-dec06-12-japanese-counterattack-on-hill1000-1943-12-09",
+          "ww2-dec06-12-worners-platoon-checked-on-christmas-hills-razorback-1943-12-09",
+          "ww2-dec06-12-mcmaster-and-halliday-enter-bazuluo-1943-12-09",
+          "ww2-dec06-12-garveys-commandos-drive-off-bazuluo-rearguard-1943-12-09",
+          "ww2-dec06-12-coles-platoon-clears-coastal-tunom-pocket-1943-12-09",
+          "ww2-dec06-12-kitneys-company-fights-in-tunom-gardens-1943-12-09",
+          "ww2-dec06-12-withingtons-platoon-clashes-on-tunom-spur-1943-12-09",
+          "ww2-dec06-12-leans-rearguard-covers-tunom-withdrawal-1943-12-09",
+          "ww2-dec06-12-b25s-bomb-giulianova-and-terni-rail-targets-1943-12-09",
+          "ww2-dec06-12-a36s-and-p40s-support-fifth-army-at-san-pietro-1943-12-09",
+          "ww2-dec06-12-aircraft-attack-wuchang-and-hankow-1943-12-09",
+          "ww2-dec06-12-fifth-air-force-strikes-new-britain-coast-1943-12-09",
+          "ww2-dec06-12-bombers-attack-barges-at-fortification-point-1943-12-09",
+          "ww2-dec06-12-p39s-strike-bogadjim-and-ramu-targets-1943-12-09",
+          "ww2-dec06-12-seventh-liberators-bomb-mille-from-funafuti-1943-12-09",
+          "ww2-dec06-12-germans-attack-sammucro-from-the-saddle-1943-12-09",
+          "ww2-dec06-12-artillery-clears-pocket-between-hills-1205-and-950-1943-12-09",
+          "ww2-dec06-12-rangers-retake-hill-950-1943-12-09",
+          "ww2-dec06-12-second-and-third-battalions-renew-san-pietro-assault-1943-12-09",
+          "ww2-dec06-12-german-defenders-withdraw-from-hill-769-1943-12-09",
+          "ww2-dec06-12-guards-and-london-scottish-take-rocca-devandro-1943-12-09",
+          "ww2-dec06-12-roosevelt-embarks-uss-iowa-at-dakar-1943-12-09",
+          "ww2-dec06-12-night-reconnaissance-patrol-east-of-arawe-1943-12-09",
+          "ww2-dec06-12-first-battalion-twenty-first-marines-relieves-parachutists-1943-12-10",
+          "ww2-dec06-12-body-recovery-patrol-draws-fire-at-hill1000-1943-12-10",
+          "ww2-dec06-12-twenty-first-marines-attack-hellzapoppin-positions-1943-12-10",
+          "ww2-dec06-12-australian-brigades-link-on-wareo-christmas-hills-track-1943-12-10",
+          "ww2-dec06-12-twenty-second-battalion-clears-creek-junction-1943-12-10",
+          "ww2-dec06-12-twenty-ninth-46th-enters-kiligia-1943-12-10",
+          "ww2-dec06-12-german-night-raid-strikes-four-ninth-air-force-fields-1943-12-10",
+          "ww2-dec06-12-twelfth-air-force-attacks-civitavecchia-and-acquafondata-1943-12-10",
+          "ww2-dec06-12-fifteenth-air-force-rail-raid-on-sofia-1943-12-10",
+          "ww2-dec06-12-fourteenth-air-force-attacks-hanoi-rail-yards-1943-12-10",
+          "ww2-dec06-12-p40s-intercept-japanese-aircraft-at-hengyang-1943-12-10",
+          "ww2-dec06-12-fifth-air-force-attacks-gloucester-and-bogadjim-1943-12-10",
+          "ww2-dec06-12-p39s-attack-barges-near-madang-1943-12-10",
+          "ww2-dec06-12-thirteenth-air-force-attacks-kahili-and-tonolai-1943-12-10",
+          "ww2-dec06-12-second-moroccan-division-takes-over-us-vi-corps-north-sector-1943-12-10",
+          "ww2-dec06-12-british-x-corps-relieves-142nd-at-la-difensa-1943-12-10",
+          "ww2-dec06-12-uss-sigourney-grounding-off-bougainville-1943-12-10",
+          "ww2-dec06-12-navy-liberator-strafes-jaluit-transport-and-escort-1943-12-10",
+          "ww2-dec06-12-torokina-fighter-strip-receives-operational-corsairs-1943-12-10",
+          "ww2-dec06-12-seventy-seventh-seabees-arrive-for-piva-field-1943-12-10",
+          "ww2-dec06-12-persian-gulf-command-reports-to-war-department-1943-12-10",
+          "ww2-dec06-12-unified-allied-mediterranean-command-directive-effective-1943-12-10",
+          "ww2-dec06-12-bieris-company-engages-japanese-on-2200-feature-1943-12-11",
+          "ww2-dec06-12-twenty-second-battalion-crosses-the-sowi-1943-12-11",
+          "ww2-dec06-12-eighth-air-force-raids-emden-docks-1943-12-11",
+          "ww2-dec06-12-twelfth-air-force-strikes-anzio-and-fifth-army-front-1943-12-11",
+          "ww2-dec06-12-fourteenth-air-force-attacks-shihshow-and-ansiang-1943-12-11",
+          "ww2-dec06-12-p40s-intercept-japanese-aircraft-over-nanchang-1943-12-11",
+          "ww2-dec06-12-fifth-air-force-strikes-borgen-bay-1943-12-11",
+          "ww2-dec06-12-fifth-air-force-bombs-fortification-point-and-finschhafen-1943-12-11",
+          "ww2-dec06-12-heavy-bombers-attack-makassar-and-balikpapan-1943-12-11",
+          "ww2-dec06-12-two-waves-of-b25s-attack-kahili-1943-12-11",
+          "ww2-dec06-12-b24s-bomb-tsirogei-and-fighters-attack-tonolai-1943-12-11",
+          "ww2-dec06-12-allied-night-fighters-attack-jaba-river-bivouac-1943-12-11",
+          "ww2-dec06-12-germans-counterattack-hill-1205-before-dawn-1943-12-11",
+          "ww2-dec06-12-rangers-repel-predawn-counterattack-on-hill-950-1943-12-11",
+          "ww2-dec06-12-paratroopers-begin-relieving-rangers-at-sammucro-1943-12-11",
+          "ww2-dec06-12-engineers-and-tankers-test-route-above-san-pietro-1943-12-11",
+          "ww2-dec06-12-uss-bonefish-damages-toyohime-maru-1943-12-11",
+          "ww2-dec06-12-u-boats-attack-convoy-kms-34-1943-12-11",
+          "ww2-dec06-12-japanese-night-raids-hit-tarawa-fields-1943-12-11",
+          "ww2-dec06-12-allied-headquarters-drafts-saidor-outline-plan-1943-12-11",
+          "ww2-dec06-12-second-24th-clears-2200-feature-and-reopens-track-1943-12-12",
+          "ww2-dec06-12-burleigh-and-grainger-platoons-hit-on-lakona-approach-1943-12-12",
+          "ww2-dec06-12-twelfth-air-force-attacks-terracina-and-itri-1943-12-12",
+          "ww2-dec06-12-tenth-air-force-damages-myittha-bridge-approaches-1943-12-12",
+          "ww2-dec06-12-fourteenth-air-force-fights-large-hengyang-raid-1943-12-12",
+          "ww2-dec06-12-b24s-return-to-hankow-airfield-1943-12-12",
+          "ww2-dec06-12-p40s-strike-bogadjim-road-1943-12-12",
+          "ww2-dec06-12-b24s-raid-ceram-and-western-dutch-new-guinea-1943-12-12",
+          "ww2-dec06-12-thirteenth-air-force-strikes-arigua-and-bonis-1943-12-12",
+          "ww2-dec06-12-army-fighters-cover-navy-dives-around-porton-and-kieta-1943-12-12",
+          "ww2-dec06-12-b24s-bomb-kahili-and-poporang-1943-12-12",
+          "ww2-dec06-12-seventh-air-force-raid-on-emidj-december12-1943-12-12",
+          "ww2-dec06-12-142nd-infantry-occupies-san-giacomo-hill-1943-12-12",
+          "ww2-dec06-12-us-infantry-occupies-hills-141-and-72-1943-12-12",
+          "ww2-dec06-12-uss-tuna-sinks-tosei-maru-1943-12-12",
+          "ww2-dec06-12-two-navy-liberators-attack-jaluit-1943-12-12",
+          "ww2-dec06-12-bogue-aircraft-makes-first-contact-with-u172-1943-12-12",
+          "ww2-dec06-12-dupont-and-badger-attack-u172-1943-12-12",
+          "ww2-dec06-12-mountbatten-directs-eastern-air-command-integration-1943-12-12",
+          "ww2-dec06-12-british-x-corps-takes-over-final-maggiore-positions-1943-12-12"
+        ],
+        "enrichedRecordIds": [
+          "wwii-raincoat-1943",
+          "wwii-monte-la-difensa-remetanea-1943",
+          "wwii-monte-maggiore-1943",
+          "wwii-monte-sammucro-1943",
+          "wwii-san-pietro-infine-1943",
+          "wwii-monte-lungo-1943",
+          "ww2nav-1943-12-08-carrier-and-surface-bombardment-of-nauru"
+        ],
+        "newHeldLeads": 0,
+        "resolvedLeads": 0,
+        "refreshedLeadNotes": 0,
+        "yearCounts": {
+          "1943": 4046
+        },
+        "coverageStatus": "Focused review of December 6–12, 1943, covering the Pacific and selected other theaters."
       }
     ],
     "reviewedCandidateChanges": [
