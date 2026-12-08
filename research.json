@@ -1,6 +1,6 @@
 {
   "title": "The American Military Record — Source Discovery",
-  "asOf": "2026-12-06",
+  "asOf": "2026-12-07",
   "scopeStart": 1775,
   "scopeEnd": 2026,
   "coverageStatus": "Incomplete discovery pass. Sources located do not imply that every engagement has been identified or every field verified.",
@@ -10722,7 +10722,7 @@
     {
       "year": 1943,
       "stage": "inventory-first",
-      "summary": "4284 provisional directory records are indexed for 1943, including 94 development milestones. The December 13–19 review added 238 sourced records covering Hellzapoppin Ridge, the Arawe landing and air raids, Lakona and Fortification Point, the final San Pietro fighting and Atlantic and Mediterranean naval actions.",
+      "summary": "4495 provisional directory records are indexed for 1943, including 109 development milestones. The December 20–26 review added 211 sourced records covering the Cape Gloucester landings and fleet raids, Hill 600-A, Arawe, the Australian pursuit toward Sio, the last Sammucro hill fights, Yupbang Ga, and Atlantic and Pacific air and naval actions.",
       "sources": [
         {
           "title": "National Park Service — Martial law in Hawaii",
@@ -11921,6 +11921,131 @@
           "title": "Romanus and Sunderland, U.S. Army, Stilwell’s Command Problems, the fight for the northern Hukawng Valley",
           "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Command/USA-CBI-Command-4.html",
           "checkedOn": "2026-12-06"
+        },
+        {
+          "title": "U.S. Marine Corps historical monograph, The Campaign on New Britain, Cape Gloucester D-Day",
+          "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-5.html",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "title": "Bernard C. Nalty, U.S. Marine Corps, Cape Gloucester: The Green Inferno, establishing the beachhead",
+          "url": "https://npshistory.com/publications/wapa/npswapa/extContent/usmc/pcn-190-003128-00/sec5.htm",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "title": "Bernard C. Nalty, U.S. Marine Corps, Cape Gloucester: The Green Inferno, initial and subsidiary landings",
+          "url": "https://npshistory.com/publications/wapa/npswapa/extContent/usmc/pcn-190-003128-00/sec1.htm",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "title": "U.S. Coast Guard, The Coast Guard at War, landing ships and air attack at Cape Gloucester",
+          "url": "https://www.ibiblio.org/hyperwar/USCG/VI-Pacific/USCG-VI-6.html",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "title": "U.S. Navy Bureau of Ships, War Damage Report No. 51, USS Brownson",
+          "url": "https://www.ibiblio.org/hyperwar/NHC/WarDamageReports/WarDamageReportDDGunBombKamikaze/WarDamageReportDDGunBombKamikaze.html",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "title": "David Dexter, The New Guinea Offensives, On to Sio, PDF page 15",
+          "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070062/document/5519391.PDF#page=15",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "title": "David Dexter, The New Guinea Offensives, On to Sio, PDF page 16",
+          "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070062/document/5519391.PDF#page=16",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "title": "U.S. Fifth Army, Fifth Army History, Part III, The Winter Line, scan page 60",
+          "url": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=60",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "title": "U.S. Fifth Army, Fifth Army History, Part III, The Winter Line, scan page 62",
+          "url": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=62",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 93",
+          "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=93",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 95",
+          "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=95",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 96",
+          "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=96",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "title": "U.S. Navy, Dictionary of American Naval Fighting Ships, USS Schenck",
+          "url": "https://www.ibiblio.org/hyperwar/USN/ships/dafs/AG/ag82.html",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "title": "Axel Niestlé's revised assessment of the loss of U-645, reproduced by Uboat.net",
+          "url": "https://uboat.net/boats/u645.html",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "title": "Joint Army–Navy Assessment Committee, USS Gato in the submarine loss assessment",
+          "url": "https://www.ibiblio.org/hyperwar/Japan/IJN/JANAC-Losses/JANAC-Losses-6.html",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "title": "U.S. Navy, Dictionary of American Naval Fighting Ships, USS Griswold (DE-7)",
+          "url": "https://www.ibiblio.org/hyperwar/USN/ships/dafs/DE/de7.html",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "title": "Hackett and Kingsepp, reconstruction of I-39's movements from Japanese naval records",
+          "url": "https://www.combinedfleet.com/I-39.htm",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, December 21, 1943, PDF page 270",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=270",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, December 22, 1943, PDF page 271",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=271",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, December 23, 1943, PDF page 272",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=272",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, December 24, 1943, PDF page 273",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=273",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, December 26, 1943, PDF page 274",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=274",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "title": "Admiral Ernest J. King, First Report to the Secretary of the Navy, December 25 carrier strike on Kavieng",
+          "url": "https://www.ibiblio.org/hyperwar/USN/USNatWar/USN-King-1.html",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "title": "445th Bombardment Group unit archive, December 20, 1943 mission summary and tactical report",
+          "url": "https://445bg.org/mission-3-1.html",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "title": "U.S. Strategic Bombing Survey, Operation of the Thirteenth Air Force, PDF page 23",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/NDL8320333_Operation_of_the_Thirteenth_Air_Force._Report_No._14h%2814%29%2C_USSBS_Index_Section_2.pdf#page=23",
+          "checkedOn": "2026-12-07"
         }
       ],
       "gaps": [
@@ -11944,7 +12069,8 @@
         "The November 22–28 review covers the later ground fighting on Bougainville and New Guinea, the Gilbert Islands, and selected Asian, European, Mediterranean and Atlantic operations. The archive identifies disputed dates and attributions where the sources disagree.",
         "The November 29–December 5 review covers Bougainville, the Huon Peninsula, the opening fighting at Italy’s Winter Line and selected Pacific, European, Mediterranean and Atlantic actions. Entries retain competing dates when supported accounts disagree.",
         "The December 6–12 review covers Bougainville, the inland and coastal Huon Peninsula advances, the opening attacks at San Pietro, and selected air and naval actions. Entries identify date differences in the official histories.",
-        "The December 13–19 review covers the final assault at Hellzapoppin Ridge, the Arawe landings, the Huon Peninsula coastal advance, the second San Pietro and Monte Lungo attacks, and air and naval actions across multiple theaters."
+        "The December 13–19 review covers the final assault at Hellzapoppin Ridge, the Arawe landings, the Huon Peninsula coastal advance, the second San Pietro and Monte Lungo attacks, and air and naval actions across multiple theaters.",
+        "The December 20–26 review covers the Yellow and Green Beach landings at Cape Gloucester, the 21st Marines’ attacks on Hill 600-A, Japanese approaches to Arawe, the advance toward Sio, the Hill 730 and Morello Hill fighting, and air and naval actions across theaters."
       ]
     },
     {
@@ -54416,12 +54542,12 @@
     }
   ],
   "inventoryPass": {
-    "asOf": "2026-12-06",
+    "asOf": "2026-12-07",
     "scopeStart": 1775,
     "scopeEnd": 2026,
     "stage": "inventory-first",
     "policy": "List identifiable individual actions before detailed research. Published lists are discovery provenance, not independent verification. Preserve unknown dates, captures without confirmed fighting, campaigns versus component actions, and unresolved aliases.",
-    "newRecords": 18075,
+    "newRecords": 18286,
     "reviewedDateCorrections": [
       {
         "id": "burning-of-uss-philadelphia",
@@ -59668,6 +59794,81 @@
         ],
         "sourceUrl": "https://webdoc.sub.gwdg.de/ebook/p/2005/CMH_2/www.army.mil/cmh-pg/books/wwii/winterline/winter-ii.htm",
         "note": "Expanded the concluding American and Italian actions on December 15–16."
+      },
+      {
+        "id": "ww2marine-1943-12-26-cape-gloucester-campaign",
+        "asOf": "2026-12-07",
+        "fields": [
+          "summary",
+          "sources",
+          "aliases",
+          "researchNotes",
+          "branches"
+        ],
+        "sourceUrl": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-5.html",
+        "note": "Identified the main and subsidiary landing teams and their naval, air and Coast Guard support."
+      },
+      {
+        "id": "ww2nav-1943-12-26-japanese-air-attack-on-the-cape-gloucester-fleet",
+        "asOf": "2026-12-07",
+        "fields": [
+          "summary",
+          "sources",
+          "researchNotes",
+          "parentId",
+          "branches"
+        ],
+        "sourceUrl": "https://www.ibiblio.org/hyperwar/NHC/WarDamageReports/WarDamageReportDDGunBombKamikaze/WarDamageReportDDGunBombKamikaze.html",
+        "note": "Added the Bureau of Ships report, Coast Guard account and link to the Cape Gloucester campaign."
+      },
+      {
+        "id": "ww2nav-1943-12-25-christmas-carrier-strike-on-kavieng",
+        "asOf": "2026-12-07",
+        "fields": [
+          "summary",
+          "sources",
+          "researchNotes",
+          "branches"
+        ],
+        "sourceUrl": "https://www.ibiblio.org/hyperwar/USN/USNatWar/USN-King-1.html",
+        "note": "Added official reports for the carrier group, local date and Japanese air retaliation."
+      },
+      {
+        "id": "ww2nav-1943-12-23-card-s-screen-fights-the-late-december-u-boat-attacks",
+        "asOf": "2026-12-07",
+        "fields": [
+          "summary",
+          "sources",
+          "aliases",
+          "researchNotes"
+        ],
+        "sourceUrl": "https://www.ibiblio.org/hyperwar/USN/ships/dafs/AG/ag82.html",
+        "note": "Sourced the separate attacks, Leary loss and disputed attribution of the U-boat contact."
+      },
+      {
+        "id": "wwii-monte-sammucro-1943",
+        "asOf": "2026-12-07",
+        "fields": [
+          "summary",
+          "sources",
+          "researchNotes"
+        ],
+        "sourceUrl": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=60",
+        "note": "Added the final hill actions through December 26 and marked the disputed battalion attribution."
+      },
+      {
+        "id": "ww2nav-1943-12-21-navy-flying-boats-bomb-shimushu",
+        "asOf": "2026-12-07",
+        "fields": [
+          "summary",
+          "sources",
+          "aliases",
+          "researchNotes",
+          "branches",
+          "location"
+        ],
+        "sourceUrl": "https://www.ibiblio.org/pha/chr/chr43-12.html",
+        "note": "Identified the departure base and aircraft and reconciled the dates at raid and campaign level."
       }
     ],
     "inventorySources": [
@@ -94332,6 +94533,181 @@
         "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 93",
         "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=93",
         "access": "Reviewed for the December 13–19 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Fifth Army, Fifth Army History, Part III, The Winter Line, scan page 60",
+        "url": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=60",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Army, Fifth Army study of Operation Shingle at Anzio",
+        "url": "https://www.ibiblio.org/hyperwar/NHC/NewPDFs/USArmy/USArmy%2C%20Fifth%20Army%20Operation%20Shingle%20%28Anzio%29.pdf",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Stephen W. Roskill, Royal Navy official history, The War at Sea, volume III part I, Atlantic actions in December 1943",
+        "url": "https://www.generalstaff.org/WW2/Hist_UK/WaratSea1939-1945Vol3-Part1.pdf#page=464",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "445th Bombardment Group unit archive, December 20, 1943 mission summary and tactical report",
+        "url": "https://445bg.org/mission-3-1.html",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, December 20, 1943, PDF page 270",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=270",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, On to Sio, PDF page 14",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070062/document/5519391.PDF#page=14",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, On to Sio, PDF page 15",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070062/document/5519391.PDF#page=15",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 95",
+        "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=95",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, December 22, 1943, PDF page 271",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=271",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, December 23, 1943, PDF page 272",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=272",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Navy, Dictionary of American Naval Fighting Ships, USS Griswold (DE-7)",
+        "url": "https://www.ibiblio.org/hyperwar/USN/ships/dafs/DE/de7.html",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Craven and Cate, The Army Air Forces in World War II, the Tenth Air Force attacks on Bangkok",
+        "url": "https://www.ibiblio.org/hyperwar/AAF/IV/AAF-IV-14.html",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Strategic Bombing Survey, Operation of the Thirteenth Air Force, PDF page 23",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/NDL8320333_Operation_of_the_Thirteenth_Air_Force._Report_No._14h%2814%29%2C_USSBS_Index_Section_2.pdf#page=23",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. War Department operations summary, December 1943, PDF page 61",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/MR_203%282%29_Sec._23_War_Department_Operational_Summaries_-_December_1943_-_DPLA_-_a69cb7df272181e9ef8cd7d3ffae560e.pdf#page=61",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Fifth Army, Fifth Army History, Part III, The Winter Line, scan page 62",
+        "url": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=62",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Navy, History of the Medical Department in World War II, Dartmouth advanced base",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Medical/I/USN-Medical-1.html",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Navy, Administrative History of U.S. Naval Forces in Europe, amphibious forces",
+        "url": "https://www.ibiblio.org/hyperwar/USN/Admin-Hist/147.5-ComNavEu/ComNavEu-5.html",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Navy, Dictionary of American Naval Fighting Ships, USS Schenck",
+        "url": "https://www.ibiblio.org/hyperwar/USN/ships/dafs/AG/ag82.html",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Axel Niestlé's revised assessment of the loss of U-645, reproduced by Uboat.net",
+        "url": "https://uboat.net/boats/u645.html",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Navy, Dictionary of American Naval Fighting Ships, USS Leary",
+        "url": "https://www.ibiblio.org/hyperwar/USN/ships/dafs/DD/dd158.html",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, December 24, 1943, PDF page 273",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=273",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 96",
+        "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=96",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, On to Sio, PDF page 16",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070062/document/5519391.PDF#page=16",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Admiral Ernest J. King, First Report to the Secretary of the Navy, December 25 carrier strike on Kavieng",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USNatWar/USN-King-1.html",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Romanus and Sunderland, U.S. Army, Stilwell’s Command Problems, Japanese air offensive against India",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Command/USA-CBI-Command-3.html",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Marine Corps historical monograph, The Campaign on New Britain, Cape Gloucester D-Day",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-5.html",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Carter and Mueller, The Army Air Forces in World War II: Combat Chronology, December 26, 1943, PDF page 274",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=274",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Bernard C. Nalty, U.S. Marine Corps, Cape Gloucester: The Green Inferno, initial and subsidiary landings",
+        "url": "https://npshistory.com/publications/wapa/npswapa/extContent/usmc/pcn-190-003128-00/sec1.htm",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Bernard C. Nalty, U.S. Marine Corps, Cape Gloucester: The Green Inferno, establishing the beachhead",
+        "url": "https://npshistory.com/publications/wapa/npswapa/extContent/usmc/pcn-190-003128-00/sec5.htm",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Navy Bureau of Ships, War Damage Report No. 51, USS Brownson",
+        "url": "https://www.ibiblio.org/hyperwar/NHC/WarDamageReports/WarDamageReportDDGunBombKamikaze/WarDamageReportDDGunBombKamikaze.html",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Navy, Dictionary of American Naval Fighting Ships, USS Brownson (DD-518)",
+        "url": "https://losthistory.net/hazegray/danfs/volume_b/vol_b_09.htm",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Navy Bureau of Yards and Docks, Building the Navy’s Bases in World War II, Cape Gloucester",
+        "url": "https://www.ibiblio.org/hyperwar/USN/Building_Bases/bases-26.html",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 97",
+        "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=97",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Strategic Bombing Survey, The Campaigns of the Pacific War, carrier raids on Kavieng, PDF page 187",
+        "url": "https://www.ibiblio.org/hyperwar/NHC/NewPDFs/USAAF/United%20States%20Strategic%20Bombing%20Survey/USSBS%20Campaigns%20of%20Pacific%20War.pdf#page=187",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 94",
+        "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=94",
+        "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
       }
     ],
     "coverageNotes": [
@@ -95014,7 +95390,8 @@
       "The November 22–28 review added 200 sourced records for November 22–28, 1943, including smaller engagements and related operations.",
       "The November 29–December 5 review added 215 sourced records, including smaller engagements, naval and air actions, and military developments.",
       "The December 6–12 review added 193 sourced records, including smaller engagements, naval and air actions, and military developments.",
-      "The December 13–19 review added 238 sourced records, including smaller engagements, naval and air actions, and military developments."
+      "The December 13–19 review added 238 sourced records, including smaller engagements, naval and air actions, and military developments.",
+      "The December 20–26 review added 211 sourced records, including local attacks, patrols, air and naval engagements, and military developments."
     ],
     "resolvedLeads": 26,
     "addenda": [
@@ -105212,6 +105589,242 @@
           "1943": 4284
         },
         "coverageStatus": "Focused review of December 13–19, 1943, covering the Pacific and selected other theaters."
+      },
+      {
+        "id": "ww2-dec20-26-20261207",
+        "asOf": "2026-12-07",
+        "years": [
+          1943
+        ],
+        "newRecords": 211,
+        "newRecordIds": [
+          "ww2-dec20-26-tinputs-papas-destroyer-bombardment-1943-12-20",
+          "ww2-dec20-26-army-fighters-move-to-stirling-1943-12-20",
+          "ww2-dec20-26-russells-bomber-movement-1943-12-20",
+          "ww2-dec20-26-port-moresby-green-islands-planning-1943-12-20",
+          "ww2-dec20-26-fortification-hill-occupied-1943-12-20",
+          "ww2-dec20-26-pulie-japanese-force-arrives-1943-12-20",
+          "ww2-dec20-26-hill-730-141st-night-attack-1943-12-20",
+          "ww2-dec20-26-morello-143rd-night-attack-1943-12-20",
+          "ww2-dec20-26-fifth-army-cancels-december-rome-landing-1943-12-20",
+          "ww2-dec20-26-gato-tsuneshima-maru-1943-12-20",
+          "ww2-dec20-26-puffer-fuyo-and-gozan-1943-12-20",
+          "ww2-dec20-26-pby-alaska-maru-1943-12-20",
+          "ww2-dec20-26-bogue-vc19-u850-1943-12-20",
+          "ww2-dec20-26-pensacola-naval-air-training-command-1943-12-20",
+          "ww2-dec20-26-bodega-withycombe-rescue-grounding-1943-12-20",
+          "ww2-dec20-26-bremen-first-eighth-air-force-window-1943-12-20",
+          "ww2-dec20-26-ninth-crossbow-northern-france-1943-12-20",
+          "ww2-dec20-26-orsogna-chieti-manoppello-fighter-bombers-1943-12-20",
+          "ww2-dec20-26-twelfth-terracina-railway-strikes-1943-12-20",
+          "ww2-dec20-26-fifteenth-sofia-rail-yards-1943-12-20",
+          "ww2-dec20-26-fifteenth-eleusis-airfield-1943-12-20",
+          "ww2-dec20-26-fourteenth-yoyang-rail-yard-1943-12-20",
+          "ww2-dec20-26-fifth-new-britain-bivouac-bombing-1943-12-20",
+          "ww2-dec20-26-fifth-arawe-strike-and-fighter-combat-1943-12-20",
+          "ww2-dec20-26-fifth-cape-pomax-merchant-ship-1943-12-20",
+          "ww2-dec20-26-new-guinea-finschhafen-alexishafen-bombing-1943-12-20",
+          "ww2-dec20-26-korovo-shortland-docks-raid-1943-12-20",
+          "ww2-dec20-26-buka-bombing-kieta-tenekow-strafing-1943-12-20",
+          "ww2-dec20-26-maloelap-december-20-bombardment-1943-12-20",
+          "ww2-dec20-26-tarawa-predawn-bombing-1943-12-20",
+          "ww2-dec20-26-makin-predawn-raid-1943-12-20",
+          "ww2-dec20-26-lille-lens-ghent-brussels-leaflet-flight-1943-12-20",
+          "ww2-dec20-26-warhawks-southern-new-britain-sweep-1943-12-20",
+          "ww2-dec20-26-roosevelt-chiang-burma-offensive-exchange-1943-12-20",
+          "ww2-dec20-26-maaf-activation-announced-1943-12-20",
+          "ww2-dec20-26-hill-600a-reconnaissance-1943-12-21",
+          "ww2-dec20-26-hill-600a-combat-patrol-1943-12-21",
+          "ww2-dec20-26-masaweng-to-hubika-1943-12-21",
+          "ww2-dec20-26-wandokai-walingai-ago-boston-raid-1943-12-21",
+          "ww2-dec20-26-backhander-cape-sudest-rehearsal-1943-12-21",
+          "ww2-dec20-26-hill-730-company-b-trail-1943-12-21",
+          "ww2-dec20-26-apc-2-first-dive-bombing-damage-1943-12-21",
+          "ww2-dec20-26-grayback-kashiwa-and-konan-1943-12-21",
+          "ww2-dec20-26-sailfish-uyo-maru-1943-12-21",
+          "ww2-dec20-26-skate-terukawa-maru-1943-12-21",
+          "ww2-dec20-26-wewak-matsushima-maru-1943-12-21",
+          "ww2-dec20-26-ninth-crossbow-follow-up-1943-12-21",
+          "ww2-dec20-26-twelfth-cannon-command-1943-12-21",
+          "ww2-dec20-26-terracina-sant-elia-air-raids-1943-12-21",
+          "ww2-dec20-26-cervaro-rome-civitavecchia-air-attacks-1943-12-21",
+          "ww2-dec20-26-chiang-mai-b24-railroad-attack-1943-12-21",
+          "ww2-dec20-26-hwajung-december-21-raid-1943-12-21",
+          "ww2-dec20-26-cape-gloucester-dec-21-bombing-1943-12-21",
+          "ww2-dec20-26-hoskins-airfield-strike-1943-12-21",
+          "ww2-dec20-26-arawe-p47-air-combat-1943-12-21",
+          "ww2-dec20-26-fifth-camps-north-of-finschhafen-1943-12-21",
+          "ww2-dec20-26-fifth-madang-air-attack-1943-12-21",
+          "ww2-dec20-26-fifth-amahai-airfield-raid-1943-12-21",
+          "ww2-dec20-26-fifth-kaukenau-strike-1943-12-21",
+          "ww2-dec20-26-monoitu-mission-b25-raid-1943-12-21",
+          "ww2-dec20-26-kwajalein-photo-escort-and-bombing-1943-12-21",
+          "ww2-dec20-26-emidj-jaluit-joint-air-raid-1943-12-21",
+          "ww2-dec20-26-mili-p39-fuel-and-shipping-strafing-1943-12-21",
+          "ww2-dec20-26-stilwell-shingbwiyang-field-command-1943-12-21",
+          "ww2-dec20-26-hill-600a-platoon-1943-12-22",
+          "ww2-dec20-26-hill-600a-company-i-1943-12-22",
+          "ww2-dec20-26-hubika-wandokai-air-support-1943-12-22",
+          "ww2-dec20-26-gurnard-havelland-1943-12-22",
+          "ww2-dec20-26-mili-nankai-maru-1943-12-22",
+          "ww2-dec20-26-ginrei-maru-sinking-1943-12-22",
+          "ww2-dec20-26-eighth-osnabruck-munster-rail-raid-1943-12-22",
+          "ww2-dec20-26-tollo-chieti-allied-fighter-attacks-1943-12-22",
+          "ww2-dec20-26-zara-thunderbolt-strafing-1943-12-22",
+          "ww2-dec20-26-hwajung-follow-up-raid-1943-12-22",
+          "ww2-dec20-26-kunming-fighter-defense-1943-12-22",
+          "ww2-dec20-26-chengkung-fighter-interception-1943-12-22",
+          "ww2-dec20-26-cape-gloucester-dec-22-bombing-1943-12-22",
+          "ww2-dec20-26-japanese-air-raid-arawe-dec-22-1943-12-22",
+          "ww2-dec20-26-wewak-boram-airfield-raid-and-interception-1943-12-22",
+          "ww2-dec20-26-madang-alexishafen-barges-air-strike-1943-12-22",
+          "ww2-dec20-26-numa-numa-kahili-buka-bombing-1943-12-22",
+          "ww2-dec20-26-north-solomons-barge-hideout-strikes-1943-12-22",
+          "ww2-dec20-26-finschhafen-boston-marauder-strike-1943-12-22",
+          "ww2-dec20-26-spaatz-strategic-air-forces-orders-1943-12-22",
+          "ww2-dec20-26-hill-600a-company-k-first-attack-1943-12-23",
+          "ww2-dec20-26-hill-600a-company-k-repeat-assaults-1943-12-23",
+          "ww2-dec20-26-munda-bombers-operations-1943-12-23",
+          "ww2-dec20-26-nan-yo-gunboat-sinking-1943-12-23",
+          "ww2-dec20-26-u415-card-decatur-attack-1943-12-23",
+          "ww2-dec20-26-card-spotter-osorno-1943-12-23",
+          "ww2-dec20-26-u471-arkansas-attack-1943-12-23",
+          "ww2-dec20-26-griswold-koli-point-contact-1943-12-23",
+          "ww2-dec20-26-gilze-rijen-eighth-air-force-thunderbolts-1943-12-23",
+          "ww2-dec20-26-twelfth-korcula-support-attempt-1943-12-23",
+          "ww2-dec20-26-antheor-imperia-ventimiglia-rail-strike-1943-12-23",
+          "ww2-dec20-26-white-cloud-canton-airfield-raid-1943-12-23",
+          "ww2-dec20-26-huang-shan-kou-lightning-raid-1943-12-23",
+          "ww2-dec20-26-bangkok-rail-terminal-night-raid-1943-12-23",
+          "ww2-dec20-26-cape-gloucester-day-and-night-bombing-1943-12-23",
+          "ww2-dec20-26-borgen-rein-bay-barges-1943-12-23",
+          "ww2-dec20-26-gasmata-cape-hoskins-warhawks-1943-12-23",
+          "ww2-dec20-26-wewak-hansa-huon-alexishafen-raids-1943-12-23",
+          "ww2-dec20-26-nabire-b24-strike-1943-12-23",
+          "ww2-dec20-26-sohano-gun-position-raid-1943-12-23",
+          "ww2-dec20-26-malevoli-choiseul-b25-attack-1943-12-23",
+          "ww2-dec20-26-cape-saint-george-ventura-raid-1943-12-23",
+          "ww2-dec20-26-shortland-p39-armed-patrol-1943-12-23",
+          "ww2-dec20-26-rabaul-december-offensive-opens-1943-12-23",
+          "ww2-dec20-26-kwajalein-december-23-liberators-1943-12-23",
+          "ww2-dec20-26-wotje-maloelap-december-23-b24-strikes-1943-12-23",
+          "ww2-dec20-26-mili-cargo-wreck-follow-up-1943-12-23",
+          "ww2-dec20-26-makin-night-interceptions-1943-12-23",
+          "ww2-dec20-26-second-rabaul-fighter-sweep-1943-12-23",
+          "ww2-dec20-26-kantau-chinese-patrol-clash-1943-12-23",
+          "ww2-dec20-26-hill-600a-scouts-find-withdrawal-1943-12-24",
+          "ww2-dec20-26-wandokai-shelling-1943-12-24",
+          "ww2-dec20-26-alamo-hq-cape-cretin-1943-12-24",
+          "ww2-dec20-26-coast-guard-gloucester-convoy-1943-12-24",
+          "ww2-dec20-26-hill-910-moroccan-capture-1943-12-24",
+          "ww2-dec20-26-hill-730-special-service-force-1943-12-24",
+          "ww2-dec20-26-merrill-buka-bonis-bombardment-1943-12-24",
+          "ww2-dec20-26-koa-maru-marcus-bay-1943-12-24",
+          "ww2-dec20-26-gurnard-seizan-tofuku-naruo-1943-12-24",
+          "ww2-dec20-26-raton-heiwa-maru-1943-12-24",
+          "ww2-dec20-26-kensho-maru-kwajalein-1943-12-24",
+          "ww2-dec20-26-dartmouth-amphibious-base-1943-12-24",
+          "ww2-dec20-26-schenck-u-boat-attack-disputed-1943-12-24",
+          "ww2-dec20-26-leary-torpedo-loss-1943-12-24",
+          "ww2-dec20-26-eighth-christmas-eve-crossbow-strike-1943-12-24",
+          "ww2-dec20-26-ninth-christmas-eve-crossbow-strike-1943-12-24",
+          "ww2-dec20-26-ugljan-adriatic-air-combat-1943-12-24",
+          "ww2-dec20-26-cecina-rail-yard-alternate-target-1943-12-24",
+          "ww2-dec20-26-tien-ho-airfield-and-air-combat-1943-12-24",
+          "ww2-dec20-26-cape-gloucester-christmas-eve-bombardment-1943-12-24",
+          "ww2-dec20-26-arawe-a20-christmas-eve-strike-1943-12-24",
+          "ww2-dec20-26-atamboea-b25-raid-1943-12-24",
+          "ww2-dec20-26-bonis-seaplane-anchorage-bombed-1943-12-24",
+          "ww2-dec20-26-rabaul-vunakanau-lakunai-raid-1943-12-24",
+          "ww2-dec20-26-nauru-december-24-ventura-strike-1943-12-24",
+          "ww2-dec20-26-wotje-christmas-eve-liberators-1943-12-24",
+          "ww2-dec20-26-rabaul-christmas-eve-escort-and-sweep-1943-12-24",
+          "ww2-dec20-26-rnzaf-st-george-rescue-patrol-battle-1943-12-24",
+          "ww2-dec20-26-cape-gloucester-disabled-destroyer-strafing-1943-12-24",
+          "ww2-dec20-26-christmas-raids-on-makin-and-tarawa-1943-12-24",
+          "ww2-dec20-26-yupbang-ga-relief-1943-12-24",
+          "ww2-dec20-26-yupbang-ga-japanese-counterattack-1943-12-24",
+          "ww2-dec20-26-eisenhower-wilson-announcements-1943-12-24",
+          "ww2-dec20-26-booth-persian-gulf-command-1943-12-24",
+          "ww2-dec20-26-hill-600a-christmas-air-strikes-1943-12-25",
+          "ww2-dec20-26-americal-first-echelon-arrives-1943-12-25",
+          "ww2-dec20-26-stirling-seabees-complete-strip-1943-12-25",
+          "ww2-dec20-26-arawe-christmas-outposts-1943-12-25",
+          "ww2-dec20-26-backhander-sails-from-new-guinea-1943-12-25",
+          "ww2-dec20-26-hill-610-504th-parachute-infantry-1943-12-25",
+          "ww2-dec20-26-tunis-amphibious-plan-revived-1943-12-25",
+          "ww2-dec20-26-kavieng-carriers-tenryu-maru-1943-12-25",
+          "ww2-dec20-26-skate-torpedoes-yamato-1943-12-25",
+          "ww2-dec20-26-patrol-boat-14-air-damage-1943-12-25",
+          "ww2-dec20-26-osorno-gironde-wreck-and-beaching-1943-12-25",
+          "ww2-dec20-26-pontecorvo-december-25-a36-raid-1943-12-25",
+          "ww2-dec20-26-peljesac-channel-motor-launch-1943-12-25",
+          "ww2-dec20-26-pisa-porta-nuova-december-25-raid-1943-12-25",
+          "ww2-dec20-26-bolzano-rail-yard-christmas-strike-1943-12-25",
+          "ww2-dec20-26-pordenone-vicenza-christmas-strike-1943-12-25",
+          "ww2-dec20-26-cape-gloucester-christmas-bombardment-1943-12-25",
+          "ww2-dec20-26-arawe-christmas-air-support-1943-12-25",
+          "ww2-dec20-26-lakunai-christmas-raid-1943-12-25",
+          "ww2-dec20-26-mili-christmas-dive-bombing-1943-12-25",
+          "ww2-dec20-26-kavieng-carriers-repel-japanese-bombers-1943-12-25",
+          "ww2-dec20-26-yupbang-ga-pocket-cleared-1943-12-25",
+          "ww2-dec20-26-chittagong-christmas-japanese-air-raid-1943-12-25",
+          "ww2-dec20-26-hill-600a-boxing-day-air-strike-1943-12-26",
+          "ww2-dec20-26-hubika-engineers-crossings-1943-12-26",
+          "ww2-dec20-26-arawe-northwest-approach-1943-12-26",
+          "ww2-dec20-26-task-force-74-cape-gloucester-bombardment-1943-12-26",
+          "ww2-dec20-26-cape-gloucester-fifth-air-force-prelanding-1943-12-26",
+          "ww2-dec20-26-gloucester-yellow-beach-one-1943-12-26",
+          "ww2-dec20-26-gloucester-yellow-beach-two-1943-12-26",
+          "ww2-dec20-26-gloucester-off-course-landing-party-skirmish-1943-12-26",
+          "ww2-dec20-26-target-hill-captured-1943-12-26",
+          "ww2-dec20-26-hankins-yellow-beach-reinforcement-1943-12-26",
+          "ww2-dec20-26-conoley-yellow-beach-reinforcement-1943-12-26",
+          "ww2-dec20-26-first-marines-company-k-bunkers-1943-12-26",
+          "ww2-dec20-26-green-beach-stoneface-landing-1943-12-26",
+          "ww2-dec20-26-long-island-radar-landing-1943-12-26",
+          "ww2-dec20-26-11th-marines-artillery-ashore-1943-12-26",
+          "ww2-dec20-26-cape-gloucester-friendly-fire-1943-12-26",
+          "ww2-dec20-26-fifth-air-force-intercepts-gloucester-raids-1943-12-26",
+          "ww2-dec20-26-brownson-sunk-after-air-attack-1943-12-26",
+          "ww2-dec20-26-daly-lamson-brownson-rescue-1943-12-26",
+          "ww2-dec20-26-lamson-shaw-mugford-damaged-1943-12-26",
+          "ww2-dec20-26-lst-66-damaged-casualties-1943-12-26",
+          "ww2-dec20-26-lst-22-defends-yellow-beaches-1943-12-26",
+          "ww2-dec20-26-lst-204-echelon-air-defense-1943-12-26",
+          "ww2-dec20-26-gloucester-casualty-care-lsts-1943-12-26",
+          "ww2-dec20-26-conoley-battalion-night-counterattack-1943-12-26",
+          "ww2-dec20-26-gloucester-19th-seabees-landing-1943-12-26",
+          "ww2-dec20-26-gloucester-dampier-strait-patrols-1943-12-26",
+          "ww2-dec20-26-japanese-air-raid-diverts-to-arawe-1943-12-26",
+          "ww2-dec20-26-puller-ammunition-relief-party-1943-12-26",
+          "ww2-dec20-26-hill-730-141st-relief-1943-12-26",
+          "ww2-dec20-26-morello-hill-captured-1943-12-26",
+          "ww2-dec20-26-mainarde-ridge-opening-assault-1943-12-26",
+          "ww2-dec20-26-chapultepec-u530-torpedoing-1943-12-26",
+          "ww2-dec20-26-esso-buffalo-probable-u530-collision-1943-12-26",
+          "ww2-dec20-26-prato-empoli-pistoia-rail-strike-1943-12-26",
+          "ww2-dec20-26-cape-saint-george-boxing-day-strike-1943-12-26",
+          "ww2-dec20-26-kahili-bivouac-boxing-day-strike-1943-12-26",
+          "ww2-dec20-26-chivaroi-faisi-reconnaissance-attacks-1943-12-26",
+          "ww2-dec20-26-wotje-boxing-day-liberator-raid-1943-12-26",
+          "ww2-dec20-26-jaluit-ventura-hellcat-raid-1943-12-26"
+        ],
+        "enrichedRecordIds": [
+          "ww2marine-1943-12-26-cape-gloucester-campaign",
+          "ww2nav-1943-12-26-japanese-air-attack-on-the-cape-gloucester-fleet",
+          "ww2nav-1943-12-25-christmas-carrier-strike-on-kavieng",
+          "ww2nav-1943-12-23-card-s-screen-fights-the-late-december-u-boat-attacks",
+          "wwii-monte-sammucro-1943",
+          "ww2nav-1943-12-21-navy-flying-boats-bomb-shimushu"
+        ],
+        "newHeldLeads": 0,
+        "resolvedLeads": 0,
+        "refreshedLeadNotes": 0,
+        "yearCounts": {
+          "1943": 4495
+        },
+        "coverageStatus": "Focused review of December 20–26, 1943, covering the Pacific and selected other theaters."
       }
     ],
     "reviewedCandidateChanges": [
