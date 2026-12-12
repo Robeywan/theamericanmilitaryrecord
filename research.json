@@ -1,6 +1,6 @@
 {
   "title": "The American Military Record — Source Discovery",
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-12",
   "scopeStart": 1775,
   "scopeEnd": 2026,
   "coverageStatus": "Incomplete discovery pass. Sources located do not imply that every engagement has been identified or every field verified.",
@@ -22712,7 +22712,7 @@
     {
       "year": 2026,
       "stage": "inventory-first",
-      "summary": "242 provisional directory records are indexed for 2026, including 17 development milestones. The November 1–30 review added 42 sourced records using public reports available through December 2, including the Somalia airstrikes, maritime activity, disaster response, exercises, and development milestones.",
+      "summary": "The 2026 index lists 348 records, including 27 development milestones. The review covers January 1 through December 12, 2026. Reports may appear days or weeks after an event. Some accounts disagree on dates, responsibility or casualties.",
       "sources": [
         {
           "title": "AFRICOM — Golis Mountains airstrike statement, 01/01, 2026",
@@ -23003,84 +23003,244 @@
           "checkedOn": "2026-11-13"
         },
         {
-          "title": "U.S. Africa Command, 2026 strike register, November rows",
+          "title": "U.S. Africa Command strike register for 2026",
           "url": "https://www.africom.mil/what-we-do/strikes",
-          "checkedOn": "2026-12-02"
+          "checkedOn": "2026-12-12",
+          "publisher": "U.S. Africa Command",
+          "kind": "engagement",
+          "note": "The December register lists two locations on December 1 and one on December 9. A single announcement can cover several locations."
         },
         {
           "title": "U.S. Africa Command, November 29 Ceel Bashir strike, issued December 1",
           "url": "https://www.africom.mil/pressrelease/37209/us-forces-conduct-strike-targeting-al-shabaab",
-          "checkedOn": "2026-12-02"
+          "checkedOn": "2026-12-02",
+          "publisher": "U.S. Africa Command",
+          "kind": "engagement",
+          "note": "Source from the November review. See the individual record for the event date and qualifications."
         },
         {
           "title": "U.S. Central Command through DVIDS, November 7 cargo-vessel disabling release",
           "url": "https://www.dvidshub.net/news/578872/us-forces-disable-cargo-vessel-attempting-violate-naval-blockade",
-          "checkedOn": "2026-12-02"
+          "checkedOn": "2026-12-02",
+          "publisher": "DVIDS",
+          "kind": "engagement",
+          "note": "Source from the November review. See the individual record for the event date and qualifications."
         },
         {
           "title": "U.S. Central Command through DVIDS, November 7 Task Force Iron Gate directive",
           "url": "https://www.dvidshub.net/news/578868/centcom-launches-task-force-disrupt-iranian-ground-transit-routes-supporting-illegal-shipments",
-          "checkedOn": "2026-12-02"
+          "checkedOn": "2026-12-02",
+          "publisher": "DVIDS",
+          "kind": "engagement",
+          "note": "Source from the November review. See the individual record for the event date and qualifications."
         },
         {
           "title": "Associated Press, November 17 Bahrain drone attack and subsequent U.S. strike",
           "url": "https://apnews.com/article/iran-trump-israel-bahrain-attacks-582e0b5d51be06f0ed630fac24f39b72",
-          "checkedOn": "2026-12-02"
+          "checkedOn": "2026-12-02",
+          "publisher": "Associated Press",
+          "kind": "engagement",
+          "note": "Source from the November review. See the individual record for the event date and qualifications."
         },
         {
           "title": "U.S. Central Command through DVIDS, November 26 action against Pacific Archer, issued November 27",
           "url": "https://www.dvidshub.net/news/580348/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran",
-          "checkedOn": "2026-12-02"
+          "checkedOn": "2026-12-02",
+          "publisher": "DVIDS",
+          "kind": "engagement",
+          "note": "Source from the November review. See the individual record for the event date and qualifications."
         },
         {
           "title": "U.S. Central Command through DVIDS, November 29 Strait of Hormuz vessel strike",
           "url": "https://www.dvidshub.net/news/printable/580363",
-          "checkedOn": "2026-12-02"
+          "checkedOn": "2026-12-02",
+          "publisher": "DVIDS",
+          "kind": "engagement",
+          "note": "Source from the November review. See the individual record for the event date and qualifications."
         },
         {
           "title": "U.S. Southern Command through DVIDS, November 30 Caribbean strike caption",
           "url": "https://www.dvidshub.net/video/1031361/lethal-kinetic-strike-november-30-2026",
-          "checkedOn": "2026-12-02"
+          "checkedOn": "2026-12-02",
+          "publisher": "DVIDS",
+          "kind": "engagement",
+          "note": "Source from the November review. See the individual record for the event date and qualifications."
         },
         {
           "title": "U.S. Coast Guard, November 20 statement on the November 14 and 16 Mohawk interdictions",
           "url": "https://teapawt.org/USCG/status/2123803177598210405",
-          "checkedOn": "2026-12-02"
+          "checkedOn": "2026-12-02",
+          "publisher": "U.S. Coast Guard via social media",
+          "kind": "engagement",
+          "note": "Source from the November review. See the individual record for the event date and qualifications."
         },
         {
           "title": "Florida National Guard through DVIDS, protection of Sanford hospital during flooding",
           "url": "https://www.dvidshub.net/news/580015/florida-national-guard-soldiers-help-protect-sanford-hospital-flooding",
-          "checkedOn": "2026-12-02"
+          "checkedOn": "2026-12-02",
+          "publisher": "DVIDS",
+          "kind": "engagement",
+          "note": "Source from the November review. See the individual record for the event date and qualifications."
         },
         {
           "title": "U.S. Coast Guard Oceania through DVIDS, Vanuatu maritime law-enforcement boardings",
           "url": "https://www.dvidshub.net/image/10117583/coast-guard-cutter-harriet-lane-wmec-903-crew-conducts-boardings-with-vanuatu-law-enforcement-personnel",
-          "checkedOn": "2026-12-02"
+          "checkedOn": "2026-12-02",
+          "publisher": "DVIDS",
+          "kind": "engagement",
+          "note": "Source from the November review. See the individual record for the event date and qualifications."
         },
         {
           "title": "U.S. Navy through DVIDS, November 30 opening of Exercise Sama Sama 2026",
           "url": "https://www.dvidshub.net/news/580366/philippine-us-allied-and-partner-forces-join-together-exercise-sama-sama-2026",
-          "checkedOn": "2026-12-02"
+          "checkedOn": "2026-12-02",
+          "publisher": "DVIDS",
+          "kind": "engagement",
+          "note": "Source from the November review. See the individual record for the event date and qualifications."
         },
         {
           "title": "Maritime Analysis and Operations Centre–Narcotics, November 12 Atlantic interdiction",
           "url": "https://maoc.eu/maoc-n-supports-the-seizure-of-146-kg-of-cocaine-by-french-authorities-in-the-atlantic-ocean/",
-          "checkedOn": "2026-12-02"
+          "checkedOn": "2026-12-02",
+          "publisher": "MAOC-N",
+          "kind": "engagement",
+          "note": "Source from the November review. See the individual record for the event date and qualifications."
         },
         {
           "title": "Agence France-Presse via CBS News, French prosecutor’s account of the November 17 interdiction",
           "url": "https://www.cbsnews.com/news/narco-sub-intercepted-france-no-drugs-on-board/",
-          "checkedOn": "2026-12-02"
+          "checkedOn": "2026-12-02",
+          "publisher": "CBS News",
+          "kind": "engagement",
+          "note": "Source from the November review. See the individual record for the event date and qualifications."
         },
         {
           "title": "Israeli Ministry of Defense, November 26 announcement of the completed Black Sands trials",
           "url": "https://t.me/s/hadshothadover/3770",
-          "checkedOn": "2026-12-02"
+          "checkedOn": "2026-12-02",
+          "publisher": "Israeli Ministry of Defense",
+          "kind": "engagement",
+          "note": "Source from the November review. See the individual record for the event date and qualifications."
         },
         {
           "title": "The Washington Post, November 16 report citing U.S. officials on the carrier’s arrival",
           "url": "https://www.washingtonpost.com/national-security/2026/11/16/third-us-aircraft-carrier-arrives-middle-east-iran-blockade-continues/",
-          "checkedOn": "2026-12-02"
+          "checkedOn": "2026-12-02",
+          "publisher": "The Washington Post",
+          "kind": "engagement",
+          "note": "Source from the November review. See the individual record for the event date and qualifications."
+        },
+        {
+          "title": "InSight Crime, timeline of U.S. strikes on alleged drug boats",
+          "url": "https://insightcrime.org/news/timeline-us-strikes-against-alleged-drug-boats/",
+          "publisher": "InSight Crime",
+          "kind": "year-overview",
+          "note": "The chronology distinguishes reported lethal strikes from other maritime interdictions.",
+          "checkedOn": "2026-12-12"
+        },
+        {
+          "title": "Just Security, timeline of vessel strikes and related actions",
+          "url": "https://www.justsecurity.org/124002/timeline-vessel-strikes-related-actions/",
+          "publisher": "Just Security",
+          "kind": "year-overview",
+          "note": "This timeline links to official announcements and separately identifies contested incidents. Accounts of initial survivors can change after rescue searches.",
+          "checkedOn": "2026-12-12"
+        },
+        {
+          "title": "UN Independent International Fact-Finding Mission on Iran, report A/HRC/63/61, p. 14",
+          "url": "https://digitallibrary.un.org/record/4132476/files/A_HRC_63_61-EN.pdf#page=14",
+          "publisher": "United Nations",
+          "kind": "engagement",
+          "note": "The fact-finding mission examines the attack on the Minab school and explains the basis for its attribution.",
+          "checkedOn": "2026-12-12"
+        },
+        {
+          "title": "U.S. Northern Command, Joint Task Force North deactivation at Fort Bliss",
+          "url": "https://www.northcom.mil/Newsroom/Press-Releases/Article/4508848/joint-task-force-north-cases-its-colors-in-historic-fort-bliss-ceremony-transit/",
+          "publisher": "U.S. Northern Command",
+          "kind": "institutional",
+          "note": "The command distinguishes the June ceremony at Fort Bliss from the transition of duties.",
+          "checkedOn": "2026-12-12"
+        },
+        {
+          "title": "Ready When it Matters: Hawaiʻi National Guard Helps Neighbors During Hurricane Nolo – Retiree News",
+          "url": "https://dod.hawaii.gov/retireenews/2026/12/11/ready-when-it-matters-hawai%CA%BBi-national-guard-helps-neighbors-during-hurricane-nolo/",
+          "publisher": "Hawaiʻi Department of Defense",
+          "kind": "primary-source",
+          "note": "A December report documents September flood rescues on Hawaiʻi Island.",
+          "checkedOn": "2026-12-12"
+        },
+        {
+          "title": "KUCB, the November 19 airlift from Unalaska to Anchorage",
+          "url": "https://www.kucb.org/health/2026-11-23/with-storms-grounding-medevac-planes-unalaskas-clinic-called-in-the-military-to-fly-3-critical-patients-to-anchorage?_amp=true",
+          "publisher": "KUCB",
+          "kind": "engagement",
+          "note": "Local reporting describes the November medical flight from Unalaska and the role of civilian responders.",
+          "checkedOn": "2026-12-12"
+        },
+        {
+          "title": "U.S. Africa Command, December 1 strikes near Araara and Qunyo Barrow",
+          "url": "https://www.africom.mil/pressrelease/37210/us-forces-conduct-strikes-targeting-al-shabaab",
+          "publisher": "U.S. Africa Command",
+          "kind": "primary-source",
+          "note": "The December 3 release covers two strikes on December 1.",
+          "checkedOn": "2026-12-12"
+        },
+        {
+          "title": "U.S. Africa Command, Jameeco strike on December 9",
+          "url": "https://www.africom.mil/pressrelease/37230/us-forces-conduct-strike-targeting-al-shabaab",
+          "publisher": "U.S. Africa Command",
+          "kind": "primary-source",
+          "note": "The command reported the December 9 action on December 11.",
+          "checkedOn": "2026-12-12"
+        },
+        {
+          "title": "U.S. Central Command, December 6 tanker incident in the Gulf of Oman",
+          "url": "https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran",
+          "publisher": "U.S. Central Command",
+          "kind": "primary-source",
+          "note": "This incident documents continued enforcement of the naval blockade in December.",
+          "checkedOn": "2026-12-12"
+        },
+        {
+          "title": "1-2 and 2-2 SBCT reflag under 7th Infantry Division (Multi-Domain Command - Pacific)",
+          "url": "https://www.army.mil/article/297317/1_2_and_2_2_sbct_reflag_under_7th_infantry_division_multi_domain_command_pacific",
+          "publisher": "U.S. Army",
+          "kind": "institutional",
+          "note": "A unit account confirms the December ceremony at Joint Base Lewis-McChord.",
+          "checkedOn": "2026-12-12"
+        },
+        {
+          "title": "Associated Press, December 11 eastern Pacific boat strike",
+          "url": "https://apnews.com/article/171e6c11ec4aa4860a022bc265879d5f",
+          "publisher": "Associated Press",
+          "kind": "engagement",
+          "note": "The December 11 report covers the eastern Pacific incident and the earlier Caribbean strike.",
+          "checkedOn": "2026-12-12"
+        },
+        {
+          "url": "https://www.dvidshub.net/image/10151551/exercise-sama-sama-2026-closes-philippines",
+          "title": "U.S. Navy, Sama Sama closing ceremony at Subic Bay, December 11",
+          "publisher": "U.S. Navy",
+          "kind": "primary-source",
+          "note": "The closing ceremony confirms the end date of the exercise that began in November.",
+          "checkedOn": "2026-12-12"
+        },
+        {
+          "title": "U.S. Navy, John Finn returns to Yokosuka on December 12",
+          "url": "https://www.dvidshub.net/news/581349/uss-john-finn-ddg-113-returns-yokosuka-following-11-month-combat-deployment-supporting-operation-epic-fury",
+          "publisher": "U.S. Navy",
+          "kind": "primary-source",
+          "note": "The Navy dates the ship’s return to December 12 in Japan.",
+          "checkedOn": "2026-12-12"
+        },
+        {
+          "title": "U.S. Navy, George Washington deployment review and December 12 return to Japan",
+          "url": "https://www.dvidshub.net/news/581260/george-washington-carrier-strike-group-returns-yokosuka-after-us-7th-5th-fleet-operations",
+          "publisher": "U.S. Navy",
+          "kind": "primary-source",
+          "note": "This deployment account places the June exercises in the context of a seven-month patrol.",
+          "checkedOn": "2026-12-12"
         }
       ],
       "gaps": [
@@ -23096,7 +23256,9 @@
         "The third modern-period pass inspected further dated command releases, unit accounts and institutional histories. It adds documented episodes where found and retains unresolved date, locality and participation questions. This targeted pass does not establish complete incident coverage or independently validate every earlier entry.",
         "The fourth modern-period pass inspected further dated command releases, unit accounts and institutional histories. It adds documented episodes where found and retains unresolved date, locality and participation questions. This targeted pass does not establish complete incident coverage or independently validate every earlier entry.",
         "The November audit checked public reports available through December 2, 2026. Some operations are disclosed later. Separate notes identify uncertain strike circumstances, casualty outcomes, and attribution.",
-        "The November follow-up also reviewed international maritime cooperation and defense development. Some partner announcements establish participation but give an incomplete account of timing and U.S. roles."
+        "The November follow-up also reviewed international maritime cooperation and defense development. Some partner announcements establish participation but give an incomplete account of timing and U.S. roles.",
+        "The December 12 review includes military operations, institutional changes, exercises and humanitarian missions. It does not establish a complete list of contacts. Check later releases for delayed reports, civilian harm assessments and the fate of people reported missing at sea.",
+        "The Africa Command register lists Golis Mountains activity on January 20 and 26 without matching individual statements in the material reviewed. On April 7, more than one row may describe the same action. These items remain open."
       ]
     }
   ],
@@ -54374,7 +54536,7 @@
       "year": 2026,
       "title": "Additional tanker seizures: M Sophia, Veronica, Sagitta and Veronica III",
       "sourceUrl": "https://www.stateoig.gov/uploads/report/report_pdf_file/oss_q2_mar2026_final_508_0.pdf",
-      "note": "The primary report establishes a wider executed tanker-interdiction series but does not provide a complete dated ship-by-ship catalogue. Retain these named discovery leads pending direct dated boarding statements; do not infer them from the aggregate total or conflate Veronica with Veronica III."
+      "note": "The directory now lists Sophia, Veronica, Sagitta and Veronica III individually. The exact local date of the overnight Veronica III boarding and additional crew accounts remain open."
     },
     {
       "year": 2026,
@@ -54385,7 +54547,7 @@
     {
       "year": 2026,
       "title": "Further Epic Fury air contacts and losses after the opening phase",
-      "note": "Continue dated public mission and investigation records through October 31, 2026. Campaign assets and target lists cannot be paired to invent aircraft-specific strikes, and announced plans do not establish execution.",
+      "note": "The review added individual air losses, attacks and rescue reports through December 12, 2026. Continue checking dated local accounts and investigation findings. Do not derive separate incidents from campaign totals.",
       "sourceUrl": "https://www.centcom.mil/Portals/6/Documents/Publications/260303-Fact%20Sheet.pdf"
     },
     {
@@ -54410,19 +54572,19 @@
       "year": 2026,
       "title": "July 14 announced resumption of the Iran naval blockade",
       "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4542098/us-forces-to-resume-naval-blockade-against-iran/",
-      "note": "The inspected July 13 statement orders resumption for July 14 at 1600 Eastern Time. A later executed-operation report must establish the resumed phase before its announced start is promoted as completed activity."
+      "note": "The July 15 command report confirms that the blockade resumed July 14. The existing entry now includes evidence from December 6. Continue checking the scope and final date of the resumed phase."
     },
     {
       "year": 2026,
       "title": "June 3 JTF-North deactivation and personnel/assets handover",
       "sourceUrl": "https://www.northcom.mil/Newsroom/Press-Releases/Article/4508848/joint-task-force-north-cases-its-colors-in-historic-fort-bliss-ceremony-transit/",
-      "note": "The June 4 release dates the colors-casing/deactivation ceremony June 3. This is separate from the listed January 15 JIATF-CC establishment. Future-tense personnel/assets transfer language does not prove every handover task finished at the ceremony."
+      "note": "The June 3 ceremony is now indexed separately from the January creation of the interagency task force. The timing of the personnel and property transfers still needs confirmation."
     },
     {
       "year": 2026,
       "title": "Other Southern Spear strikes and survivor searches",
       "sourceUrl": "https://www.stateoig.gov/uploads/report/report_pdf_file/oss_q2_mar2026_final_508_0.pdf",
-      "note": "Many additional dated strikes are shown in the wider primary and local catalogues. Public target-selection details and some service/platform identities are withheld. The selected entries here do not represent a full census; each remaining action needs an individual source pointer rather than division of aggregate numbers."
+      "note": "The 2026 review compared individual vessel reports against two independent timelines. Keep investigating survivor searches and civilian accounts. Reports of missing fishing boats without sufficient evidence of U.S. participation remain open."
     },
     {
       "year": 2026,
@@ -54542,12 +54704,12 @@
     }
   ],
   "inventoryPass": {
-    "asOf": "2026-12-07",
+    "asOf": "2026-12-12",
     "scopeStart": 1775,
     "scopeEnd": 2026,
     "stage": "inventory-first",
     "policy": "List identifiable individual actions before detailed research. Published lists are discovery provenance, not independent verification. Preserve unknown dates, captures without confirmed fighting, campaigns versus component actions, and unresolved aliases.",
-    "newRecords": 18286,
+    "newRecords": 18392,
     "reviewedDateCorrections": [
       {
         "id": "burning-of-uss-philadelphia",
@@ -59869,6 +60031,119 @@
         ],
         "sourceUrl": "https://www.ibiblio.org/pha/chr/chr43-12.html",
         "note": "Identified the departure base and aircraft and reconciled the dates at raid and campaign level."
+      },
+      {
+        "id": "nov2026-30-exercise-sama-sama-opens",
+        "asOf": "2026-12-12",
+        "fields": [
+          "title",
+          "endDate",
+          "sources",
+          "researchNotes",
+          "summary"
+        ],
+        "sourceUrl": "https://www.dvidshub.net/image/10151551/exercise-sama-sama-2026-closes-philippines",
+        "note": "Extend the November record to the documented closing date and retain its original link."
+      },
+      {
+        "id": "iran-naval-blockade-resumption-2026",
+        "asOf": "2026-12-12",
+        "fields": [
+          "sources",
+          "researchNotes"
+        ],
+        "sourceUrl": "https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran",
+        "note": "Add later evidence of enforcement to the existing July entry."
+      },
+      {
+        "id": "nov2026-29-centcom-strikes-iranian-vessel-in-strait-of-hormuz",
+        "asOf": "2026-12-12",
+        "fields": [
+          "sources",
+          "researchNotes"
+        ],
+        "sourceUrl": "https://www.dvidshub.net/news/printable/580749",
+        "note": "Reconcile the two reported vessel encounters."
+      },
+      {
+        "id": "nav11-2026-05-04-u-s-boat-strike-in-the-caribbean",
+        "asOf": "2026-12-12",
+        "fields": [
+          "summary",
+          "sources"
+        ],
+        "sourceUrl": "https://www.southcom.mil/News/PressReleases/Article/4477426/lethal-kinetic-strike-may-4-2026/",
+        "note": "Cross-check the existing vessel record against the full-year timelines. Retain its original ID and references."
+      },
+      {
+        "id": "recent-2026-08-23-u-s-strike-on-a-low-profile-vessel-in-the-eastern-pacific",
+        "asOf": "2026-12-12",
+        "fields": [
+          "summary",
+          "sources"
+        ],
+        "sourceUrl": "https://insightcrime.org/news/timeline-us-strikes-against-alleged-drug-boats/",
+        "note": "Cross-check the existing vessel record against the full-year timelines. Retain its original ID and references."
+      },
+      {
+        "id": "recent-2026-08-25-u-s-strike-on-a-go-fast-vessel-in-the-caribbean",
+        "asOf": "2026-12-12",
+        "fields": [
+          "summary",
+          "sources"
+        ],
+        "sourceUrl": "https://insightcrime.org/news/timeline-us-strikes-against-alleged-drug-boats/",
+        "note": "Cross-check the existing vessel record against the full-year timelines. Retain its original ID and references."
+      },
+      {
+        "id": "nav11-2026-09-09-joint-task-force-western-hemisphere-strike-on-a-go-fast-boat",
+        "asOf": "2026-12-12",
+        "fields": [
+          "summary",
+          "sources"
+        ],
+        "sourceUrl": "https://insightcrime.org/news/timeline-us-strikes-against-alleged-drug-boats/",
+        "note": "Cross-check the existing vessel record against the full-year timelines. Retain its original ID and references."
+      },
+      {
+        "id": "recent-2026-09-19-u-s-strike-on-a-go-fast-vessel-in-the-caribbean",
+        "asOf": "2026-12-12",
+        "fields": [
+          "summary",
+          "sources",
+          "researchNotes"
+        ],
+        "sourceUrl": "https://www.dvidshub.net/video/1023695/lethal-kinetic-strike-september-19-2026",
+        "note": "Cross-check the existing vessel record against the full-year timelines. Retain its original ID and references."
+      },
+      {
+        "id": "nav11-2026-10-04-u-s-go-fast-vessel-strike-in-the-caribbean",
+        "asOf": "2026-12-12",
+        "fields": [
+          "summary",
+          "sources"
+        ],
+        "sourceUrl": "https://insightcrime.org/news/timeline-us-strikes-against-alleged-drug-boats/",
+        "note": "Cross-check the existing vessel record against the full-year timelines. Retain its original ID and references."
+      },
+      {
+        "id": "nav11-2026-10-27-u-s-boat-strike-in-the-eastern-pacific",
+        "asOf": "2026-12-12",
+        "fields": [
+          "summary",
+          "sources"
+        ],
+        "sourceUrl": "https://insightcrime.org/news/timeline-us-strikes-against-alleged-drug-boats/",
+        "note": "Cross-check the existing vessel record against the full-year timelines. Retain its original ID and references."
+      },
+      {
+        "id": "nov2026-30-western-hemisphere-task-force-caribbean-strike",
+        "asOf": "2026-12-12",
+        "fields": [
+          "sources"
+        ],
+        "sourceUrl": "https://insightcrime.org/news/timeline-us-strikes-against-alleged-drug-boats/",
+        "note": "Cross-check the existing vessel record against the full-year timelines. Retain its original ID and references."
       }
     ],
     "inventorySources": [
@@ -94708,6 +94983,651 @@
         "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 94",
         "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=94",
         "access": "Reviewed for the December 20–26 World War II update. See the entries for dates, sources and attribution."
+      },
+      {
+        "title": "U.S. Southern Command, January 7 interdiction of Sophia",
+        "url": "https://www.southcom.mil/News/PressReleases/Article/4372191/maritime-interdiction-operation-jan-7-2026/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "The Washington Post, two separate tanker seizures on January 7",
+        "url": "https://www.washingtonpost.com/national-security/2026/01/07/us-intercept-oil-tanker-russia-venezuela/",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Stars and Stripes, January 15 seizure of Veronica",
+        "url": "https://www.stripes.com/theaters/americas/2026-01-15/us-seizes-oil-tanker-in-caribbean-20415545.html",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "U.S. Forces Seize Venezuela-linked Tanker Veronica",
+        "url": "https://news.usni.org/2026/01/15/u-s-forces-seize-venezuela-linked-tanker-veronica",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "U.S. Southern Command, January 20 interdiction of Sagitta",
+        "url": "https://www.southcom.mil/News/PressReleases/Article/4383337/maritime-interdiction-operation-jan-20-2026/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "CBS News, January 20 tanker seizure in the Caribbean",
+        "url": "https://www.cbsnews.com/news/us-seizes-seventh-venezuelan-linked-oil-tanker-caribbean/",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "U.S. Southern Command, vessel strike on Jan. 23",
+        "url": "https://www.southcom.mil/News/PressReleases/Article/4388870/lethal-kinetic-strike-jan-23-2026/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "InSight Crime, timeline of U.S. strikes on alleged drug boats",
+        "url": "https://insightcrime.org/news/timeline-us-strikes-against-alleged-drug-boats/",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Just Security, timeline of vessel strikes and related actions",
+        "url": "https://www.justsecurity.org/124002/timeline-vessel-strikes-related-actions/",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Arkansas National Guard Supports Public Safety During Winter Storm Fern",
+        "url": "https://www.dvidshub.net/video/993757/arkansas-national-guard-supports-public-safety-during-winter-storm-fern",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Joint Task Force DC, storm response in Washington, January 25",
+        "url": "https://www.dvidshub.net/news/556734/steady-storm-guardsmen-support-dc-through-winter-weather",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Stars and Stripes, February 3 encounters in the Arabian Sea and the Strait of Hormuz",
+        "url": "https://www.stripes.com/theaters/middle_east/2026-02-03/us-shoots-down-iran-drone-approach-carrier-20614676.html",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Euronews, Navy operations near Abraham Lincoln and Stena Imperative",
+        "url": "https://www.euronews.com/2026/02/03/us-navy-shoot-down-iranian-drone-in-arabian-sea",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "U.S. Southern Command, vessel strike on Feb. 5",
+        "url": "https://www.dvidshub.net/video/995233/lethal-kinetic-strike-feb-5-2026",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "U.S. Southern Command, vessel strike on Feb. 9",
+        "url": "https://www.southcom.mil/News/PressReleases/Article/4401932/lethal-kinetic-strike-feb-9-2026/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "U.S. Southern Command, vessel strike on Feb. 13",
+        "url": "https://www.southcom.mil/News/PressReleases/Article/4406922/lethal-kinetic-strike-feb-13-2026/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "U.S. military intercepts Venezuela-linked oil tanker in Indian Ocean - UPI.com",
+        "url": "https://www.upi.com/Top_News/US/2026/02/15/military-intercepts-oil-tanker-venezuela-indian-ocean/5311771186107/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "US boards second oil tanker in Indian Ocean after it fled Venezuelan raid",
+        "url": "https://www.theguardian.com/world/2026/feb/15/us-forces-board-second-venezuelalinked-oil-tanker-in-indian-ocean",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "US Forces Board a Sanctioned, Venezuela-Linked Tanker in the Indian Ocean",
+        "url": "https://maritime-executive.com/article/us-forces-board-a-sanctioned-venezuela-linked-tanker-in-the-indian-ocean",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "U.S. Southern Command, vessel strikes on Feb. 16",
+        "url": "https://www.southcom.mil/News/PressReleases/Article/4407222/lethal-kinetic-strikes-feb-16-2026/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "U.S. Southern Command, vessel strike on Feb. 20",
+        "url": "https://www.southcom.mil/News/PressReleases/Article/4411256/lethal-kinetic-strike-feb-20-2026/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "U.S. Southern Command, vessel strike on Feb. 23",
+        "url": "https://www.southcom.mil/News/PressReleases/Article/4412177/lethal-kinetic-strike-feb-23-2026/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "Exercise Cobra Gold 2026 Opening Ceremony",
+        "url": "https://www.dvidshub.net/news/558807/exercise-cobra-gold-2026-opening-ceremony",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Exercise Cobra Gold 2026 coming to a close",
+        "url": "https://www.dvidshub.net/news/559515/exercise-cobra-gold-2026-coming-close",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Mass Guard Removes Snow From Fall River",
+        "url": "https://www.dvidshub.net/image/9541398/mass-guard-removes-snow-fall-river",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "UN Independent International Fact-Finding Mission on Iran, report A/HRC/63/61, p. 14",
+        "url": "https://digitallibrary.un.org/record/4132476/files/A_HRC_63_61-EN.pdf#page=14",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Reuters, preliminary U.S. assessment of the strike on the Minab school",
+        "url": "https://www.investing.com/news/world-news/exclusiveus-investigation-points-to-likely-us-responsibility-in-iran-school-strike-sources-say-4545893",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Associated Press, reconstruction of the attack on the school in Minab",
+        "url": "https://www.washingtonpost.com/world/2026/07/01/iran-school-strike-baluch-trump/df93d3b8-7501-11f1-b665-5f8be87f3787_story.html",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "RTÉ, UN findings on the Minab school strike",
+        "url": "https://www.rte.ie/news/2026/0917/1591867-iran-school-strikes-un/",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "DoW announces death of USASMDC Soldier",
+        "url": "https://www.army.mil/article/290942",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "DoW announces death of USASMDC Soldier",
+        "url": "https://www.dvidshub.net/news/559702/dow-announces-death-usasmdc-soldier",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "CORE26",
+        "url": "https://www.dvidshub.net/news/561063/core26-marines-forge-new-role-collective-arctic-defense-nato-exercise",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "U.S. Southern Command, vessel strike on March 8",
+        "url": "https://www.southcom.mil/News/PressReleases/Article/4428166/lethal-kinetic-strike-march-8-2026/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "U.S. Air Force, crew losses in western Iraq on March 12",
+        "url": "https://www.dvidshub.net/image/9567010/dow-identifies-air-force-casualties",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Iranian attack on Saudi base injures US troops. More American forces arrive in the Middle East",
+        "url": "https://www.clickorlando.com/news/politics/2026/03/28/iranian-attack-on-saudi-base-causes-american-casualties-more-us-forces-arrive-in-the-middle-east/",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "U.S. forces Execute large-scale Precision Strike on Kharg Island, Iran",
+        "url": "https://www.dvidshub.net/video/999553/us-forces-execute-large-scale-precision-strike-kharg-island-iran",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "US hits military targets on Iran’s Kharg Island, Vance says no change to strategy By Reuters",
+        "url": "https://www.investing.com/news/commodities-news/us-hits-military-targets-on-irans-kharg-island-vance-says-no-change-to-strategy-4600545",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "U.S. Southern Command, vessel strike on March 19",
+        "url": "https://www.southcom.mil/News/PressReleases/Article/4439576/lethal-kinetic-strike-march-19-2026/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "Airwars, March 19 incident and later accounts from Costa Rica",
+        "url": "https://airwars.org/incidents/usmar260319a-march-19-2026",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "U.S. Southern Command, vessel strike on March 25",
+        "url": "https://www.southcom.mil/News/PressReleases/Article/4444436/lethal-kinetic-strike-march-25-2026/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "Reuters, initial casualty report from Saudi Arabia, March 27",
+        "url": "https://www.investing.com/news/world-news/twelve-us-troops-wounded-in-iran-strike-on-base-in-saudi-arabia-us-official-says-4586312?ampMode=1",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Associated Press, attack on Prince Sultan Air Base on March 27",
+        "url": "https://www.boston25news.com/news/local/iran-says-it-will-facilitate-expedite-humanitarian-aid-through-strait-hormuz/V6IZCVXJWBB3FB3V7EISOEFCPQ/",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "US hits military targets on Iran’s Kharg Island",
+        "url": "https://www.navytimes.com/news/pentagon-congress/2026/04/07/us-hits-military-targets-on-irans-kharg-island/",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "U.S. Southern Command, vessel strikes on April 11",
+        "url": "https://www.southcom.mil/News/PressReleases/Article/4457264/lethal-kinetic-strikes-april-11-2026/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "U.S. Southern Command, vessel strike on April 13",
+        "url": "https://www.southcom.mil/News/PressReleases/Article/4458428/lethal-kinetic-strike-april-13-2026/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "U.S. Southern Command, vessel strike on April 14",
+        "url": "https://www.dvidshub.net/video/1002633/lethal-kinetic-strike-april-14-2026",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "U.S. Southern Command, vessel strike on April 15",
+        "url": "https://www.southcom.mil/News/PressReleases/Article/4461313/lethal-kinetic-strike-april-15-2026/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "U.S. Southern Command, vessel strike on April 19",
+        "url": "https://www.southcom.mil/News/PressReleases/Article/4464043/lethal-kinetic-strike-april-19-2026/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "Joint Task Force–Micronesia Conducts Operations to Support Civil Authorities in CNMI",
+        "url": "https://www.dvidshub.net/news/563055/joint-task-force-micronesia-conducts-operations-support-civil-authorities-cnmi",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Joint Task Force Micronesia, overview of the Sinlaku response",
+        "url": "https://www.dvidshub.net/news/printable/570037",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Balikatan 2026 opening ceremony highlights strong alliance, expanding cooperation",
+        "url": "https://www.cpf.navy.mil/Newsroom/News/Article/4466071/balikatan-2026-opening-ceremony-highlights-strong-alliance-expanding-cooperation/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "Philippines, US conclude Balikatan 2026",
+        "url": "https://www.dvidshub.net/news/564869/philippines-us-conclude-balikatan-2026",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Boxer ARG and 11th MEU Sailors and Marines Provide Post-Typhoon Sinlaku Relief",
+        "url": "https://www.dvidshub.net/news/printable/564492",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "U.S. Southern Command, vessel strike on April 24",
+        "url": "https://www.southcom.mil/News/PressReleases/Article/4470809/lethal-kinetic-strike-april-24-2026/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "U.S. Southern Command, vessel strike on April 26",
+        "url": "https://www.southcom.mil/News/PressReleases/Article/4470914/lethal-kinetic-strike-april-26-2026/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "U.S. Southern Command, vessel strike on May 5",
+        "url": "https://www.southcom.mil/News/PressReleases/Article/4478513/lethal-kinetic-strike-may-5-2026/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "CENTCOM Protects U.S. Warships Transiting Strait of Hormuz",
+        "url": "https://www.dvidshub.net/news/564773/centcom-protects-us-warships-transiting-strait-hormuz",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "U.S. Southern Command, vessel strike on May 8",
+        "url": "https://www.southcom.mil/News/PressReleases/Article/4482564/lethal-kinetic-strike-may-8-2026/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "U.S. Southern Command, vessel strike on May 26",
+        "url": "https://www.southcom.mil/News/PressReleases/Article/4501168/lethal-kinetic-strike-may-26-2026/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "U.S. Southern Command, vessel strike on May 27",
+        "url": "https://www.southcom.mil/News/PressReleases/Article/4502383/lethal-kinetic-strike-may-27-2026/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "U.S. Southern Command, vessel strike on May 29",
+        "url": "https://www.southcom.mil/News/PressReleases/Article/4504799/lethal-kinetic-strike-may-29-2026/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "U.S. Southern Command, vessel strike on May 30",
+        "url": "https://www.southcom.mil/News/PressReleases/Article/4504873/lethal-kinetic-strike-may-30-2026/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "U.S., Partner Forces Defend Against Aggressive Iranian Behavior",
+        "url": "https://www.dvidshub.net/news/566720/us-partner-forces-defend-against-aggressive-iranian-behavior",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "U.S. Central Command, Lexie incident on June 2",
+        "url": "https://www.dvidshub.net/news/printable/566712",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Joint Task Force North holds colors casing ceremony at Fort Bliss; new unit is unveiled - KVIA",
+        "url": "https://kvia.com/news/top-stories/2026/06/03/joint-task-force-north-holds-colors-casing-ceremony-at-fort-bliss-new-unit-is-unveiled/",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "U.S. Southern Command, vessel strike on June 3",
+        "url": "https://www.dvidshub.net/video/1009208/lethal-kinetic-strike-june-3-2026",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "CENTCOM Forces Defeat Missiles, Drones Launched by Iran",
+        "url": "https://www.dvidshub.net/news/567021/centcom-forces-defeat-missiles-drones-launched-iran",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "U.S. Central Command, tanker incidents on June 8–10",
+        "url": "https://www.dvidshub.net/news/567411/us-forces-disable-3rd-oil-tanker-violating-blockade-gulf-oman",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "U.S. Central Command, Settebello incident on June 9",
+        "url": "https://www.dvidshub.net/news/printable/567339",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "U.S. Navy, George Washington deployment review and December 12 return to Japan",
+        "url": "https://www.dvidshub.net/news/581260/george-washington-carrier-strike-group-returns-yokosuka-after-us-7th-5th-fleet-operations",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "U.S. Southern Command, vessel strike on June 16",
+        "url": "https://www.dvidshub.net/video/1011330/lethal-kinetic-strike-june-16-2026",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Ceremony brings new name, transformation to 7th Infantry Division",
+        "url": "https://www.army.mil/article/293387/7th_id_conducts_redesignation_ceremony",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "U.S. Southern Command, vessel strike on June 18",
+        "url": "https://www.southcom.mil/News/PressReleases/Article/4522102/lethal-kinetic-strike-june-18-2026/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "NORAD, intercepts aircraft violating temporary flight restrictions • Hagerstown",
+        "url": "https://www.norad.mil/Newsroom/Press-Releases/Article/4522500/norad-intercepts-aircraft-violating-temporary-flight-restrictions-over-hagersto/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "U.S. Southern Command, vessel strike on June 21",
+        "url": "https://www.southcom.mil/News/PressReleases/Article/4522545/lethal-kinetic-strike-june-21-2026/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "RIMPAC 2026 comes to a successful conclusion",
+        "url": "https://www.dvidshub.net/news/571299/rimpac-2026-comes-successful-conclusion",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "NORAD, intercepts aircraft violating temporary flight restrictions • New York City",
+        "url": "https://www.norad.mil/Newsroom/Press-Releases/Article/4550543/norad-intercepts-aircraft-violating-temporary-flight-restrictions-over-new-york/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "NORAD, intercepts multiple aircraft violating temporary flight restrictions in northeast region • New Jersey",
+        "url": "https://www.norad.mil/Newsroom/Press-Releases/Article/4550521/norad-intercepts-multiple-aircraft-violating-temporary-flight-restrictions-in-n/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "U.S. Army, death of Sgt. Michael Emmanuel Swinton at Erbil",
+        "url": "https://www.dvidshub.net/news/printable/570389",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Washington National Guard Continues Month-Long Wildfire Response",
+        "url": "https://www.dvidshub.net/news/572963/washington-national-guard-continues-month-long-wildfire-response",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Oregon Guard aircrews begin water bucket missions on eastern Oregon wildfires",
+        "url": "https://www.dvidshub.net/news/printable/571184",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "NORAD, intercepts multiple aircraft violating temporary flight restrictions • Bedminster",
+        "url": "https://www.norad.mil/Newsroom/Press-Releases/Article/4568917/norad-intercepts-multiple-aircraft-violating-temporary-flight-restrictions-over/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "NORAD, intercepts aircraft violating temporary flight restrictions • Geneva",
+        "url": "https://www.norad.mil/Newsroom/Press-Releases/Article/4569743/norad-intercepts-aircraft-violating-temporary-flight-restrictions-over-geneva-o/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "Key S. Korea-U.S. military drills begin amid OPCON transition push",
+        "url": "https://en.yna.co.kr/view/AEN20260814009400315",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Yonhap, decision to shorten the joint training schedule",
+        "url": "https://en.yna.co.kr/view/AEN20260821002151315",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Yonhap News TV, early close of Ulchi Freedom Shield on August 21",
+        "url": "https://www.youtube.com/watch?v=WJe5Oexk0UA",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "NORAD, intercepts multiple aircraft violating temporary flight restrictions • Houston",
+        "url": "https://www.norad.mil/Newsroom/Press-Releases/Article/4585582/norad-intercepts-multiple-aircraft-violating-temporary-flight-restrictions-over/",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "Ready When it Matters: Hawaiʻi National Guard Helps Neighbors During Hurricane Nolo – Retiree News",
+        "url": "https://dod.hawaii.gov/retireenews/2026/12/11/ready-when-it-matters-hawai%CA%BBi-national-guard-helps-neighbors-during-hurricane-nolo/",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Florida National Guard, rescue near Tallahassee, October 10",
+        "url": "https://www.dvidshub.net/news/576780/florida-guard-soldiers-rescue-family-near-tallahassee-during-hurricane-isaias-response",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Florida Guard Heroes Awarded for Saving Four Lives",
+        "url": "https://www.dvidshub.net/image/10011387/florida-guard-heroes-awarded-saving-four-lives",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Japanese, U.S., and Partner Forces Complete Two-Week Keen Sword 27 Exercise",
+        "url": "https://www.dvidshub.net/news/578589/japanese-us-and-partner-forces-complete-two-week-keen-sword-27-exercise",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "STARCOM Activates Delta 12, Det 3 to Bolster Space Force Cyber Test",
+        "url": "https://www.dvidshub.net/news/579761/starcom-activates-delta-12-det-3-bolster-space-force-cyber-test",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "U.S. Naval Forces Korea, Iron Alliance joint training in November",
+        "url": "https://www.dvidshub.net/news/580129/cnfk-sailors-participate-iron-alliance-2026",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "KUCB, the November 19 airlift from Unalaska to Anchorage",
+        "url": "https://www.kucb.org/health/2026-11-23/with-storms-grounding-medevac-planes-unalaskas-clinic-called-in-the-military-to-fly-3-critical-patients-to-anchorage?_amp=true",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "751 CSSB mobilizes in support of DC Safe and Beautiful mission",
+        "url": "https://www.dvidshub.net/image/10129650/751-cssb-mobilizes-support-dc-safe-and-beautiful-mission",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "U.S. Africa Command, December 1 strikes near Araara and Qunyo Barrow",
+        "url": "https://www.africom.mil/pressrelease/37210/us-forces-conduct-strikes-targeting-al-shabaab",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "Coast Guard and DHS partners sign historic Senior Steering Group charter",
+        "url": "https://www.dvidshub.net/image/10140242/coast-guard-and-dhs-partners-sign-historic-senior-steering-group-charter",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "U.S. Central Command, December 3 action in the Strait of Hormuz",
+        "url": "https://www.dvidshub.net/news/printable/580749",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Air Force Reserve, start of the 310th Space Wing transition",
+        "url": "https://www.dvidshub.net/news/581132/air-force-reserves-sole-space-wing-begins-formal-divestment-process",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Coast Guard Station Crystal River, joint evacuation near the Withlacoochee River",
+        "url": "https://www.dvidshub.net/video/1031997/coast-guard-station-crystal-river-assists-medical-evacuation-woman-exhibiting-symptoms-seizure-near-withlacoochee-river-florida",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Coast Guard Air Station Miami aircrew medically evacuates a cruise ship passenger during emergency",
+        "url": "https://www.dvidshub.net/video/1031910/coast-guard-air-station-miami-aircrew-medically-evacuates-cruise-ship-passenger-during-emergency",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Associated Press, U.S. account of the December 4 aircraft loss",
+        "url": "https://apnews.com/article/e422e4a81b3ca927623fa991d94f8b6c",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "TIME, December 7 report on the American aircraft loss",
+        "url": "https://time.com/article/2026/12/07/friendly-fire-incorrectly-targeted-us-defense-f-16-iran-war/",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Joint Task Force DC, Guard response near Petworth station",
+        "url": "https://www.dvidshub.net/news/581341/jtf-dc-soldiers-save-young-life",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Coast Guard medevacs Queen Elizabeth cruise ship crew member near Puerto Rico",
+        "url": "https://www.dvidshub.net/video/1032017/coast-guard-medevacs-queen-elizabeth-cruise-ship-crew-member-near-puerto-rico",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Coast Guard Station Key West rescues mariner stranded aboard grounded vessel off Wisteria Island, Key West",
+        "url": "https://www.dvidshub.net/image/10141110/coast-guard-station-key-west-rescues-mariner-stranded-aboard-grounded-vessel-off-wisteria-island-key-west",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "U.S. Southern Command, December 5 Caribbean strike",
+        "url": "https://www.dvidshub.net/video/1031934/lethal-kinetic-strike-december-5-2026",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Associated Press, December 6 report on the Caribbean strike",
+        "url": "https://apnews.com/article/74cdebe88314914e7966ba641eaaa5dd",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Coast Guard Station Brunswick assists in rescue of three mariners off St. Simons Island, Georgia",
+        "url": "https://www.dvidshub.net/image/10144375/coast-guard-station-brunswick-assists-rescue-three-mariners-off-st-simons-island-georgia",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "U.S. Central Command, December 6 tanker incident in the Gulf of Oman",
+        "url": "https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Associated Press, December 6 action in the Gulf of Oman",
+        "url": "https://apnews.com/article/a6899749279cb2e7559f0537c5798c50",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "47th Fighter Squadron Activation & Assumption of Command",
+        "url": "https://www.dvidshub.net/image/10146798/47th-fighter-squadron-activation-assumption-command",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Operation Christmas Drop 2026 Kicks Off at Andersen",
+        "url": "https://www.dvidshub.net/video/1032129/operation-christmas-drop-2026-kicks-off-andersen",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Army Reflags Two Brigades Under 7th Infantry Division",
+        "url": "https://www.army.mil/article/297304/army_reflags_two_brigades_under_7th_infantry_division",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "Associated Press, change in the Army battalion’s command assignment",
+        "url": "https://apnews.com/article/a8fc77c1d97a1d8a0c6f67cc1a09d473",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "U.S. Coast Guard, passenger evacuation from Resilient Lady",
+        "url": "https://www.dvidshub.net/video/1032221/coast-guard-medevacs-resilient-lady-cruise-ship-passenger-123-nautical-miles-northwest-aguadilla-puerto-rico",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "1-2 and 2-2 SBCT reflag under 7th Infantry Division (Multi-Domain Command - Pacific)",
+        "url": "https://www.army.mil/article/297317/1_2_and_2_2_sbct_reflag_under_7th_infantry_division_multi_domain_command_pacific",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "Coast Guard suspends search for remaining missing boater west of Golden Gate Bridge",
+        "url": "https://www.dvidshub.net/video/1032543/coast-guard-suspends-search-remaining-missing-boater-west-golden-gate-bridge",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Coast Guard recovers 2 bodies after boat capsizes off San Francisco and ends search for 1 missing",
+        "url": "https://apnews.com/article/1a2d735684cf89cc4ba2b5b633bc0a81",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Joint Base Andrews, opening of the new working dog facility",
+        "url": "https://www.dvidshub.net/news/581093/jba-opens-dows-largest-operational-military-working-dog-kennel",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "U.S. Africa Command, Jameeco strike on December 9",
+        "url": "https://www.africom.mil/pressrelease/37230/us-forces-conduct-strike-targeting-al-shabaab",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "U.S. Navy, change of command aboard Ronald Reagan, December 10",
+        "url": "https://www.dvidshub.net/news/581329/ronald-reagan-changes-command-bremerton",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "Associated Press, December 11 eastern Pacific boat strike",
+        "url": "https://apnews.com/article/171e6c11ec4aa4860a022bc265879d5f",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "U.S. Forces Kill 2 in Strike on Suspected Narco Boat in Eastern Pacific",
+        "url": "https://news.usni.org/2026/12/11/u-s-forces-kill-2-in-strike-on-suspected-narco-boat-in-eastern-pacific",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "Stars and Stripes, December 11 eastern Pacific strike",
+        "url": "https://www.stripes.com/theaters/americas/2026-12-11/us-strike-suspected-drug-boat-kills-2-23730177.html",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
+      },
+      {
+        "title": "USS Milius returns to Yokosuka concluding 305-Day operational deployment supporting Operation Epic Fury",
+        "url": "https://www.dvidshub.net/news/581249/uss-milius-returns-yokosuka-concluding-305-day-operational-deployment-supporting-operation-epic-fury",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "title": "U.S. Navy, John Finn returns to Yokosuka on December 12",
+        "url": "https://www.dvidshub.net/news/581349/uss-john-finn-ddg-113-returns-yokosuka-following-11-month-combat-deployment-supporting-operation-epic-fury",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "url": "https://www.dvidshub.net/image/10151551/exercise-sama-sama-2026-closes-philippines",
+        "title": "U.S. Navy, Sama Sama closing ceremony at Subic Bay, December 11",
+        "access": "Reviewed for the December 12, 2026 update. See the individual record for event dates and source qualifications."
+      },
+      {
+        "url": "https://www.southcom.mil/News/PressReleases/Article/4477426/lethal-kinetic-strike-may-4-2026/",
+        "title": "U.S. Southern Command, May 4 Caribbean strike",
+        "access": "Indexed text reviewed for the December 12, 2026 update. See the individual record for attribution."
       }
     ],
     "coverageNotes": [
@@ -95391,7 +96311,8 @@
       "The November 29–December 5 review added 215 sourced records, including smaller engagements, naval and air actions, and military developments.",
       "The December 6–12 review added 193 sourced records, including smaller engagements, naval and air actions, and military developments.",
       "The December 13–19 review added 238 sourced records, including smaller engagements, naval and air actions, and military developments.",
-      "The December 20–26 review added 211 sourced records, including local attacks, patrols, air and naval engagements, and military developments."
+      "The December 20–26 review added 211 sourced records, including local attacks, patrols, air and naval engagements, and military developments.",
+      "Review of January 1 through December 12, 2026. Added 106 entries and updated 11 existing records. Separate entries document reported actions, exercises, rescues and changes in military organization. The review preserves disputed accounts and distinguishes initial rescue reports from later outcomes."
     ],
     "resolvedLeads": 26,
     "addenda": [
@@ -105825,6 +106746,142 @@
           "1943": 4495
         },
         "coverageStatus": "Focused review of December 20–26, 1943, covering the Pacific and selected other theaters."
+      },
+      {
+        "id": "year-review-20261212",
+        "asOf": "2026-12-12",
+        "years": [
+          2026
+        ],
+        "newRecords": 106,
+        "newRecordIds": [
+          "yr26-01-07-sophia",
+          "yr26-01-15-veronica",
+          "yr26-01-20-sagitta",
+          "yr26-01-23-boat-eastern-pacific",
+          "yr26-01-24-fayetteville-winter-storm",
+          "yr26-01-25-dc-winter-storm",
+          "yr26-02-03-lincoln-encounter",
+          "yr26-02-03-stena-imperative",
+          "yr26-02-05-boat-eastern-pacific",
+          "yr26-02-09-boat-eastern-pacific",
+          "yr26-02-13-boat-caribbean",
+          "yr26-02-15-veronica-iii",
+          "yr26-02-16-boat-eastern-pacific-first",
+          "yr26-02-16-boat-eastern-pacific-second",
+          "yr26-02-16-boat-caribbean-third",
+          "yr26-02-20-boat-eastern-pacific",
+          "yr26-02-23-boat-caribbean",
+          "yr26-02-24-cobra-gold",
+          "yr26-02-26-fall-river-snow",
+          "yr26-02-28-minab-school",
+          "yr26-03-01-prince-sultan-march-first",
+          "yr26-03-08-arctic-logistics",
+          "yr26-03-08-boat-eastern-pacific",
+          "yr26-03-12-western-iraq-air-loss",
+          "yr26-03-13-kharg-march",
+          "yr26-03-19-boat-eastern-pacific",
+          "yr26-03-25-boat-caribbean",
+          "yr26-03-27-prince-sultan-march-late",
+          "yr26-04-07-kharg-april",
+          "yr26-04-11-boat-eastern-pacific-first",
+          "yr26-04-11-boat-eastern-pacific-second",
+          "yr26-04-13-boat-eastern-pacific",
+          "yr26-04-14-boat-eastern-pacific",
+          "yr26-04-15-boat-eastern-pacific",
+          "yr26-04-19-boat-caribbean",
+          "yr26-04-20-sinlaku-micronesia",
+          "yr26-04-20-balikatan",
+          "yr26-04-22-boxer-sinlaku",
+          "yr26-04-24-boat-eastern-pacific",
+          "yr26-04-26-boat-eastern-pacific",
+          "yr26-05-05-boat-eastern-pacific",
+          "yr26-05-07-hormuz-three-ships",
+          "yr26-05-08-boat-eastern-pacific",
+          "yr26-05-26-boat-eastern-pacific",
+          "yr26-05-27-boat-eastern-pacific",
+          "yr26-05-29-boat-eastern-pacific",
+          "yr26-05-30-boat-eastern-pacific",
+          "yr26-06-02-qeshm-june",
+          "yr26-06-02-lexie",
+          "yr26-06-03-jtf-north-deactivation",
+          "yr26-06-03-boat-eastern-pacific",
+          "yr26-06-05-gulf-june-fifth",
+          "yr26-06-08-marivex",
+          "yr26-06-09-settebello",
+          "yr26-06-10-philippine-sea-bilateral",
+          "yr26-06-10-jalveer",
+          "yr26-06-16-boat-eastern-pacific",
+          "yr26-06-18-seventh-infantry-redesignation",
+          "yr26-06-18-boat-eastern-pacific",
+          "yr26-06-20-civil-intercept-hagerstown",
+          "yr26-06-21-boat-caribbean",
+          "yr26-06-22-valiant-shield",
+          "yr26-06-24-rimpac",
+          "yr26-07-17-civil-intercept-new",
+          "yr26-07-19-civil-intercept-bedminster",
+          "yr26-07-19-erbil-july-loss",
+          "yr26-07-19-washington-fire-support",
+          "yr26-07-29-hagen-fire",
+          "yr26-08-09-civil-intercept-bedminster",
+          "yr26-08-11-civil-intercept-geneva",
+          "yr26-08-17-ulchi-freedom-shield",
+          "yr26-08-28-civil-intercept-houston",
+          "yr26-09-26-nolo-hawaii-floods",
+          "yr26-10-10-tallahassee-rescue",
+          "yr26-10-19-keen-sword",
+          "yr26-11-10-starcom-detachment",
+          "yr26-11-15-iron-alliance",
+          "yr26-11-19-unalaska-evacuation",
+          "yr26-12-01-sc-guard-mobilization",
+          "yr26-12-01-araara",
+          "yr26-12-01-qunyo-barrow",
+          "yr26-12-02-coast-guard-east-charter",
+          "yr26-12-03-hormuz-uncrewed-vessel",
+          "yr26-12-04-space-wing-transition",
+          "yr26-12-04-crystal-river-evacuation",
+          "yr26-12-04-miami-offshore-evacuation",
+          "yr26-12-04-aircraft-loss",
+          "yr26-12-05-dc-petworth-medical-aid",
+          "yr26-12-05-borinquen-queen-elizabeth",
+          "yr26-12-05-wisteria-island",
+          "yr26-12-05-western-hemisphere-caribbean",
+          "yr26-12-06-brunswick-transfer",
+          "yr26-12-06-fogas",
+          "yr26-12-07-reserve-reactivation",
+          "yr26-12-07-christmas-drop",
+          "yr26-12-07-army-pacific-realignment",
+          "yr26-12-07-borinquen-resilient-lady",
+          "yr26-12-07-army-pacific-brigades",
+          "yr26-12-08-golden-gate-search",
+          "yr26-12-09-andrews-kennel",
+          "yr26-12-09-jameeco",
+          "yr26-12-10-ronald-reagan-command",
+          "yr26-12-11-western-hemisphere-pacific",
+          "yr26-12-11-milius-return",
+          "yr26-12-12-george-washington-return",
+          "yr26-12-12-john-finn-return"
+        ],
+        "enrichedRecordIds": [
+          "nov2026-30-exercise-sama-sama-opens",
+          "iran-naval-blockade-resumption-2026",
+          "nov2026-29-centcom-strikes-iranian-vessel-in-strait-of-hormuz",
+          "nav11-2026-05-04-u-s-boat-strike-in-the-caribbean",
+          "recent-2026-08-23-u-s-strike-on-a-low-profile-vessel-in-the-eastern-pacific",
+          "recent-2026-08-25-u-s-strike-on-a-go-fast-vessel-in-the-caribbean",
+          "nav11-2026-09-09-joint-task-force-western-hemisphere-strike-on-a-go-fast-boat",
+          "recent-2026-09-19-u-s-strike-on-a-go-fast-vessel-in-the-caribbean",
+          "nav11-2026-10-04-u-s-go-fast-vessel-strike-in-the-caribbean",
+          "nav11-2026-10-27-u-s-boat-strike-in-the-eastern-pacific",
+          "nov2026-30-western-hemisphere-task-force-caribbean-strike"
+        ],
+        "newHeldLeads": 0,
+        "resolvedLeads": 0,
+        "refreshedLeadNotes": 5,
+        "yearCounts": {
+          "2026": 348
+        },
+        "coverageStatus": "Review of January 1 through December 12, 2026. Added 106 entries and updated 11 existing records. Separate entries document reported actions, exercises, rescues and changes in military organization. The review preserves disputed accounts and distinguishes initial rescue reports from later outcomes."
       }
     ],
     "reviewedCandidateChanges": [
@@ -106007,6 +107064,56 @@
         "eventId": null,
         "sourceUrl": "https://archive.org/download/usmarinesinvietn00char/usmarinesinvietn00char.pdf#page=35",
         "note": "Document the newly indexed, separately bounded Scotland II interval while preserving the unresolved original Scotland and Kentucky portions of this combined lead. No lead is deleted and no catalogue-only component is promoted."
+      },
+      {
+        "asOf": "2026-12-12",
+        "type": "update-note",
+        "year": 2026,
+        "title": "Additional tanker seizures: M Sophia, Veronica, Sagitta and Veronica III",
+        "eventId": "yr26-02-15-veronica-iii",
+        "sourceUrl": "https://www.stateoig.gov/uploads/report/report_pdf_file/oss_q2_mar2026_final_508_0.pdf",
+        "note": "The directory now lists Sophia, Veronica, Sagitta and Veronica III individually. The exact local date of the overnight Veronica III boarding and additional crew accounts remain open.",
+        "previousNote": "The primary report establishes a wider executed tanker-interdiction series but does not provide a complete dated ship-by-ship catalogue. Retain these named discovery leads pending direct dated boarding statements; do not infer them from the aggregate total or conflate Veronica with Veronica III."
+      },
+      {
+        "asOf": "2026-12-12",
+        "type": "update-note",
+        "year": 2026,
+        "title": "July 14 announced resumption of the Iran naval blockade",
+        "eventId": "iran-naval-blockade-resumption-2026",
+        "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4542098/us-forces-to-resume-naval-blockade-against-iran/",
+        "note": "The July 15 command report confirms that the blockade resumed July 14. The existing entry now includes evidence from December 6. Continue checking the scope and final date of the resumed phase.",
+        "previousNote": "The inspected July 13 statement orders resumption for July 14 at 1600 Eastern Time. A later executed-operation report must establish the resumed phase before its announced start is promoted as completed activity."
+      },
+      {
+        "asOf": "2026-12-12",
+        "type": "update-note",
+        "year": 2026,
+        "title": "June 3 JTF-North deactivation and personnel/assets handover",
+        "eventId": "yr26-06-03-jtf-north-deactivation",
+        "sourceUrl": "https://www.northcom.mil/Newsroom/Press-Releases/Article/4508848/joint-task-force-north-cases-its-colors-in-historic-fort-bliss-ceremony-transit/",
+        "note": "The June 3 ceremony is now indexed separately from the January creation of the interagency task force. The timing of the personnel and property transfers still needs confirmation.",
+        "previousNote": "The June 4 release dates the colors-casing/deactivation ceremony June 3. This is separate from the listed January 15 JIATF-CC establishment. Future-tense personnel/assets transfer language does not prove every handover task finished at the ceremony."
+      },
+      {
+        "asOf": "2026-12-12",
+        "type": "update-note",
+        "year": 2026,
+        "title": "Other Southern Spear strikes and survivor searches",
+        "eventId": null,
+        "sourceUrl": "https://www.stateoig.gov/uploads/report/report_pdf_file/oss_q2_mar2026_final_508_0.pdf",
+        "note": "The 2026 review compared individual vessel reports against two independent timelines. Keep investigating survivor searches and civilian accounts. Reports of missing fishing boats without sufficient evidence of U.S. participation remain open.",
+        "previousNote": "Many additional dated strikes are shown in the wider primary and local catalogues. Public target-selection details and some service/platform identities are withheld. The selected entries here do not represent a full census; each remaining action needs an individual source pointer rather than division of aggregate numbers."
+      },
+      {
+        "asOf": "2026-12-12",
+        "type": "update-note",
+        "year": 2026,
+        "title": "Further Epic Fury air contacts and losses after the opening phase",
+        "eventId": null,
+        "sourceUrl": "https://www.centcom.mil/Portals/6/Documents/Publications/260303-Fact%20Sheet.pdf",
+        "note": "The review added individual air losses, attacks and rescue reports through December 12, 2026. Continue checking dated local accounts and investigation findings. Do not derive separate incidents from campaign totals.",
+        "previousNote": "Continue dated public mission and investigation records through October 31, 2026. Campaign assets and target lists cannot be paired to invent aircraft-specific strikes, and announced plans do not establish execution."
       }
     ]
   }

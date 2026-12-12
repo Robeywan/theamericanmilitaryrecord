@@ -3,7 +3,7 @@
 const FIRST_YEAR = 1775;
 const LAST_YEAR = 2026;
 const PAGE_SIZE = 25;
-const DATA_REVISION = '20261207-ww2-dec20-26-r1';
+const DATA_REVISION = '20261212-year-review-r1';
 const TYPE_NAMES = {battle:'Battle',siege:'Siege',skirmish:'Skirmish',naval:'Naval action',air:'Air action',operation:'Operation',development:'Development',massacre:'Massacre'};
 const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const BLOCKS = [{start:FIRST_YEAR,end:1799}, ...Array.from({length:10},(_,i)=>({start:1800+i*25,end:Math.min(1824+i*25,LAST_YEAR)}))];
@@ -73,7 +73,8 @@ function era(year) {
   if(year<=1991) return ['The Cold War era','A worldwide military role','Explore a growing index of combat actions, operations, and institutional developments across the Cold War years.'];
   if(year<=2000) return ['The post–Cold War era','Gulf War, interventions & contested peace','Explore the Gulf War, Somalia, Haiti, the Balkans, Iraq no-fly-zone encounters and domestic armed confrontations. These provisional records separate whole campaigns from their components and identify the services, civilian agencies and other participants involved.'];
   if(year<=2010) return ['The early twenty-first century','Afghanistan, Iraq & wider operations','Explore American engagements in Afghanistan and Iraq, maritime contacts, wider overseas operations and homeland security missions. Whole campaigns overlap individual actions; dates, civilian effects and disputed accounts remain open for research.'];
-  if(year<=2026) return ['The contemporary record','Recent engagements & military development','Explore selected American combat, protective operations, interceptions and military-development milestones through November 13, 2026. Exact dates and service roles remain open where the sources differ. Coverage is incomplete, and campaigns overlap their individual actions.'];
+  if(year===2026) return ['The contemporary record','Recent engagements & military development','Explore U.S. operations, disaster relief, exercises and military milestones reported through December 12, 2026. Coverage is incomplete. Some reports disagree on dates, responsibility or casualties.'];
+  if(year<2026) return ['The contemporary record','Recent engagements & military development','Explore selected American combat, protective operations, interceptions and military-development milestones. Exact dates and service roles remain open where the sources differ. Coverage is incomplete, and campaigns overlap their individual actions.'];
   return ['The contemporary record','Research continues','This year is open for indexing. No conclusion about military activity can be drawn from the number of entries shown.'];
 }
 
