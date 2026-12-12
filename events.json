@@ -235354,18 +235354,33 @@
     "branches": [
       "Marine Corps"
     ],
-    "summary": "Marines captured the strongpoint protecting the airdrome.",
+    "summary": "The 1st Marines advanced about three miles through monsoon rain on December 27. The next day the 3rd Battalion overcame the Japanese position east of the airfields. The Marines later named the point for Captain Joseph A. Terzi, who had been killed on the day of the landings.",
     "sources": [
       {
         "title": "Carolyn A. Tyson — A Chronology of the United States Marine Corps, 1935–1946",
         "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-Chron1935-1946/index.html"
+      },
+      {
+        "title": "Frank Hough and John Crown, U.S. Marine Corps, The Campaign on New Britain, chapter 6",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-6.html"
+      },
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      },
+      {
+        "title": "Bernard C. Nalty, U.S. Marine Corps, Cape Gloucester, The Green Inferno",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-C-Gloucester/index.html"
       }
     ],
     "researchStatus": "listed",
     "parentId": "ww2marine-1943-12-26-cape-gloucester-campaign",
-    "aliases": [],
+    "aliases": [
+      "Hell's Point",
+      "Terzi Point"
+    ],
     "researchNotes": [
-      "Named action identified in the official Marine chronology. Published unit designations, casualties and final-secured declarations require comparison with the detailed campaign history before numerical or exhaustive claims."
+      "The approach began on December 27. The main fighting at the point took place on December 28."
     ],
     "inventoryProvenance": {
       "sourceUrl": "https://www.ibiblio.org/hyperwar/USMC/USMC-Chron1935-1946/index.html#page64",
@@ -235386,18 +235401,37 @@
     "branches": [
       "Marine Corps"
     ],
-    "summary": "Marines advanced onto the airfields and overcame the defenses.",
+    "summary": "The 1st Battalion, 1st Marines reached the eastern end of Airstrip No. 2 late on December 29. The 5th Marines arrived at the center of the runway that evening. After fighting south of the field on December 30, Major General William Rupertus raised the flag beside the runway on December 31.",
     "sources": [
       {
         "title": "Carolyn A. Tyson — A Chronology of the United States Marine Corps, 1935–1946",
         "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-Chron1935-1946/index.html"
+      },
+      {
+        "title": "Frank Hough and John Crown, U.S. Marine Corps, The Campaign on New Britain, chapter 6",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-6.html"
+      },
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      },
+      {
+        "title": "Bernard C. Nalty, U.S. Marine Corps, Cape Gloucester, The Green Inferno",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-C-Gloucester/index.html"
+      },
+      {
+        "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 99",
+        "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=99"
       }
     ],
     "researchStatus": "listed",
     "parentId": "ww2marine-1943-12-26-cape-gloucester-campaign",
-    "aliases": [],
+    "aliases": [
+      "Cape Gloucester airdrome",
+      "Cape Gloucester Airstrip No. 2"
+    ],
     "researchNotes": [
-      "The airdrome’s December 31 secured declaration is not the end of all combat across western New Britain."
+      "The Army chronology dates the declaration that the field was secure to December 30. The Marine account dates the flag ceremony to December 31. Fighting elsewhere in western New Britain continued."
     ],
     "inventoryProvenance": {
       "sourceUrl": "https://www.ibiblio.org/hyperwar/USMC/USMC-Chron1935-1946/index.html#page64",
@@ -235418,18 +235452,29 @@
     "branches": [
       "Marine Corps"
     ],
-    "summary": "Marine defenders defeated the Japanese counterattack.",
+    "summary": "A Marine patrol encountered Japanese troops south of Tauali on December 29. Early on December 30, in a heavy rainstorm, Japanese troops attacked the Green Beach perimeter. The 2nd Battalion, 1st Marines held through dawn in the fighting known as Coffin Corner.",
     "sources": [
       {
         "title": "Carolyn A. Tyson — A Chronology of the United States Marine Corps, 1935–1946",
         "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-Chron1935-1946/index.html"
+      },
+      {
+        "title": "Frank Hough and John Crown, U.S. Marine Corps, The Campaign on New Britain, chapter 6",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-6.html"
+      },
+      {
+        "title": "Bernard C. Nalty, U.S. Marine Corps, Cape Gloucester, The Green Inferno",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-C-Gloucester/index.html"
       }
     ],
     "researchStatus": "listed",
     "parentId": "ww2marine-1943-12-26-cape-gloucester-campaign",
-    "aliases": [],
+    "aliases": [
+      "Battle of Coffin Corner",
+      "Green Beach counterattack"
+    ],
     "researchNotes": [
-      "Named action identified in the official Marine chronology. Published unit designations, casualties and final-secured declarations require comparison with the detailed campaign history before numerical or exhaustive claims."
+      "The Marine Corps campaign history records six Marines killed and seventeen wounded in the December 30 action. It describes the composition and strength of the attacking force as uncertain."
     ],
     "inventoryProvenance": {
       "sourceUrl": "https://www.ibiblio.org/hyperwar/USMC/USMC-Chron1935-1946/index.html#page64",
@@ -575089,7 +575134,7 @@
       "Marine Corps",
       "Navy"
     ],
-    "summary": "The Marine Corps history records the first aircraft reaching the Piva bomber field. Work continued and the strip was fully operational on December 30.",
+    "summary": "The Marine Corps history records the first aircraft reaching the Piva bomber field on December 19 while construction continued. The field known as Piva Uncle became available for staging on December 30.",
     "sources": [
       {
         "title": "U.S. Marine Corps, Isolation of Rabaul, the Koiari raid and the December advance",
@@ -575098,13 +575143,24 @@
       {
         "title": "U.S. Navy Bureau of Yards and Docks, Building the Navy’s Bases in World War II, Bougainville",
         "url": "https://www.ibiblio.org/hyperwar/USN/Building_Bases/bases-25.html"
+      },
+      {
+        "title": "John Miller, Jr., U.S. Army, Cartwheel, Expanding Into the Bismarck Archipelago",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-15.html"
+      },
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
       }
     ],
     "researchStatus": "listed",
     "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
-    "aliases": [],
+    "aliases": [
+      "Piva Uncle",
+      "Piva bomber strip"
+    ],
     "researchNotes": [
-      "The December 19 date is for the first aircraft, and December 30 dates completion. The separate Piva fighter field opened in January."
+      "The December 19 landing and December 30 staging date refer to successive stages at Piva Uncle. The other Piva strip, Piva Yoke, was ready in January."
     ]
   },
   {
@@ -580512,14 +580568,16 @@
     "id": "ww2-dec20-26-long-island-radar-landing-1943-12-26",
     "title": "Army engineers land on Long Island for a radar station",
     "startDate": "1943-12-26",
-    "endDate": null,
+    "endDate": "1943-12-27",
     "category": "operation",
     "conflict": "World War II",
     "location": "Long Island, Territory of New Guinea",
     "branches": [
-      "Army"
+      "Army",
+      "Australian forces",
+      "Navy"
     ],
-    "summary": "Company D of the 592nd Engineer Boat and Shore Regiment went ashore on Long Island to prepare a radar site as part of the Cape Gloucester operation.",
+    "summary": "Major Leonard Kaplan led Company D of the 592nd Engineer Boat and Shore Regiment and an Australian detachment to Long Island as part of the Cape Gloucester operation. Navy patrol boats carried the party across Vitiaz Strait on the night of December 26–27.",
     "sources": [
       {
         "title": "John Miller, Jr., U.S. Army, Cartwheel: The Reduction of Rabaul, Arawe and the landings in western New Britain",
@@ -580528,12 +580586,20 @@
       {
         "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
         "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, On to Sio, PDF page 18",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070062/document/5519391.PDF#page=18"
       }
     ],
     "researchStatus": "listed",
     "parentId": "ww2marine-1943-12-26-cape-gloucester-campaign",
-    "aliases": [],
-    "researchNotes": []
+    "aliases": [
+      "Long Island, Vitiaz Strait"
+    ],
+    "researchNotes": [
+      "The U.S. Army lists the landing with the December 26 operations. The Australian history places the arrival just after midnight on December 27. The date range includes the crossing."
+    ]
   },
   {
     "id": "ww2-dec20-26-11th-marines-artillery-ashore-1943-12-26",
@@ -580833,7 +580899,7 @@
     "branches": [
       "Marine Corps"
     ],
-    "summary": "Major Shinichi Takabe's troops pressed Conoley's Marines in heavy rain during the first night ashore. The Marines held and reinforcements reached them the next morning.",
+    "summary": "Major Shinichi Takabe's troops attacked Lieutenant Colonel Odell Conoley's 2nd Battalion, 7th Marines during its first night ashore. At dawn on December 27, Battery D of the 1st Special Weapons Battalion arrived on the threatened flank. The Japanese broke off the attack.",
     "sources": [
       {
         "title": "Bernard C. Nalty, U.S. Marine Corps, Cape Gloucester: The Green Inferno, establishing the beachhead",
@@ -580846,12 +580912,22 @@
       {
         "title": "John Miller, Jr., U.S. Army, Cartwheel: The Reduction of Rabaul, Arawe and the landings in western New Britain",
         "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-14.html"
+      },
+      {
+        "title": "Bernard C. Nalty, U.S. Marine Corps, Cape Gloucester, The Green Inferno",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-C-Gloucester/index.html"
+      },
+      {
+        "title": "Frank Hough and John Crown, U.S. Marine Corps, The Campaign on New Britain, chapter 6",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-6.html"
       }
     ],
     "researchStatus": "listed",
     "parentId": "ww2-dec20-26-conoley-yellow-beach-reinforcement-1943-12-26",
     "aliases": [],
-    "researchNotes": []
+    "researchNotes": [
+      "The battalion moved forward to Suicide Creek on December 27. The next night's fighting at the creek is recorded separately."
+    ]
   },
   {
     "id": "ww2-dec20-26-gloucester-19th-seabees-landing-1943-12-26",
@@ -580939,7 +581015,7 @@
     "branches": [
       "Marine Corps"
     ],
-    "summary": "Lieutenant Colonel Lewis B. Puller organized Marines to carry ammunition to Conoley's battalion. The party reached the defenders the following morning during the Japanese counterattack.",
+    "summary": "Lieutenant Colonel Lewis B. Puller organized carrying parties from the 7th Marines' Headquarters and Service Company to bring ammunition across the flooded swamp. Battery D joined the effort and reached Conoley's battalion as the fighting continued at dawn on December 27.",
     "sources": [
       {
         "title": "Bernard C. Nalty, U.S. Marine Corps, Cape Gloucester: The Green Inferno, establishing the beachhead",
@@ -580948,11 +581024,17 @@
       {
         "title": "U.S. Marine Corps historical monograph, The Campaign on New Britain, Cape Gloucester D-Day",
         "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-5.html"
+      },
+      {
+        "title": "Bernard C. Nalty, U.S. Marine Corps, Cape Gloucester, The Green Inferno",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-C-Gloucester/index.html"
       }
     ],
     "researchStatus": "listed",
     "parentId": "ww2-dec20-26-conoley-battalion-night-counterattack-1943-12-26",
-    "aliases": [],
+    "aliases": [
+      "Lewis B. Puller"
+    ],
     "researchNotes": []
   },
   {
@@ -581030,7 +581112,7 @@
     "branches": [
       "French forces"
     ],
-    "summary": "The opening attack by the French 2nd Moroccan Division's 8th Infantry failed on the first day. The regiment took Hills 1132 and 1478 the next day.",
+    "summary": "The 8th Moroccan Infantry of the French 2nd Moroccan Division opened the attack north of the Atina road on December 26. After a setback on the first day the regiment took Hills 1132 and 1478 on December 27. It continued up Mainarde Ridge in deep snow the next day.",
     "sources": [
       {
         "title": "U.S. Fifth Army, Fifth Army History, Part III, The Winter Line, scan page 62",
@@ -581047,8 +581129,12 @@
     ],
     "researchStatus": "listed",
     "parentId": "ww2-dec20-26-hill-910-moroccan-capture-1943-12-24",
-    "aliases": [],
-    "researchNotes": []
+    "aliases": [
+      "Mainarde Ridge"
+    ],
+    "researchNotes": [
+      "The follow-up attack on Hill 1190 is indexed on December 28."
+    ]
   },
   {
     "id": "ww2-dec20-26-chapultepec-u530-torpedoing-1943-12-26",
@@ -584593,5 +584679,3922 @@
     "researchNotes": [
       "December 12 is the local homecoming date. The Navy’s deployment summary does not date each action separately."
     ]
+  },
+  {
+    "id": "ww2-dec27-31-pailochi-yoyang-1943-12-27",
+    "title": "Fourteenth Air Force attacks Pailochi and the railway near Yoyang",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Pailochi and Yoyang, China",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Ten American fighters attacked the airfield buildings at Pailochi. Crews reported sinking a nearby river boat and destroying two locomotives north of Yoyang.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 274",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=274"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-phu-tho-dong-cuong-1943-12-27",
+    "title": "American fighters raid two airfields in northern Indochina",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Phu Tho and Dong Cuong, French Indochina",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Four American fighters crossed into northern Indochina, bombing the airfield at Phu Tho and attacking the landing ground at Dong Cuong.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 274",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=274"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-suichwan-raid-1943-12-27",
+    "title": "Japanese aircraft raid the American base at Suichwan",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Suichwan, China",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Thirty-six Japanese aircraft attacked Suichwan. The raid destroyed an American bomber, the alert building and fuel stores. American pilots claimed four victories and lost one fighter.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 274",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=274"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-gloucester-air-support-1943-12-27",
+    "title": "Fifth Air Force supports the Marine advance from the Yellow Beaches",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Cape Gloucester, New Britain",
+    "branches": [
+      "U.S. Army Air Forces",
+      "Marine Corps"
+    ],
+    "summary": "American light bombers struck Japanese positions in the Cape Gloucester beachhead as the 1st Marines advanced west toward the airfields.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 274",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=274"
+      },
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-12-26-cape-gloucester-campaign",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-new-britain-coast-1943-12-27",
+    "title": "Fifth Air Force raids New Britain’s south coast",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Rottock Bay to Riebeck Bay, New Britain",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "American medium bombers attacked villages and tracks between the two bays. Crews also struck barges moving along the southern shore.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 274",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=274"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "arawe-army-landing-1943",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-hoskins-1943-12-27",
+    "title": "Fifth Air Force bombers raid Hoskins airfield",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Hoskins, New Britain",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "American heavy bombers flew against the airfield at Hoskins on New Britain's north coast while other formations supported the fighting at Cape Gloucester.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 274",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=274"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-12-26-cape-gloucester-campaign",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-madang-alexishafen-1943-12-27",
+    "title": "Fifth Air Force strikes Madang, Alexishafen and the Bogia road",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Northeast coast of New Guinea",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Medium bombers attacked Madang and heavy bombers struck neighboring Alexishafen. American fighters attacked the coastal road farther north near Bogia.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 274",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=274"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-huon-peninsula-1943-12-27",
+    "title": "U.S. medium bombers attack the Huon coast",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Huon Peninsula, New Guinea",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Fifth Air Force crews attacked positions along the coast of the peninsula as Australian forces continued their advance beyond Finschhafen.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 274",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=274"
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, On to Sio, PDF page 16",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070062/document/5519391.PDF#page=16"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-oct16-31-finsch-counterattack-1943-10-16",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-zara-shipping-1943-12-27",
+    "title": "Twelfth Air Force attacks a vessel off Zara",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Off Zara (Zadar), Adriatic Sea",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "American medium bombers attacked a ship near Zara on the eastern Adriatic coast. The Army Air Forces chronology records no result.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 274",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=274"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-anagni-factory-1943-12-27",
+    "title": "Twelfth Air Force raids the railway and factory at Anagni",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Anagni, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "American aircraft struck both the factory and the railway at Anagni during a series of raids on transport links south of Rome.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 274",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=274"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-civitavecchia-harbor-1943-12-27",
+    "title": "U.S. aircraft strike the port and railway at Civitavecchia",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Civitavecchia, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Twelfth Air Force crews attacked the harbor and adjoining rail facilities on the Tyrrhenian coast northwest of Rome.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 274",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=274"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-pontecorvo-bridge-1943-12-27",
+    "title": "Twelfth Air Force attacks the Pontecorvo bridge",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Pontecorvo, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "American aircraft attacked the bridge at Pontecorvo in the Liri valley behind the German front facing Fifth Army.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 274",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=274"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-ligurian-viaducts-1943-12-27",
+    "title": "Fifteenth Air Force hits the Recco and Zoagli viaducts",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Recco and Zoagli, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "American medium bombers hit two viaducts along the Ligurian coast east of Genoa in the campaign against rail traffic in Italy.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 274",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=274"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-poggibonsi-attempt-1943-12-27",
+    "title": "Bombers miss the railway yards at Poggibonsi",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Poggibonsi, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Fifteenth Air Force crews attacked the railway yards in Tuscany. The American account records that the bombs missed the yards.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 274",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=274"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-buka-bombing-1943-12-27",
+    "title": "Navy and Army aircraft raid Buka",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Buka Passage, northern Solomon Islands",
+    "branches": [
+      "U.S. Army Air Forces",
+      "U.S. naval aviation"
+    ],
+    "summary": "Thirteenth Air Force bombers attacked the seaplane anchorage at Buka. Sixteen Army fighters also accompanied more than seventy Navy aircraft in attacks on positions around the base.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 274",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=274"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-kahili-kieta-1943-12-27",
+    "title": "American bombers strike Kahili and Kieta",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Bougainville, Solomon Islands",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Thirteenth Air Force medium bombers hit supplies at Kahili and a camp near Kieta. Kieta also came under fire from an American naval force that day.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 274",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=274"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-anir-barges-1943-12-27",
+    "title": "Thirteenth Air Force attacks barges in the Anir Islands",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Anir Islands, east of New Ireland",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "American aircraft attacked Japanese barges around the island of Ambitle and neighboring islands in the Anir group.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 274",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=274"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-rabaul-sweep-1943-12-27",
+    "title": "AirSols sends 49 fighters over Rabaul",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Rabaul, New Britain",
+    "branches": [
+      "U.S. Army Air Forces",
+      "Allied aviation"
+    ],
+    "summary": "The Allied air command in the Solomons sent a fighter formation over Rabaul after the Christmas raids. The Army Air Forces recorded seventeen victory claims.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 274",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=274"
+      },
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, the South Pacific air offensive",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-V-3.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec20-26-rabaul-december-offensive-opens-1943-12-23",
+    "aliases": [],
+    "researchNotes": [
+      "The Marine Corps history gives the size of the sweep as 49 aircraft. The Army Air Forces chronology gives an approximate figure of 40."
+    ]
+  },
+  {
+    "id": "ww2-dec27-31-eniwetok-photos-1943-12-27",
+    "title": "American aircrews photograph Eniwetok Atoll",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Eniwetok (Enewetak), Marshall Islands",
+    "branches": [
+      "Allied aviation"
+    ],
+    "summary": "The Pacific Fleet reported a completed photographic flight over the atoll. The crews saw ships in the lagoon and aircraft on Engebi Island.",
+    "sources": [
+      {
+        "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 98",
+        "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=98"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-pacific-nov15-21-operation-galvanic-landings-1943-11-20",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-hawkins-field-1943-12-27",
+    "title": "Japanese bombers raid Hawkins Field on Tarawa",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Betio, Tarawa Atoll, Gilbert Islands",
+    "branches": [
+      "Navy",
+      "Marine Corps",
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Two Japanese bombers attacked the American airfield on Betio. The Pacific Fleet reported that the raid caused no damage.",
+    "sources": [
+      {
+        "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 98",
+        "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=98"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-pacific-nov15-21-operation-galvanic-landings-1943-11-20",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-ledo-convoy-1943-12-27",
+    "title": "First convoy reaches Shingbwiyang over the Ledo Road",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "development",
+    "conflict": "World War II",
+    "location": "Shingbwiyang, Hukawng Valley, Burma",
+    "branches": [
+      "Army",
+      "Chinese forces"
+    ],
+    "summary": "Lewis Pick opened the military road from India to Shingbwiyang, and a convoy arrived that day. Two Chinese engineer regiments had helped the American road builders cut the route into northern Burma.",
+    "sources": [
+      {
+        "title": "Romanus and Sunderland, U.S. Army, Stilwell’s Command Problems, the fight for the northern Hukawng Valley",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Command/USA-CBI-Command-4.html"
+      },
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec20-26-stilwell-shingbwiyang-field-command-1943-12-21",
+    "aliases": [],
+    "researchNotes": [
+      "This marked the opening of the first section into Burma. Work on the overland route to China continued."
+    ]
+  },
+  {
+    "id": "ww2-dec27-31-taro-plain-1943-12-27",
+    "title": "Stilwell’s command gives the Chinese 65th Regiment the Taro Plain assignment",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Taro Plain and Hukawng Valley, Burma",
+    "branches": [
+      "Chinese forces",
+      "Army"
+    ],
+    "summary": "The 3rd Battalion of the Chinese 112th Infantry lost its commander and later withdrew. The reinforced 65th Regiment of the Chinese 22nd Division received the assignment to clear the Taro Plain and push into the Hukawng Valley.",
+    "sources": [
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      },
+      {
+        "title": "Romanus and Sunderland, U.S. Army, Stilwell’s Command Problems, the fight for the northern Hukawng Valley",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Command/USA-CBI-Command-4.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec20-26-stilwell-shingbwiyang-field-command-1943-12-21",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-kieta-1943-12-27",
+    "title": "Ainsworth’s cruisers bombard Kieta",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Kieta, Bougainville, Solomon Islands",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Rear Admiral Walden Ainsworth brought two cruisers and four destroyers off the east coast of Bougainville. After shelling the Kieta area the ships withdrew around the north end of Buka.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, The Official Chronology of the U.S. Navy in World War II, December 27–31, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      },
+      {
+        "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 96",
+        "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=96"
+      },
+      {
+        "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 97",
+        "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=97"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [],
+    "researchNotes": [
+      "The fleet estimate gives December 27 local time for the operation and logs its completion under December 26 in Hawaii."
+    ]
+  },
+  {
+    "id": "ww2-dec27-31-apc-15-1943-12-27",
+    "title": "Japanese air attack damages the coastal transport APc-15",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Off New Britain",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "The Navy recorded damage to the small transport APc-15 during the air attacks on shipping supporting the Cape Gloucester landings.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, The Official Chronology of the U.S. Navy in World War II, December 27–31, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      },
+      {
+        "title": "U.S. Coast Guard, The Coast Guard at War, the Arawe and Cape Gloucester landings",
+        "url": "https://www.ibiblio.org/hyperwar/USCG/VI-Pacific/USCG-VI-6.html"
+      },
+      {
+        "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 96",
+        "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=96"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-12-26-japanese-air-attack-on-the-cape-gloucester-fleet",
+    "aliases": [],
+    "researchNotes": [
+      "The Navy chronology dates the damage December 27. The Coast Guard history and the Pacific Fleet report group it with the attack that sank USS Brownson on December 26."
+    ]
+  },
+  {
+    "id": "ww2-dec27-31-flying-fish-1943-12-27",
+    "title": "USS Flying Fish sinks Kyuei Maru",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "South China Sea",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Flying Fish sank the Japanese fleet tanker Kyuei Maru in the northern South China Sea, west of Luzon.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, The Official Chronology of the U.S. Navy in World War II, December 27–31, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-gurnard-1943-12-27",
+    "title": "USS Gurnard damages Gokoku Maru",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Off southern Honshu, Japan",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Gurnard damaged the Japanese transport Gokoku Maru off the coast of Honshu. The ship had previously served as an armed merchant cruiser.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, The Official Chronology of the U.S. Navy in World War II, December 27–31, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-ray-1943-12-27",
+    "title": "USS Ray sinks the former Dutch tanker Semiramis",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Waters off Celebes (Sulawesi), Netherlands East Indies",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Ray sank Kyoko Maru near Celebes. The former Dutch merchant ship Semiramis was serving Japan as a fleet tanker.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, The Official Chronology of the U.S. Navy in World War II, December 27–31, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-tautog-1943-12-27",
+    "title": "USS Tautog damages Kimikawa Maru off Cape Shionomisaki",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Cape Shionomisaki, Honshu, Japan",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Tautog encountered the Japanese seaplane carrier Kimikawa Maru off the Kii Peninsula. The American attack damaged the ship.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, The Official Chronology of the U.S. Navy in World War II, December 27–31, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-jose-navarro-1943-12-27",
+    "title": "All aboard survive the sinking of the freighter Jose Navarro",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Indian Ocean, southwest of India",
+    "branches": [
+      "Navy",
+      "U.S. Merchant Marine"
+    ],
+    "summary": "A German submarine attacked the Calcutta-bound American freighter. Volunteers went back aboard to try to save the ship but had to leave before a second attack sank her. Of the 166 people aboard, one was injured.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, The Official Chronology of the U.S. Navy in World War II, December 27–31, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-gloucester-reinforcement-1943-12-27",
+    "title": "A second wave of troops and cargo reaches Cape Gloucester",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Cape Gloucester, New Britain",
+    "branches": [
+      "Navy",
+      "U.S. Coast Guard",
+      "Marine Corps"
+    ],
+    "summary": "The Coast Guard history records another 2,400 troops and 3,500 tons of cargo ashore on the second day. Heavy rain was already making it difficult to move supplies from the beaches to the advancing Marines.",
+    "sources": [
+      {
+        "title": "U.S. Coast Guard, The Coast Guard at War, the Arawe and Cape Gloucester landings",
+        "url": "https://www.ibiblio.org/hyperwar/USCG/VI-Pacific/USCG-VI-6.html"
+      },
+      {
+        "title": "Frank Hough and John Crown, U.S. Marine Corps, The Campaign on New Britain, chapter 6",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-6.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-12-26-cape-gloucester-campaign",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-shepherd-group-1943-12-27",
+    "title": "Shepherd takes charge of the Cape Gloucester beachhead",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Yellow Beaches, Cape Gloucester, New Britain",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "Brigadier General Lemuel Shepherd, the assistant division commander, took responsibility for the beachhead and shore parties while other elements of the 1st Marine Division advanced toward the airfields.",
+    "sources": [
+      {
+        "title": "Hough and Crown, U.S. Marine Corps, The Campaign on New Britain, chapter 7",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-7.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-12-26-cape-gloucester-campaign",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-suicide-creek-1943-12-27",
+    "title": "Seventh Marines reaches Suicide Creek under Japanese pressure",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "skirmish",
+    "conflict": "World War II",
+    "location": "Borgen Bay, Cape Gloucester, New Britain",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "The 2nd Battalion, 7th Marines advanced about 300 yards to the stream later called Suicide Creek. The Marines repulsed several attacks during the day after their first night of fighting on the beachhead.",
+    "sources": [
+      {
+        "title": "Frank Hough and John Crown, U.S. Marine Corps, The Campaign on New Britain, chapter 6",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-6.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec20-26-conoley-battalion-night-counterattack-1943-12-26",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-arawe-reinforcement-1943-12-27",
+    "title": "Company G of the 158th Infantry reinforces Arawe",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Arawe Peninsula, New Britain",
+    "branches": [
+      "Army",
+      "Navy"
+    ],
+    "summary": "Brigadier General Julian Cunningham asked for more troops after reports of Japanese movement toward the peninsula. Navy patrol boats brought Company G to reinforce the 112th Cavalry.",
+    "sources": [
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      },
+      {
+        "title": "John Miller, Jr., U.S. Army, CARTWHEEL, operations at Arawe, Cape Gloucester and Saidor",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-14.html"
+      },
+      {
+        "title": "Hough and Crown, U.S. Marine Corps, The Campaign on New Britain, chapter 9",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-9.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "arawe-army-landing-1943",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-walingai-kanomi-1943-12-27",
+    "title": "Allied aircrews strike Walingai and Kanomi ahead of the coastal advance",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Huon Peninsula, New Guinea",
+    "branches": [
+      "Allied aviation",
+      "Australian forces"
+    ],
+    "summary": "Thirty Allied aircraft attacked Walingai and Kanomi on the morning that the Australian 2/13th Battalion resumed the advance along the coast.",
+    "sources": [
+      {
+        "title": "David Dexter, The New Guinea Offensives, On to Sio, PDF page 16",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070062/document/5519391.PDF#page=16"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-oct16-31-finsch-counterattack-1943-10-16",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-ago-walingai-1943-12-27",
+    "title": "Australian 2/13th Battalion occupies Ago and Walingai",
+    "startDate": "1943-12-27",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Walingai and Tewae River, Huon Peninsula, New Guinea",
+    "branches": [
+      "Australian forces"
+    ],
+    "summary": "The 2/13th moved a day earlier than planned and entered both villages without opposition. By dusk the battalion held ground as far as the Tewae River, across Vitiaz Strait from the American landing on New Britain.",
+    "sources": [
+      {
+        "title": "David Dexter, The New Guinea Offensives, On to Sio, PDF page 16",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070062/document/5519391.PDF#page=16"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-oct16-31-finsch-counterattack-1943-10-16",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-yangtze-chihchow-1943-12-28",
+    "title": "Fourteenth Air Force attacks shipping near Chihchow",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Yangtze River near Chihchow, China",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "American crews reported sinking one cargo ship and damaging others at Chihchow. The Navy's chronology lists Heizan Maru, Unyo Maru and Koka Maru as lost to Army aircraft on the Yangtze that day.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      },
+      {
+        "title": "Robert J. Cressman, The Official Chronology of the U.S. Navy in World War II, December 27–31, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The Navy and Army Air Forces accounts differ on aircraft and losses. The river actions are grouped here because the sources do not establish which ship each crew attacked."
+    ]
+  },
+  {
+    "id": "ww2-dec27-31-yunchi-1943-12-28",
+    "title": "Fourteenth Air Force attacks a railway siding at Yunchi",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Yunchi, China",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Seven American fighters bombed a building at the Yunchi railway siding during the Fourteenth Air Force's operations in China.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-twentieth-fighter-group-1943-12-28",
+    "title": "The 20th Fighter Group enters operational service in England",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "development",
+    "conflict": "World War II",
+    "location": "England, United Kingdom",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "The 20th became the eleventh fighter group available for operations with the Eighth Air Force in Britain.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 274",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=274"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-ciampino-landing-grounds-1943-12-28",
+    "title": "Twelfth Air Force bombs the airfields at Ciampino",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Ciampino, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "American aircraft bombed the landing grounds southeast of Rome as part of a larger Allied air operation around the capital.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 274",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=274"
+      },
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-roccasecca-bridge-1943-12-28",
+    "title": "American aircraft attack the bridge and approaches to Roccasecca",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Roccasecca, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Twelfth Air Force crews bombed the bridge at Roccasecca and struck the road and railway east of the town.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 274",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=274"
+      },
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-civitavecchia-ships-1943-12-28",
+    "title": "Twelfth Air Force returns to Civitavecchia Harbor",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Civitavecchia, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "A second day of American attacks on the port extended to ships in the harbor as Allied aircraft raided the Rome area.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 274",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=274"
+      },
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec27-31-civitavecchia-harbor-1943-12-27",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-frosinone-sidings-1943-12-28",
+    "title": "U.S. aircraft bomb the railway west of Frosinone",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Frosinone, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Twelfth Air Force aircraft bombed the sidings west of Frosinone on the rail corridor between Rome and the front at Cassino.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 274",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=274"
+      },
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-anzio-port-1943-12-28",
+    "title": "Twelfth Air Force fighters attack Anzio Harbor",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Anzio, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "American fighters struck the harbor at Anzio on the coast south of Rome during the December fighting in Italy.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-atina-links-1943-12-28",
+    "title": "Twelfth Air Force strikes communications at Atina and Pontecorvo",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Atina and Pontecorvo, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "American fighter crews attacked transport links in the two towns on opposite sides of the approaches to Cassino.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-mapping-squadron-1943-12-28",
+    "title": "The 15th Combat Mapping Squadron begins Mediterranean operations",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "development",
+    "conflict": "World War II",
+    "location": "Mediterranean theater",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "The squadron began reconnaissance work for Fifteenth Air Force. On loan from the Mediterranean Allied photographic wing, it surveyed territory stretching from France to Greece.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec06-12-unified-allied-mediterranean-command-directive-effective-1943-12-10",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-rome-guidonia-centocelle-1943-12-28",
+    "title": "Fifteenth Air Force bombs Guidonia and Centocelle airfields",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Guidonia and Centocelle, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "American medium bombers attacked two airfields serving Rome. Other aircraft in the day's force of more than 100 medium bombers struck the railway near Orvieto.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-orvieto-rail-bridges-1943-12-28",
+    "title": "American bombers attack the rail bridges on both sides of Orvieto",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Orvieto, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Fifteenth Air Force crews struck the bridges north and south of Orvieto on the railway through central Italy.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-rimini-pesaro-1943-12-28",
+    "title": "Fifteenth Air Force attacks Rimini and Pesaro",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Rimini and Pesaro, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "More than 100 American heavy bombers attacked the Rimini rail yards. On the return flight crews struck the Foglia River bridge and a road and rail junction near Pesaro.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-vicenza-losses-1943-12-28",
+    "title": "The 376th Bombardment Group loses ten aircraft on the Vicenza mission",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Northern Italy, near Vicenza",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Fighters intercepted the American formation before it reached the Vicenza rail yards. Ten of the seventeen bombers dispatched were lost, including all six aircraft sent by the 512th Squadron.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      },
+      {
+        "title": "Sgt. Alisha Grezlik, U.S. Army Southern European Task Force, Africa, 80th anniversary of the December 28 air battle in northern Italy",
+        "url": "https://www.dvidshub.net/news/461015/strangers-strange-land-80th-anniversary-aerial-battle-northern-italy"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-bonis-kahili-1943-12-28",
+    "title": "Thirteenth Air Force raids supply areas at both ends of Bougainville",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Bonis and Kahili, Bougainville",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Fourteen American heavy bombers attacked the Bonis area in the north. Twenty-two medium bombers hit supplies at Kahili in southern Bougainville.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-rabaul-next-1943-12-28",
+    "title": "Allied fighters return to Rabaul for a second consecutive sweep",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Rabaul, New Britain",
+    "branches": [
+      "U.S. Army Air Forces",
+      "Allied aviation"
+    ],
+    "summary": "The Solomons air command sent another 45 fighters to Rabaul. The American chronology records more than twenty victories claimed during the day's fighting.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      },
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, the South Pacific air offensive",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-V-3.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec20-26-rabaul-december-offensive-opens-1943-12-23",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-maloelap-majuro-1943-12-28",
+    "title": "Seventh Air Force formations meet heavy opposition near Maloelap",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Maloelap and Majuro, Marshall Islands",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Japanese fighters intercepted American bombers from Canton and the Ellice Islands near Maloelap. Six aircraft from the Ellice Islands bombed Majuro. Pacific Fleet headquarters recorded two bombers lost and twelve damaged.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      },
+      {
+        "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 98",
+        "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=98"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-mili-two-raids-1943-12-28",
+    "title": "American aircraft from Makin and Tarawa raid Mili",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Mili (Mille) Atoll, Marshall Islands",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Eighteen dive bombers from Makin attacked with a fighter escort. Nine medium bombers from Tarawa followed. The Pacific Fleet recorded damage to five American aircraft during the attacks.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      },
+      {
+        "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 98",
+        "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=98"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-kwajalein-photos-1943-12-28",
+    "title": "Navy aircrews complete a photographic survey of Kwajalein",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Kwajalein Atoll, Marshall Islands",
+    "branches": [
+      "U.S. naval aviation"
+    ],
+    "summary": "Three Navy patrol bombers photographed the atoll with four planes escorting them. Japanese fighters intercepted the flight. The Pacific Fleet reported one American aircraft lost and two escorts damaged.",
+    "sources": [
+      {
+        "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 98",
+        "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=98"
+      },
+      {
+        "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 99",
+        "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=99"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-nauru-dawn-1943-12-28",
+    "title": "Navy aircraft from Tarawa raid Nauru at dawn",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Nauru, Central Pacific",
+    "branches": [
+      "U.S. naval aviation"
+    ],
+    "summary": "Navy patrol bombers attacked from Tarawa, starting two fires on Nauru. The Pacific Fleet reported damage to three American aircraft.",
+    "sources": [
+      {
+        "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 98",
+        "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=98"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-makin-air-raid-1943-12-28",
+    "title": "Japanese bombers return to Makin Atoll",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Makin Atoll, Gilbert Islands",
+    "branches": [
+      "U.S. Army Air Forces",
+      "Navy"
+    ],
+    "summary": "Three Japanese bombers approached the American base at Makin. Their bombs fell in the water and the American interception was unsuccessful.",
+    "sources": [
+      {
+        "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 98",
+        "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=98"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-pacific-nov15-21-operation-galvanic-landings-1943-11-20",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-tarung-river-1943-12-28",
+    "title": "Chinese 38th Division breaks through to the Tarung River",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "battle",
+    "conflict": "World War II",
+    "location": "Yupbang Ga, Hukawng Valley, Burma",
+    "branches": [
+      "Chinese forces",
+      "Army"
+    ],
+    "summary": "Three battalions of the 112th and 114th Regiments attacked the positions still blocking the crossing after the relief at Yupbang Ga. By afternoon Chinese troops had reached the river in two places. A Japanese counterattack that night failed.",
+    "sources": [
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      },
+      {
+        "title": "Romanus and Sunderland, U.S. Army, Stilwell’s Command Problems, the fight for the northern Hukawng Valley",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Command/USA-CBI-Command-4.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec20-26-yupbang-ga-relief-1943-12-24",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-hill-1190-1943-12-28",
+    "title": "Moroccan infantry takes Hill 1190 on Mainarde Ridge",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "battle",
+    "conflict": "World War II",
+    "location": "Mainarde Ridge, Italy",
+    "branches": [
+      "French forces"
+    ],
+    "summary": "The 8th Moroccan Infantry continued the U.S. Fifth Army's advance through deep snow and took Hill 1190. Weather and supply problems brought the attack to a halt the following day.",
+    "sources": [
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      },
+      {
+        "title": "U.S. Fifth Army, Fifth Army History, Part III, The Winter Line, scan page 62",
+        "url": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=62"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec20-26-mainarde-ridge-opening-assault-1943-12-26",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-americal-sector-1943-12-28",
+    "title": "Americal Division assumes command of the eastern Torokina sector",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Cape Torokina, Bougainville",
+    "branches": [
+      "Army",
+      "Marine Corps"
+    ],
+    "summary": "Major General John Hodge of the Americal Division relieved Major General Allen Turnage of the 3rd Marine Division in the eastern sector. The Army's 37th Infantry Division continued to hold the western part of the beachhead.",
+    "sources": [
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      },
+      {
+        "title": "U.S. Marine Corps, Top of the Ladder, Marine Operations in the Northern Solomons",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-C-NSol/index.html"
+      },
+      {
+        "title": "John Miller, Jr., U.S. Army, Cartwheel: The Reduction of Rabaul, the Allied fighter and bomber offensive",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-13.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec20-26-americal-first-echelon-arrives-1943-12-25",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-ibu-outpost-1943-12-28",
+    "title": "Fiji Infantry Regiment crosses Bougainville to establish the Ibu outpost",
+    "startDate": "1943-12-28",
+    "endDate": "1943-12-30",
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Numa Numa Trail and Ibu, Bougainville",
+    "branches": [
+      "Fiji Infantry Regiment",
+      "Army"
+    ],
+    "summary": "A detachment of the 1st Battalion, Fiji Infantry Regiment left the American beachhead on December 28 and reached Ibu on December 30. The patrol reported Japanese movements east of the mountains to U.S. corps headquarters and received supplies by air.",
+    "sources": [
+      {
+        "title": "John Miller, Jr., U.S. Army, Cartwheel: The Reduction of Rabaul, the Allied fighter and bomber offensive",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-13.html"
+      },
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [],
+    "researchNotes": [
+      "The patrol also cleared a landing strip for light aircraft. The Army campaign history gives no separate completion date for the strip."
+    ]
+  },
+  {
+    "id": "ww2-dec27-31-navarro-rescue-1943-12-28",
+    "title": "Rajputana rescues the survivors of Jose Navarro",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Indian Ocean and Cochin, India",
+    "branches": [
+      "Royal Indian Navy",
+      "Navy",
+      "U.S. Merchant Marine"
+    ],
+    "summary": "The Royal Indian Navy's Rajputana recovered the freighter's 46 merchant sailors, 34 Navy Armed Guard members and 86 troops. The rescue ship took them to Cochin.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, The Official Chronology of the U.S. Navy in World War II, December 27–31, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec27-31-jose-navarro-1943-12-27",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-robert-hoke-1943-12-28",
+    "title": "RAF rescue boat saves the crew of Robert F. Hoke",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Arabian Sea off Oman",
+    "branches": [
+      "Navy",
+      "U.S. Merchant Marine",
+      "Royal Air Force",
+      "British forces"
+    ],
+    "summary": "A Japanese submarine disabled the U.S. freighter on passage from Abadan to Mombasa. The Navy Armed Guard stayed aboard while the merchant crew evacuated. After a failed attempt to get the ship moving again, an RAF boat rescued all 68 men. HMS Masterful later towed the freighter to Aden. She never returned to service.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, The Official Chronology of the U.S. Navy in World War II, December 27–31, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-kamaole-1943-12-28",
+    "title": "Navy establishes an amphibious training base at Kamaole",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "development",
+    "conflict": "World War II",
+    "location": "Kamaole, Maui, Territory of Hawaii",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "The Navy formally established its Amphibious Training Base at Kamaole on the southwest coast of Maui.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, The Official Chronology of the U.S. Navy in World War II, December 27–31, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-muskallunge-1943-12-28",
+    "title": "USS Muskallunge encounters a Japanese convoy",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Caroline Islands, western Pacific Ocean",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Muskallunge attacked a Japanese convoy west of Truk in the Caroline Islands. The Navy recorded the attack as unsuccessful.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, The Official Chronology of the U.S. Navy in World War II, December 27–31, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-katsura-maru-1943-12-28",
+    "title": "Navy patrol aircraft attacks Katsura Maru",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Off Kwajalein Atoll, Marshall Islands",
+    "branches": [
+      "U.S. naval aviation"
+    ],
+    "summary": "An American patrol aircraft attacked the Japanese net tender Katsura Maru off Kwajalein. The Navy account gives no damage assessment.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, The Official Chronology of the U.S. Navy in World War II, December 27–31, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-biscay-1943-12-28",
+    "title": "U.S. Navy aircrews help British cruisers intercept a German flotilla in the Bay of Biscay",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Bay of Biscay, Atlantic Ocean",
+    "branches": [
+      "U.S. naval aviation",
+      "British forces"
+    ],
+    "summary": "A patrol from U.S. Navy squadron VB-105 sighted eleven German vessels returning from an unsuccessful rendezvous with a blockade runner. Six aircraft from VB-105 and VB-103 attacked. Reports from the air brought HMS Glasgow and HMS Enterprise into contact with the flotilla. The cruisers sank three German ships.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, The Official Chronology of the U.S. Navy in World War II, December 27–31, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      },
+      {
+        "title": "National Maritime Museum of Ireland, MV Kerlogue and the Bay of Biscay rescue",
+        "url": "https://www.mariner.ie/Exhibition/mv-kerlogue/"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "British and Spanish ships recovered survivors. The National Maritime Museum of Ireland credits the neutral Irish freighter Kerlogue with rescuing 168 sailors."
+    ]
+  },
+  {
+    "id": "ww2-dec27-31-suicide-creek-night-1943-12-28",
+    "title": "Seventh Marines holds the creek line during a tropical storm",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "battle",
+    "conflict": "World War II",
+    "location": "Suicide Creek, Cape Gloucester, New Britain",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "Before dawn Major Shinichi Takabe's battalion made two more attempts to break through the 2nd Battalion, 7th Marines. The line held and the Japanese withdrew across the creek by daylight.",
+    "sources": [
+      {
+        "title": "Frank Hough and John Crown, U.S. Marine Corps, The Campaign on New Britain, chapter 6",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-6.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec27-31-suicide-creek-1943-12-27",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-hells-point-air-1943-12-28",
+    "title": "Fifth Air Force supports the assault on Hell’s Point",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Hell’s Point, Cape Gloucester, New Britain",
+    "branches": [
+      "U.S. Army Air Forces",
+      "Marine Corps"
+    ],
+    "summary": "Aircraft from New Guinea attacked the positions ahead of the 1st Marines during the morning. The infantry resumed the advance toward the point later that morning.",
+    "sources": [
+      {
+        "title": "Frank Hough and John Crown, U.S. Marine Corps, The Campaign on New Britain, chapter 6",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-6.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-12-27-marine-assault-on-hell-s-point",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-company-a-1943-12-28",
+    "title": "Company A fights inland from Hell’s Point",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "skirmish",
+    "conflict": "World War II",
+    "location": "Cape Gloucester, New Britain",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "While the 3rd Battalion fought along the beach, Company A of the 1st Marines came under fire in a clearing inland. The company withdrew toward the coast during the afternoon as its ammunition ran low.",
+    "sources": [
+      {
+        "title": "Frank Hough and John Crown, U.S. Marine Corps, The Campaign on New Britain, chapter 6",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-6.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-12-27-marine-assault-on-hell-s-point",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-blue-beach-1943-12-28",
+    "title": "The capture of Hell’s Point opens Blue Beach for resupply",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Blue Beach, Cape Gloucester, New Britain",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "Floods had damaged bridges along the coastal road and hindered the evacuation of wounded men. The capture of the point gave the Marines a landing beach closer to the advancing infantry and a way to bring supplies forward by water.",
+    "sources": [
+      {
+        "title": "Frank Hough and John Crown, U.S. Marine Corps, The Campaign on New Britain, chapter 6",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-6.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-12-27-marine-assault-on-hell-s-point",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-fifth-released-1943-12-28",
+    "title": "Krueger releases the 5th Marines for Cape Gloucester",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "New Guinea and New Britain",
+    "branches": [
+      "Army",
+      "Marine Corps"
+    ],
+    "summary": "General Walter Krueger released the reinforced 5th Marines from the Sixth Army reserve in response to requests from Major General William Rupertus. The regiment had been held for other possible landings.",
+    "sources": [
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      },
+      {
+        "title": "Frank Hough and John Crown, U.S. Marine Corps, The Campaign on New Britain, chapter 6",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-6.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-12-26-cape-gloucester-campaign",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-tauali-patrol-1943-12-28",
+    "title": "Three-man Marine patrol encounters Japanese troops near Green Beach",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "skirmish",
+    "conflict": "World War II",
+    "location": "Tauali, New Britain",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "A patrol working ahead of Company E, 2nd Battalion, 1st Marines encountered two groups of Japanese troops on the trail back toward the beachhead. One Marine was lost during the withdrawal.",
+    "sources": [
+      {
+        "title": "Frank Hough and John Crown, U.S. Marine Corps, The Campaign on New Britain, chapter 6",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-6.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec20-26-green-beach-stoneface-landing-1943-12-26",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-arawe-perimeter-1943-12-28",
+    "title": "112th Cavalry holds the Arawe perimeter against renewed pressure",
+    "startDate": "1943-12-28",
+    "endDate": "1943-12-29",
+    "category": "battle",
+    "conflict": "World War II",
+    "location": "Arawe Peninsula, New Britain",
+    "branches": [
+      "Army"
+    ],
+    "summary": "The Army records two daylight attacks on the beachhead, one on December 28 and another on December 29. The American line held as Japanese reinforcements arrived in the area.",
+    "sources": [
+      {
+        "title": "John Miller, Jr., U.S. Army, CARTWHEEL, operations at Arawe, Cape Gloucester and Saidor",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-14.html"
+      },
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      },
+      {
+        "title": "Hough and Crown, U.S. Marine Corps, The Campaign on New Britain, chapter 9",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-9.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "arawe-army-landing-1943",
+    "aliases": [],
+    "researchNotes": [
+      "The Marine Corps history gives a different account. It places the junction of the two Japanese battalions on December 28 and reports a decision to avoid another assault on the main line."
+    ]
+  },
+  {
+    "id": "ww2-dec27-31-blucher-point-1943-12-28",
+    "title": "Australian patrol makes contact at Kanomi and Blucher Point",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "skirmish",
+    "conflict": "World War II",
+    "location": "Kanomi and Blucher Point, Huon Peninsula, New Guinea",
+    "branches": [
+      "Australian forces"
+    ],
+    "summary": "A Japanese rearguard fired on the leading patrol of the 2/13th Battalion just short of Kanomi. Two Australian companies engaged troops withdrawing around Blucher Point. Uncertain supplies then halted the advance for two days.",
+    "sources": [
+      {
+        "title": "David Dexter, The New Guinea Offensives, On to Sio, PDF page 16",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070062/document/5519391.PDF#page=16"
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, On to Sio, PDF page 17",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070062/document/5519391.PDF#page=17"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-oct16-31-finsch-counterattack-1943-10-16",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-saidor-embarkation-1943-12-28",
+    "title": "Task Force Michaelmas moves to the embarkation beaches",
+    "startDate": "1943-12-28",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Goodenough Island, New Guinea",
+    "branches": [
+      "Army",
+      "Navy"
+    ],
+    "summary": "Brigadier General Clarence Martin received word that the American landing at Saidor would probably take place on January 2. The troops began the eighteen-mile move from their assembly area to the loading point in heavy rain.",
+    "sources": [
+      {
+        "title": "John Miller, Jr., U.S. Army, CARTWHEEL, operations at Arawe, Cape Gloucester and Saidor",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-14.html"
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, On to Sio, PDF page 18",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070062/document/5519391.PDF#page=18"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec13-19-macarthur-orders-saidor-and-krueger-forms-michaelmas-1943-12-17",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-hsipaw-railway-1943-12-29",
+    "title": "Fourteenth Air Force raids rail traffic around Hsipaw",
+    "startDate": "1943-12-29",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Hsipaw, Mansam Falls and Hopong, Burma",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Four American fighters attacked the station, yards and town at Hsipaw. The crews also struck freight cars along the line toward Mansam Falls and the yards at Hopong.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-wuhu-1943-12-29",
+    "title": "U.S. bombers attack river traffic southwest of Wuhu",
+    "startDate": "1943-12-29",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Yangtze River southwest of Wuhu, China",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Three Fourteenth Air Force bombers reported sinking two vessels southwest of Wuhu. The U.S. Navy lists the cargo ship Kakuzan Maru and transport Daitei Maru as American air victories on the middle Yangtze that day.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      },
+      {
+        "title": "Robert J. Cressman, The Official Chronology of the U.S. Navy in World War II, December 27–31, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The later naval account does not identify the individual aircraft involved."
+    ]
+  },
+  {
+    "id": "ww2-dec27-31-gloucester-airfield-support-1943-12-29",
+    "title": "More than 120 Fifth Air Force bombers support the capture of Cape Gloucester’s airfields",
+    "startDate": "1943-12-29",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Cape Gloucester, New Britain",
+    "branches": [
+      "U.S. Army Air Forces",
+      "Marine Corps"
+    ],
+    "summary": "American heavy and medium bombers attacked Japanese positions on the day the 1st Marines reached the airfield complex.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      },
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-12-29-capture-of-the-cape-gloucester-airfields",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-madang-sio-1943-12-29",
+    "title": "Fifth Air Force raids Madang and the Sio area",
+    "startDate": "1943-12-29",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Madang and Sio, New Guinea",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "American medium bombers attacked Madang. Farther east, heavy bombers struck Japanese camps and communications near Sio.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-oct16-31-finsch-counterattack-1943-10-16",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-manokwari-1943-12-29",
+    "title": "American bombers reach Manokwari",
+    "startDate": "1943-12-29",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Manokwari, Netherlands New Guinea",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "A small Fifth Air Force raid reached Manokwari on the north coast of western New Guinea. Crews bombed the town and shipping in the area.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-peljesac-vessel-1943-12-29",
+    "title": "American fighters attack shipping off the Pelješac Peninsula",
+    "startDate": "1943-12-29",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Pelješac Peninsula, occupied Yugoslavia",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Twelfth Air Force fighters attacked a vessel along the north side of the peninsula on the Dalmatian coast.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-anagni-ferentino-1943-12-29",
+    "title": "Twelfth Air Force raids the stations at Anagni and Ferentino",
+    "startDate": "1943-12-29",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Anagni and Ferentino, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "American aircraft attacked neighboring stations on the rail line running southeast from Rome through the Sacco valley.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-civitavecchia-yards-1943-12-29",
+    "title": "U.S. aircraft return to the Civitavecchia waterfront and rail yard",
+    "startDate": "1943-12-29",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Civitavecchia, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Twelfth Air Force crews extended the series of attacks on Civitavecchia into a third day, bombing the harbor and the rail yard.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec27-31-civitavecchia-harbor-1943-12-27",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-aquino-trucks-1943-12-29",
+    "title": "Twelfth Air Force attacks a truck park near Aquino",
+    "startDate": "1943-12-29",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Aquino, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "American aircrews struck a concentration of trucks near Aquino in the Liri valley west of Cassino.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-certaldo-poggibonsi-1943-12-29",
+    "title": "Fifteenth Air Force attacks rail facilities in the Elsa valley",
+    "startDate": "1943-12-29",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Certaldo and Poggibonsi, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Medium bombers struck a bridge and the railway yards at Certaldo. Crews also attacked the yards at Poggibonsi again, two days after the previous attempt.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-bucine-viaduct-1943-12-29",
+    "title": "Fifteenth Air Force strikes the Bucine viaduct",
+    "startDate": "1943-12-29",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Bucine, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "American medium bombers hit the viaduct at Bucine on the railway between Florence and Arezzo.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-orvieto-northwest-1943-12-29",
+    "title": "American bombers return to Orvieto",
+    "startDate": "1943-12-29",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Orvieto, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "A day after the raids on the two railway approaches, Fifteenth Air Force crews attacked a bridge on the northwestern side of Orvieto.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec27-31-orvieto-rail-bridges-1943-12-28",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-ferrara-rimini-1943-12-29",
+    "title": "American heavy bombers strike the Ferrara and Rimini rail yards",
+    "startDate": "1943-12-29",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Ferrara and Rimini, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Fifteenth Air Force formations bombed the marshalling yards at Ferrara in the Po valley and returned to the rail complex at Rimini on the Adriatic.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-katori-maru-1943-12-29",
+    "title": "Army aircrew attacks the cargo ship Katori Maru",
+    "startDate": "1943-12-29",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Marshall Islands, Central Pacific",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "An American heavy bomber attacked Katori Maru while the Japanese cargo ship was bound for Truk. The Navy chronology records the encounter without a sinking.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, The Official Chronology of the U.S. Navy in World War II, December 27–31, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-tarung-strongpoint-1943-12-29",
+    "title": "Chinese troops take another position on the Tarung River",
+    "startDate": "1943-12-29",
+    "endDate": null,
+    "category": "skirmish",
+    "conflict": "World War II",
+    "location": "Tarung River near Yupbang Ga, Burma",
+    "branches": [
+      "Chinese forces"
+    ],
+    "summary": "The Chinese 38th Division took the position from which Japanese troops had counterattacked during the night. Survivors scattered into smaller groups. One Japanese position held out into January.",
+    "sources": [
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      },
+      {
+        "title": "Romanus and Sunderland, U.S. Army, Stilwell’s Command Problems, the fight for the northern Hukawng Valley",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Command/USA-CBI-Command-4.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec27-31-tarung-river-1943-12-28",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-monna-casale-1943-12-29",
+    "title": "Moroccan troops take the eastern heights of Monte Monna Casale",
+    "startDate": "1943-12-29",
+    "endDate": null,
+    "category": "battle",
+    "conflict": "World War II",
+    "location": "Monte Monna Casale, Italy",
+    "branches": [
+      "French forces"
+    ],
+    "summary": "The 5th Moroccan Infantry, fighting in Fifth Army's VI Corps south of the Atina road, took three heights at the east end of the mountain. The regiment dug in when it could advance no farther.",
+    "sources": [
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      },
+      {
+        "title": "U.S. Fifth Army, Fifth Army History, Part III, The Winter Line, scan page 62",
+        "url": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=62"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-san-vittore-1943-12-29",
+    "title": "36th Division patrols enter San Vittore and withdraw",
+    "startDate": "1943-12-29",
+    "endDate": null,
+    "category": "skirmish",
+    "conflict": "World War II",
+    "location": "San Vittore del Lazio, Italy",
+    "branches": [
+      "Army"
+    ],
+    "summary": "Three days after the capture of Morello Hill, American combat patrols and a reinforced company fought their way into San Vittore. German troops retained the heights north of town and forced the Americans out.",
+    "sources": [
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      },
+      {
+        "title": "U.S. Fifth Army, Fifth Army History, Part III, The Winter Line, scan page 60",
+        "url": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=60"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-monte-sammucro-1943",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-partridge-1943-12-29",
+    "title": "No. 9 Commando lands near the Garigliano in Operation Partridge",
+    "startDate": "1943-12-29",
+    "endDate": "1943-12-30",
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Garigliano River mouth and Minturnae, Italy",
+    "branches": [
+      "British forces"
+    ],
+    "summary": "Serving with Fifth Army's British 10 Corps, No. 9 Commando sailed from Pozzuoli on December 29 and landed just after midnight. The commandos reached Monte d’Argento and the Roman amphitheater at Minturnae before withdrawing at dawn. The raiding force took twenty prisoners.",
+    "sources": [
+      {
+        "title": "U.S. Fifth Army, Fifth Army History, Part III, The Winter Line, scan page 62",
+        "url": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=62"
+      },
+      {
+        "title": "U.S. Fifth Army, Fifth Army History, Part III, The Winter Line, scan page 63",
+        "url": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=63"
+      },
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-guards-crossing-1943-12-29",
+    "title": "British Guards join the Garigliano raid",
+    "startDate": "1943-12-29",
+    "endDate": "1943-12-30",
+    "category": "skirmish",
+    "conflict": "World War II",
+    "location": "Garigliano River and Highway 7, Italy",
+    "branches": [
+      "British forces"
+    ],
+    "summary": "The 2nd Scots Guards crossed the river near its mouth while the 3rd Coldstream Guards attacked German troops in houses at the south end of the destroyed Highway 7 bridge. Both actions supported Fifth Army's coastal raid.",
+    "sources": [
+      {
+        "title": "U.S. Fifth Army, Fifth Army History, Part III, The Winter Line, scan page 62",
+        "url": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=62"
+      },
+      {
+        "title": "U.S. Fifth Army, Fifth Army History, Part III, The Winter Line, scan page 63",
+        "url": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=63"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec27-31-partridge-1943-12-29",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-anvil-1943-12-29",
+    "title": "U.S. Seventh Army receives the objectives for Operation Anvil",
+    "startDate": "1943-12-29",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Allied Force Headquarters, North Africa",
+    "branches": [
+      "Army"
+    ],
+    "summary": "Allied Force Headquarters briefed the U.S. Seventh Army planning staff on the objectives of the proposed Allied landings in southern France under the name Anvil.",
+    "sources": [
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-silversides-1943-12-29",
+    "title": "USS Silversides sinks three ships off Palau",
+    "startDate": "1943-12-29",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Off Palau, western Pacific Ocean",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Silversides attacked a southbound convoy, sinking Tenposan Maru, Shichisei Maru and Ryuto Maru. A fourth ship, Bichu Maru, was damaged.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, The Official Chronology of the U.S. Navy in World War II, December 27–31, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      },
+      {
+        "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 98",
+        "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=98"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The initial report allowed for a possible fourth sinking. The later Navy chronology identifies three vessels sunk and one damaged."
+    ]
+  },
+  {
+    "id": "ww2-dec27-31-fifth-lands-1943-12-29",
+    "title": "The 5th Marines lands at two beaches in heavy weather",
+    "startDate": "1943-12-29",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Yellow Beach 2 and Blue Beach, Cape Gloucester, New Britain",
+    "branches": [
+      "Marine Corps",
+      "Navy"
+    ],
+    "summary": "A change of landing place reached only part of Colonel John Selden's advance force. Some of the 1st and 2nd Battalions landed with Selden at Blue Beach. Others came ashore at Yellow Beach 2 and moved forward by truck and on foot.",
+    "sources": [
+      {
+        "title": "Frank Hough and John Crown, U.S. Marine Corps, The Campaign on New Britain, chapter 6",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-6.html"
+      },
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      },
+      {
+        "title": "Bernard C. Nalty, U.S. Marine Corps, Cape Gloucester, The Green Inferno",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-C-Gloucester/index.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec27-31-fifth-released-1943-12-28",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-walt-airstrip-1943-12-29",
+    "title": "Walt’s Marines reach the center of Airstrip No. 2",
+    "startDate": "1943-12-29",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Cape Gloucester, New Britain",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "Lieutenant Colonel Lewis Walt's 2nd Battalion, 5th Marines worked inland through swamp and jungle. The battalion reached the center of the runway after the 1st Marines arrived at its eastern end. Major William Barba's following battalion spent the night separated from Walt's men.",
+    "sources": [
+      {
+        "title": "Frank Hough and John Crown, U.S. Marine Corps, The Campaign on New Britain, chapter 6",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-6.html"
+      },
+      {
+        "title": "Bernard C. Nalty, U.S. Marine Corps, Cape Gloucester, The Green Inferno",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-C-Gloucester/index.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-12-29-capture-of-the-cape-gloucester-airfields",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-company-c-shore-1943-12-29",
+    "title": "Company C patrol clashes with Japanese troops beside the airfield",
+    "startDate": "1943-12-29",
+    "endDate": null,
+    "category": "skirmish",
+    "conflict": "World War II",
+    "location": "Cape Gloucester, New Britain",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "A patrol of Company C, 1st Marines fought a small Japanese party in the jungle beside the beach. The rest of the battalion met little opposition on its approach to the main runway.",
+    "sources": [
+      {
+        "title": "Frank Hough and John Crown, U.S. Marine Corps, The Campaign on New Britain, chapter 6",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-6.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-12-29-capture-of-the-cape-gloucester-airfields",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-saidor-orders-1943-12-29",
+    "title": "Task Force Michaelmas issues the orders for Saidor",
+    "startDate": "1943-12-29",
+    "endDate": "1943-12-30",
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Goodenough Island, New Guinea",
+    "branches": [
+      "Army",
+      "Navy"
+    ],
+    "summary": "The task force issued its formal orders on December 29. The following day Martin received confirmation of the January 2 landing date and revised the embarkation arrangements when one fewer fast transport became available.",
+    "sources": [
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      },
+      {
+        "title": "John Miller, Jr., U.S. Army, CARTWHEEL, operations at Arawe, Cape Gloucester and Saidor",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-14.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec13-19-macarthur-orders-saidor-and-krueger-forms-michaelmas-1943-12-17",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-monywa-1943-12-30",
+    "title": "Tenth Air Force bombs Monywa",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Monywa, Burma",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Twenty American heavy bombers attacked the town on the Chindwin River. The railway facilities were among the places hit.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec13-19-eastern-air-command-organizes-new-delhi-1943-12-15",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-suichwan-return-1943-12-30",
+    "title": "Japanese fighters return to Suichwan airfield",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Suichwan, China",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Eight Japanese aircraft attacked under cover of twelve others and destroyed two American planes on the ground. Eight American fighters intercepted the departing formation and reported three victories.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec27-31-suichwan-raid-1943-12-27",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-gloucester-consolidation-1943-12-30",
+    "title": "Fifth Air Force attacks positions around the Cape Gloucester airfields",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Cape Gloucester, New Britain",
+    "branches": [
+      "U.S. Army Air Forces",
+      "Marine Corps"
+    ],
+    "summary": "American light bombers struck Japanese positions in the Cape Gloucester area as the Marines secured the airfields they had entered the day before.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      },
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-12-29-capture-of-the-cape-gloucester-airfields",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-madang-fighters-1943-12-30",
+    "title": "American fighters and bombers return to Madang and Alexishafen",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Madang and Alexishafen, New Guinea",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Heavy and medium bombers attacked both coastal bases. Fifth Air Force fighters also struck positions around Madang.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-sio-vincke-1943-12-30",
+    "title": "Fifth Air Force attacks coastal traffic and camps near Sio",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Sio to Vincke Point, Huon Peninsula, New Guinea",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "American bombers raided Sio as fighter crews attacked barges along the Huon coast and huts on the stretch between Sio and Vincke Point.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-oct16-31-finsch-counterattack-1943-10-16",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-ludwigshafen-1943-12-30",
+    "title": "Eighth Air Force raids the Ludwigshafen oil works",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Ludwigshafen, Germany",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "More than 600 American heavy bombers took part in Mission 169 against the oil works on the Rhine. The Eighth Air Force lost 23 bombers on the mission.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      },
+      {
+        "title": "The Army Air Forces in World War II, volume II, appendix on Eighth Air Force heavy bomber missions, nos. 169 and 171",
+        "url": "https://www.ibiblio.org/hyperwar/AAF/II/AAF-II-appendix.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-saint-omer-1943-12-30",
+    "title": "Weather curtails Ninth Air Force raids over northern France",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Saint-Omer and the northern French coast, occupied France",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "About 100 American medium bombers attacked the Saint-Omer airfield and sites along the coast. Poor weather forced roughly as many crews to turn back.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 275",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=275"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-zara-port-1943-12-30",
+    "title": "Twelfth Air Force bombs the port and railway at Zara",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Zara (Zadar), Adriatic coast",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "American bombers hit the waterfront, railway station and junction at Zara. The Army Air Forces also recorded hits on repair shops and a warehouse.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-crkvice-shipping-1943-12-30",
+    "title": "Twelfth Air Force hits vessels at Crkvice",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Crkvice, occupied Yugoslavia",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "The Twelfth Air Force reported hits on vessels at Crkvice during its operations along the eastern shore of the Adriatic.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-atina-sant-elia-1943-12-30",
+    "title": "American aircraft bomb Atina and Sant’Elia Fiumerapido",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Atina and Sant’Elia Fiumerapido, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Twelfth Air Force bombers struck Atina north of Cassino. The day's attacks extended to the town of Sant’Elia Fiumerapido closer to the Fifth Army front.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-chieti-support-1943-12-30",
+    "title": "Twelfth Air Force supports the ground fighting near Miglianico",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Chieti and Miglianico, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "American fighter crews flew in support of Allied troops fighting inland from the Adriatic between Chieti and Miglianico.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-ferentino-frosinone-1943-12-30",
+    "title": "American air raids reach Ferentino and the Frosinone sidings",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Ferentino and Frosinone, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Twelfth Air Force aircraft bombed the town of Ferentino and returned to the railway sidings near Frosinone.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-arce-minturno-1943-12-30",
+    "title": "Twelfth Air Force attacks positions at Arce and Minturno",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Arce and Minturno, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "American aircraft struck German positions near Arce in the Liri valley and west of Minturno near the coast.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-rimini-air-losses-1943-12-30",
+    "title": "Fifteenth Air Force loses two bombers on the Rimini raid",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Rimini, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "American heavy bombers returned to the Rimini marshalling yards for a third consecutive day. Two bombers failed to return from the mission.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-padua-1943-12-30",
+    "title": "Fifteenth Air Force bombs the Padua rail yards",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Padua and Vicenza, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "American heavy bombers struck the railway yards at Padua. The bombers and their escorts fought Axis fighters over the area between Padua and Vicenza.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-borgo-viareggio-1943-12-30",
+    "title": "American bombers strike Borgo San Lorenzo and Viareggio",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Tuscany, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Fifteenth Air Force medium bombers hit the railway yards and viaduct at Borgo San Lorenzo and the rail yards at the coastal town of Viareggio.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-roccasecca-junction-1943-12-30",
+    "title": "Fifteenth Air Force attacks a road junction at Roccasecca",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Roccasecca, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Medium bombers hit the road junction near Roccasecca two days after Twelfth Air Force crews had attacked the nearby bridge and rail line.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-kahili-camps-1943-12-30",
+    "title": "Thirteenth Air Force bombs Kahili and nearby camps",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Kahili, Bougainville",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Sixteen heavy bombers and thirty-five medium bombers attacked the base at Kahili and nearby Japanese quarters and supply areas.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-tobera-rabaul-1943-12-30",
+    "title": "Thirteenth Air Force strikes Rabaul shipping and Tobera airfield",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Rabaul and Tobera, New Britain",
+    "branches": [
+      "U.S. Army Air Forces",
+      "Allied aviation"
+    ],
+    "summary": "Nineteen American heavy bombers attacked shipping at Rabaul and the airfield at Tobera. Escort pilots claimed twelve Japanese aircraft in the ensuing combat. The Navy also recorded the loss of the Japanese guard vessel Ukui Maru to U.S. aircraft off Rabaul that day.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      },
+      {
+        "title": "U.S. Marine Corps, Isolation of Rabaul, the South Pacific air offensive",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-V-3.html"
+      },
+      {
+        "title": "Robert J. Cressman, The Official Chronology of the U.S. Navy in World War II, December 27–31, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec20-26-rabaul-december-offensive-opens-1943-12-23",
+    "aliases": [],
+    "researchNotes": [
+      "The naval account does not specify which American aircraft sank Ukui Maru."
+    ]
+  },
+  {
+    "id": "ww2-dec27-31-korovou-1943-12-30",
+    "title": "Thirteenth Air Force bombs Korovou on Shortland Island",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Korovou, Shortland Island, Solomon Islands",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Six American medium bombers attacked the Korovou area in the Shortland Islands south of Bougainville. The Army Air Forces chronology calls the locality Korovo.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      },
+      {
+        "title": "Pacific Wrecks, Allied missions against Korovou on Shortland Island",
+        "url": "https://pacificwrecks.com/location/solomons/western/shortland/missions-korovou.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-11-01-marine-landing-at-cape-torokina",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-kwajalein-tarawa-1943-12-30",
+    "title": "Seventh Air Force bombers strike Kwajalein via Tarawa",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Kwajalein Atoll, Marshall Islands",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Seventeen American heavy bombers staged through Tarawa for a strike against shipping at Kwajalein. Pacific Fleet headquarters reported a near miss on one vessel and light damage to one bomber.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      },
+      {
+        "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 99",
+        "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=99"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The Army Air Forces dates the mission December 30. The Pacific Fleet log places the matching seventeen-plane strike on December 31. Both accounts are indexed here."
+    ]
+  },
+  {
+    "id": "ww2-dec27-31-jabor-jaluit-1943-12-30",
+    "title": "Seventh Air Force attacks Jabor on Jaluit Atoll",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Jabor, Jaluit Atoll, Marshall Islands",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Nine medium bombers from Tarawa struck Jabor. Their crews reported hits on communications and fuel facilities. All nine aircraft returned undamaged.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      },
+      {
+        "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 99",
+        "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=99"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-mili-makin-1943-12-30",
+    "title": "Seventh Air Force dive bombers return to Mili",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Mili (Mille) Atoll, Marshall Islands",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Aircraft from Makin attacked Japanese positions on Mili with an escort of 24 fighters. The Pacific Fleet recorded two fires ashore and no fighter opposition.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      },
+      {
+        "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 99",
+        "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=99"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The Army Air Forces chronology dates the raid December 30. The Pacific Fleet account places the matching raid on December 31. Both accounts are indexed here."
+    ]
+  },
+  {
+    "id": "ww2-dec27-31-tarawa-headquarters-1943-12-30",
+    "title": "Seventh Air Force moves its advance headquarters to Tarawa",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "development",
+    "conflict": "World War II",
+    "location": "Funafuti, Ellice Islands, to Tarawa, Gilbert Islands",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Seventh Air Force moved its forward staff from Funafuti to Tarawa. The headquarters remained there through the main operations in the Gilbert and Marshall Islands.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-pacific-nov15-21-operation-galvanic-landings-1943-11-20",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-red-bull-relief-1943-12-30",
+    "title": "34th Infantry Division takes over the 36th Division’s front",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Mignano Gap and Monte Sammucro, Italy",
+    "branches": [
+      "Army"
+    ],
+    "summary": "The 34th Division relieved the 36th after six weeks of mountain fighting. The 142nd Infantry stayed in the line under the incoming division to hold the heights of Monte Sammucro.",
+    "sources": [
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      },
+      {
+        "title": "U.S. Fifth Army, Fifth Army History, Part III, The Winter Line, scan page 60",
+        "url": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=60"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-monte-sammucro-1943",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-rotondo-raimo-1943-12-30",
+    "title": "180th Infantry holds Monte Rotondo but loses Monte Raimo",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "battle",
+    "conflict": "World War II",
+    "location": "East of Acquafondata, Italy",
+    "branches": [
+      "Army"
+    ],
+    "summary": "North of the road to Sant’Elia, the 3rd Battalion of the 180th Infantry occupied both heights. A German counterattack retook Monte Raimo, leaving the Americans on Monte Rotondo.",
+    "sources": [
+      {
+        "title": "U.S. Fifth Army, Fifth Army History, Part III, The Winter Line, scan page 62",
+        "url": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=62"
+      },
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-monte-molino-1943-12-30",
+    "title": "First Battalion is turned back on Monte Molino",
+    "startDate": "1943-12-30",
+    "endDate": "1943-12-31",
+    "category": "battle",
+    "conflict": "World War II",
+    "location": "Monte Molino, Italy",
+    "branches": [
+      "Army"
+    ],
+    "summary": "South of the Sant’Elia road, the 1st Battalion of the 180th Infantry reached the slopes of Monte Molino and fell back. A second effort on December 31 also failed, leaving Monte Rotondo as the regiment's only lasting gain in two days.",
+    "sources": [
+      {
+        "title": "U.S. Fifth Army, Fifth Army History, Part III, The Winter Line, scan page 62",
+        "url": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=62"
+      },
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-piva-uncle-1943-12-30",
+    "title": "Piva Uncle becomes available for bomber staging",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "development",
+    "conflict": "World War II",
+    "location": "Piva, Bougainville",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "The first Piva runway was ready to serve as a staging field for Allied bombers flying from the Solomons. Aircraft had already landed there during construction. The second strip, Piva Yoke, came into use in January.",
+    "sources": [
+      {
+        "title": "John Miller, Jr., U.S. Army, Cartwheel, Expanding Into the Bismarck Archipelago",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-15.html"
+      },
+      {
+        "title": "John Miller, Jr., U.S. Army, Cartwheel: The Reduction of Rabaul, the Allied fighter and bomber offensive",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-13.html"
+      },
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      },
+      {
+        "title": "U.S. Navy Bureau of Yards and Docks, Building the Navy’s Bases in World War II, bases in the South Pacific",
+        "url": "https://www.ibiblio.org/hyperwar/USN/Building_Bases/bases-25.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec13-19-first-aircraft-reach-piva-bomber-field-1943-12-19",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-bluefish-1943-12-30",
+    "title": "USS Bluefish sinks Ichiyu Maru in the Java Sea",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Java Sea, Netherlands East Indies",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Bluefish sank the Japanese oiler Ichiyu Maru in the Java Sea south of Borneo.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, The Official Chronology of the U.S. Navy in World War II, December 27–31, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-kavieng-recall-1943-12-30",
+    "title": "American carrier force turns back without a second strike at Kavieng",
+    "startDate": "1943-12-30",
+    "endDate": "1943-12-31",
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Waters east of New Ireland",
+    "branches": [
+      "Navy",
+      "U.S. naval aviation"
+    ],
+    "summary": "A U.S. carrier force moved to intercept Japanese ships believed to be carrying reinforcements to Kavieng. The Japanese force turned north and the American carriers withdrew without launching an attack.",
+    "sources": [
+      {
+        "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 99",
+        "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=99"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-12-25-christmas-carrier-strike-on-kavieng",
+    "aliases": [],
+    "researchNotes": [
+      "The Pacific Fleet recorded the approach and withdrawal on December 30 and 31, Hawaii time."
+    ]
+  },
+  {
+    "id": "ww2-dec27-31-nameless-hill-1943-12-30",
+    "title": "Company F of the 5th Marines takes Nameless Hill",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "battle",
+    "conflict": "World War II",
+    "location": "South of Airstrip No. 2, Cape Gloucester, New Britain",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "Scouts looking for the regiment's missing 1st Battalion found Japanese troops back in positions that had been empty the day before. Company F, 2nd Battalion, took the hill after a morning of fighting. The Marine history records thirteen Marines killed and nineteen wounded in this action.",
+    "sources": [
+      {
+        "title": "Frank Hough and John Crown, U.S. Marine Corps, The Campaign on New Britain, chapter 6",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-6.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-12-29-capture-of-the-cape-gloucester-airfields",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-barba-rejoins-1943-12-30",
+    "title": "Barba’s battalion fights its way back to the airfield perimeter",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "skirmish",
+    "conflict": "World War II",
+    "location": "Cape Gloucester, New Britain",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "Cut off overnight from the rest of the 5th Marines, the 1st Battalion ran into Japanese troops south of the field. Companies A and B fought through the position. By evening the battalion had rejoined the enlarged Marine perimeter.",
+    "sources": [
+      {
+        "title": "Frank Hough and John Crown, U.S. Marine Corps, The Campaign on New Britain, chapter 6",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-6.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-12-29-capture-of-the-cape-gloucester-airfields",
+    "aliases": [],
+    "researchNotes": [
+      "The Marine history gives separate losses for Barba's battalion and for Company F at Nameless Hill."
+    ]
+  },
+  {
+    "id": "ww2-dec27-31-razorback-1943-12-30",
+    "title": "Marines capture Razorback Hill above the Cape Gloucester airfield",
+    "startDate": "1943-12-30",
+    "endDate": null,
+    "category": "battle",
+    "conflict": "World War II",
+    "location": "Razorback Hill, Cape Gloucester, New Britain",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "Captain Carl Conron's Company I met Japanese resistance in a wooded ravine south of the airfield. Company K joined the fight. The battalion drove on to the crest of Razorback Hill and extended the Marine perimeter beyond the runway.",
+    "sources": [
+      {
+        "title": "Frank Hough and John Crown, U.S. Marine Corps, The Campaign on New Britain, chapter 6",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-6.html"
+      },
+      {
+        "title": "Bernard C. Nalty, U.S. Marine Corps, Cape Gloucester, The Green Inferno",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-C-Gloucester/index.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-12-29-capture-of-the-cape-gloucester-airfields",
+    "aliases": [],
+    "researchNotes": [
+      "Hough and Crown credit the 3rd Battalion, 1st Marines with reaching the summit. Nalty describes the broader fighting on the approaches to Razorback Hill by the 1st and 2nd Battalions, 5th Marines."
+    ]
+  },
+  {
+    "id": "ww2-dec27-31-lampang-1943-12-31",
+    "title": "Fourteenth Air Force bombers raid the Lampang rail yards",
+    "startDate": "1943-12-31",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Lampang, Thailand",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Twenty-five heavy bombers attacked the railway yards in northern Thailand. American crews reported large fires and a series of explosions.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 277",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=277"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-anking-1943-12-31",
+    "title": "Fourteenth Air Force attacks Yangtze shipping near Anking and Lu-Kuan",
+    "startDate": "1943-12-31",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Yangtze River, China",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Six American medium bombers attacked shipping in the two river districts. Their crews claimed three cargo ships and a troop transport sunk.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 277",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=277"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-hainan-1943-12-31",
+    "title": "American aircraft damage a passenger ship in the Hainan Strait",
+    "startDate": "1943-12-31",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Hainan Strait, China",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Two Fourteenth Air Force bombers on a maritime patrol reported damaging a passenger vessel in the strait between Hainan and the mainland.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 277",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=277"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-gloucester-troops-1943-12-31",
+    "title": "Fifth Air Force strikes Japanese troops near Cape Gloucester",
+    "startDate": "1943-12-31",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Cape Gloucester, New Britain",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "American light bombers attacked concentrations of Japanese troops around the cape as the Marines consolidated their newly won ground.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 277",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=277"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-12-26-cape-gloucester-campaign",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-arawe-interception-1943-12-31",
+    "title": "American fighters intercept a raid on the Arawe beachhead",
+    "startDate": "1943-12-31",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Arawe, New Britain",
+    "branches": [
+      "U.S. Army Air Forces",
+      "Army"
+    ],
+    "summary": "Nearly fifty Fifth Air Force fighters intercepted a smaller Japanese formation attacking the Army beachhead. American pilots claimed twelve aircraft shot down.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 277",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=277"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "arawe-army-landing-1943",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-madang-bogadjim-1943-12-31",
+    "title": "Fifth Air Force mounts a major raid along Astrolabe Bay",
+    "startDate": "1943-12-31",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Madang, Alexishafen and Bogadjim, New Guinea",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Nearly 150 American heavy and medium bombers attacked the three coastal areas, extending the previous day's operations south to Bogadjim.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 277",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=277"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-paris-1943-12-31",
+    "title": "Eighth Air Force launches Mission 171 against targets in France and offshore",
+    "startDate": "1943-12-31",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Paris area, occupied France",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "Eighth Air Force crews headed for industrial sites, airfields and a blockade runner. The mission table counts 120 aircraft in the attack on the Paris area, including the suburb of Bois-Colombes.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      },
+      {
+        "title": "The Army Air Forces in World War II, volume II, appendix on Eighth Air Force heavy bomber missions, nos. 169 and 171",
+        "url": "https://www.ibiblio.org/hyperwar/AAF/II/AAF-II-appendix.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "The Army Air Forces lists 25 aircraft lost across all parts of the December 31 operation."
+    ]
+  },
+  {
+    "id": "ww2-dec27-31-bordeaux-cognac-1943-12-31",
+    "title": "Eighth Air Force attacks airfields in southwestern France",
+    "startDate": "1943-12-31",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Bordeaux, Cognac and the French Atlantic coast, occupied France",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "American heavy bombers attacked airfields at Bordeaux and Cognac. Other crews reached La Rochelle, Saint-Jean-d’Angély and Landes-de-Bussac during the same operation.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      },
+      {
+        "title": "The Army Air Forces in World War II, volume II, appendix on Eighth Air Force heavy bomber missions, nos. 169 and 171",
+        "url": "https://www.ibiblio.org/hyperwar/AAF/II/AAF-II-appendix.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec27-31-paris-1943-12-31",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-blockade-runner-1943-12-31",
+    "title": "Eighth Air Force dispatches bombers to find a blockade runner",
+    "startDate": "1943-12-31",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Atlantic Ocean off France",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "The Eighth Air Force assigned 57 bombers to a search for a blockade runner off France as part of Mission 171. The mission table leaves the number of aircraft attacking the ship blank.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      },
+      {
+        "title": "The Army Air Forces in World War II, volume II, appendix on Eighth Air Force heavy bomber missions, nos. 169 and 171",
+        "url": "https://www.ibiblio.org/hyperwar/AAF/II/AAF-II-appendix.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec27-31-paris-1943-12-31",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-french-coastal-raids-1943-12-31",
+    "title": "Ninth Air Force renews attacks on the northern French coast",
+    "startDate": "1943-12-31",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Northern coast, occupied France",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "About 200 American medium bombers attacked German installations in the coastal region a day after bad weather had disrupted the operation.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-ortona-support-1943-12-31",
+    "title": "Allied aircraft support Eighth Army at Orsogna and Tollo",
+    "startDate": "1943-12-31",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Abruzzo, Italy",
+    "branches": [
+      "U.S. Army Air Forces",
+      "Royal Air Force",
+      "Royal Australian Air Force",
+      "South African Air Force",
+      "British forces"
+    ],
+    "summary": "American, British, Australian and South African aircrews struck German troops and positions around Tollo, Orsogna, Miglianico and Ripa Teatina in support of the British Eighth Army.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-formia-1943-12-31",
+    "title": "Twelfth Air Force raids Formia",
+    "startDate": "1943-12-31",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Formia, Italy",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "American aircraft bombed the town of Formia and struck German positions along the coastal approach to the Garigliano front.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-weather-squadron-1943-12-31",
+    "title": "Fifteenth Air Force takes over the 154th Tactical Reconnaissance Squadron",
+    "startDate": "1943-12-31",
+    "endDate": null,
+    "category": "development",
+    "conflict": "World War II",
+    "location": "Mediterranean theater",
+    "branches": [
+      "U.S. Army Air Forces"
+    ],
+    "summary": "The 154th left XII Training Command to fly weather missions for Fifteenth Air Force. The squadron later absorbed personnel and equipment from the air force's existing weather detachment.",
+    "sources": [
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 276",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=276"
+      },
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, December 1943, PDF page 277",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=277"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec06-12-unified-allied-mediterranean-command-directive-effective-1943-12-10",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-sharaw-ga-1943-12-31",
+    "title": "Chinese 113th Regiment reaches the isolated troops near Sharaw Ga",
+    "startDate": "1943-12-31",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Sharaw Ga, north of Yupbang Ga, Burma",
+    "branches": [
+      "Chinese forces"
+    ],
+    "summary": "Soldiers of the 113th Regiment relieved the 2nd Battalion, 112th Infantry north of Yupbang Ga. They reached a different group from the battalion relieved on Christmas Eve.",
+    "sources": [
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      },
+      {
+        "title": "Romanus and Sunderland, U.S. Army, Stilwell’s Command Problems, the fight for the northern Hukawng Valley",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Command/USA-CBI-Command-4.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec20-26-stilwell-shingbwiyang-field-command-1943-12-21",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-monte-lungo-1943-12-31",
+    "title": "Armored infantry relieves the 15th Infantry on Monte Lungo",
+    "startDate": "1943-12-31",
+    "endDate": null,
+    "category": "operation",
+    "conflict": "World War II",
+    "location": "Monte Lungo, Italy",
+    "branches": [
+      "Army"
+    ],
+    "summary": "The 6th Armored Infantry of the 1st Armored Division took over the Monte Lungo positions from the 3rd Division's 15th Infantry on the Fifth Army front.",
+    "sources": [
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "wwii-italian-campaign-army-1943-1945",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-kuriles-1943-12-31",
+    "title": "Navy aircrews return from Attu to the northern Kuriles",
+    "startDate": "1943-12-31",
+    "endDate": null,
+    "category": "air",
+    "conflict": "World War II",
+    "location": "Shumshu (Shimushu) and Kashiwabara, Paramushir, Kurile Islands",
+    "branches": [
+      "Navy",
+      "U.S. naval aviation"
+    ],
+    "summary": "Four Navy flying boats attacked the northern Kuriles on a combined bombing and photographic mission. Ice hampered the photography. All four returned to Attu without damage.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, The Official Chronology of the U.S. Navy in World War II, December 27–31, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      },
+      {
+        "title": "Commander in Chief, Pacific Fleet running estimate, Nimitz Gray Book, volume 4, PDF page 99",
+        "url": "https://www.ibiblio.org/anrs/docs/D/D7/nimitz_graybook4.pdf#page=99"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2nav-1943-12-21-navy-flying-boats-bomb-shimushu",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-greenling-1943-12-31",
+    "title": "USS Greenling sinks Shoho Maru",
+    "startDate": "1943-12-31",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Eastern Caroline Islands, Pacific Ocean",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Greenling sank the Japanese transport Shoho Maru in the eastern Carolines and escaped a counterattack by its escort.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, The Official Chronology of the U.S. Navy in World War II, December 27–31, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-herring-1943-12-31",
+    "title": "USS Herring begins a convoy pursuit south of Japan",
+    "startDate": "1943-12-31",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Pacific Ocean south of Honshu, Japan",
+    "branches": [
+      "Navy"
+    ],
+    "summary": "Herring attacked a Japanese convoy south of Honshu and continued the pursuit into the new year. The Navy dates the sinking of the aircraft transport Nagoya Maru to January 1, 1944.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, The Official Chronology of the U.S. Navy in World War II, December 27–31, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      },
+      {
+        "title": "Robert J. Cressman, The Official Chronology of the U.S. Navy in World War II, January 1944",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1944.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": [
+      "This entry covers the first contact and attack on December 31."
+    ]
+  },
+  {
+    "id": "ww2-dec27-31-lea-1943-12-31",
+    "title": "USS Lea is damaged in a collision with Elihu Yale",
+    "startDate": "1943-12-31",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "North Atlantic Ocean",
+    "branches": [
+      "Navy",
+      "U.S. Merchant Marine"
+    ],
+    "summary": "The American freighter Elihu Yale accidentally struck the destroyer Lea in the open Atlantic. The Navy recorded damage to the destroyer.",
+    "sources": [
+      {
+        "title": "Robert J. Cressman, The Official Chronology of the U.S. Navy in World War II, December 27–31, 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1943.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": null,
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-tauali-shelling-1943-12-31",
+    "title": "Japanese fire reaches the Green Beach perimeter again",
+    "startDate": "1943-12-31",
+    "endDate": null,
+    "category": "skirmish",
+    "conflict": "World War II",
+    "location": "Tauali, New Britain",
+    "branches": [
+      "Marine Corps"
+    ],
+    "summary": "Japanese troops shelled the beachhead a day after the fighting at Coffin Corner. Most of the rounds fell out at sea. The 11th Marines ended the shelling on New Year's Day.",
+    "sources": [
+      {
+        "title": "Frank Hough and John Crown, U.S. Marine Corps, The Campaign on New Britain, chapter 6",
+        "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-6.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2marine-1943-12-29-repulse-of-the-japanese-attack-at-the-tauali-beachhead",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-nanda-1943-12-31",
+    "title": "The advance from Kanomi stops under fire at Nanda",
+    "startDate": "1943-12-31",
+    "endDate": null,
+    "category": "skirmish",
+    "conflict": "World War II",
+    "location": "Nanda, Huon Peninsula, New Guinea",
+    "branches": [
+      "Australian forces"
+    ],
+    "summary": "The Australian 2/15th Battalion passed through the 2/13th at Kanomi and resumed the march toward Sio. Japanese fire from Nanda stopped the leading troops at a creek outside the village late that afternoon.",
+    "sources": [
+      {
+        "title": "David Dexter, The New Guinea Offensives, On to Sio, PDF page 17",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070062/document/5519391.PDF#page=17"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-solomons-oct16-31-finsch-counterattack-1943-10-16",
+    "aliases": [],
+    "researchNotes": []
+  },
+  {
+    "id": "ww2-dec27-31-saidor-sails-1943-12-31",
+    "title": "First American landing ships leave Goodenough Island for Saidor",
+    "startDate": "1943-12-31",
+    "endDate": null,
+    "category": "naval",
+    "conflict": "World War II",
+    "location": "Goodenough Island to Saidor, New Guinea",
+    "branches": [
+      "Navy",
+      "Army"
+    ],
+    "summary": "Six landing ships sailed in the morning and the infantry landing craft followed that afternoon. The fast transports finished loading on New Year's Eve and sailed on January 1 with the remaining troops.",
+    "sources": [
+      {
+        "title": "John Miller, Jr., U.S. Army, CARTWHEEL, operations at Arawe, Cape Gloucester and Saidor",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-14.html"
+      },
+      {
+        "title": "Mary H. Williams, U.S. Army in World War II, Chronology 1941–1945, December 1943",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html"
+      }
+    ],
+    "researchStatus": "listed",
+    "parentId": "ww2-dec13-19-macarthur-orders-saidor-and-krueger-forms-michaelmas-1943-12-17",
+    "aliases": [],
+    "researchNotes": []
   }
 ]
