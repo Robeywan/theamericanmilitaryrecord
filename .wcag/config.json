@@ -1,0 +1,27 @@
+{
+  "root": ".",
+  "sampleLimit": 8,
+  "redirect": false,
+  "ready": "#record-list button[data-entry]",
+  "probes": [
+    {
+      "file": "index.html",
+      "name": "milestone list",
+      "selector": "#collection-milestones",
+      "key": "Enter",
+      "expect": "#collection-milestones[aria-pressed=true]",
+      "dismiss": "",
+      "text": ""
+    },
+    {
+      "file": "index.html",
+      "name": "search results",
+      "selector": "#search",
+      "key": "",
+      "expect": "#results-count",
+      "dismiss": "",
+      "text": "army"
+    }
+  ],
+  "paths": []
+}
