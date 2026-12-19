@@ -3,7 +3,7 @@
 const fs=require('node:fs'),path=require('node:path'),http=require('node:http');
 const modules=[__dirname,path.join(require('node:os').homedir(),'Codex Projects','Tools','WCAG-2.2-AA','.wcag')]; const dependency=name=>require(require.resolve(name,{paths:modules}));
 const {chromium}=dependency('playwright'),axe=dependency('axe-core'),{parse,serialize}=dependency('parse5');
-const {verifyArchiveJourney,verifyEnhancedRecord}=require('./archive-journeys.cjs');
+const {verifyArchiveJourney,verifyEnhancedRecord,verifyPluginWalkthrough}=require('./archive-journeys.cjs');
 const setup=JSON.parse(fs.readFileSync(process.env.WCAG_CONFIG||path.join(__dirname,'config.json'),'utf8'));
 const root=fs.realpathSync(process.argv[2]||setup.root);
 const report={version:axe.version,html:0,images:0,documents:0,media:0,checks:[],errors:[],warnings:[],findings:{},samples:[]};
@@ -175,6 +175,14 @@ async function test(){
      await verifyEnhancedRecord(browser,base,width);
      console.log('Passed legacy record, dialog, export, focus and permanent link at '+width+' CSS pixels.');
     }catch(e){report.errors.push(['enhanced record journey',width,e.message.slice(0,600)])}
+   }
+  }
+  if(setup.pluginWalkthrough){
+   for(const width of [1366,768,320]){
+    try{
+     await verifyPluginWalkthrough(browser,base,width);
+     console.log('Passed keyboard playback and no-script transcript journey at '+width+' CSS pixels.');
+    }catch(e){report.errors.push(['plugin walkthrough journey',width,e.message.slice(0,600)])}
    }
   }
  }finally{await browser.close()}

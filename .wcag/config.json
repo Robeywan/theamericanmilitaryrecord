@@ -1,6 +1,7 @@
 {
   "root": ".build/site",
   "staticArchive": true,
+  "pluginWalkthrough": true,
   "sampleLimit": 12,
   "redirect": false,
   "ready": "#record-list a[data-entry]",

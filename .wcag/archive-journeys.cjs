@@ -98,4 +98,34 @@ async function verifyEnhancedRecord(browser, base, width) {
   }
 }
 
-module.exports = { verifyArchiveJourney, verifyEnhancedRecord };
+async function verifyPluginWalkthrough(browser, base, width) {
+  const page = await browser.newPage({
+    viewport: { width, height: 850 }, javaScriptEnabled: false,
+    reducedMotion: 'reduce', serviceWorkers: 'block',
+  });
+  page.setDefaultTimeout(12000);
+  try {
+    await page.route('**/*', route => route.request().url().startsWith(base) ? route.continue() : route.abort());
+    const overview = await page.goto(base + 'plugin/', { waitUntil: 'domcontentloaded' });
+    assert(overview.ok());
+    await page.getByRole('link', { name: 'Watch the Codex walkthrough or read its transcript' }).focus();
+    await page.keyboard.press('Enter');
+    await page.waitForURL(base + 'plugin/demo/');
+    const player = page.locator('video[controls][aria-label]');
+    await player.focus();
+    await page.keyboard.press('Space');
+    await page.waitForFunction(() => document.querySelector('video').currentTime > 0);
+    await page.keyboard.press('Space');
+    await page.waitForFunction(() => document.querySelector('video').paused);
+    await page.getByRole('link', { name: 'Read the complete transcript' }).focus();
+    await page.keyboard.press('Enter');
+    assert.match(page.url(), /#walkthrough-transcript$/);
+    assert.equal(await page.getByRole('heading', { level: 3 }).count(), 8);
+    assert(await page.getByRole('link', { name: 'PDF page 277' }).isVisible());
+    assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+  } finally {
+    await page.close();
+  }
+}
+
+module.exports = { verifyArchiveJourney, verifyEnhancedRecord, verifyPluginWalkthrough };
