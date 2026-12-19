@@ -1,0 +1,101 @@
+'use strict';
+
+const assert = require('node:assert/strict');
+
+async function verifyArchiveJourney(browser, base, width, touch) {
+  const context = await browser.newContext({
+    javaScriptEnabled: false, viewport: { width, height: 850 },
+    hasTouch: touch, reducedMotion: 'reduce', serviceWorkers: 'block',
+  });
+  try {
+    const page = await context.newPage();
+    page.setDefaultTimeout(12000);
+    page.setDefaultNavigationTimeout(25000);
+    await page.route('**/*', route => route.request().url().startsWith(base) ? route.continue() : route.abort());
+    async function follow(link, path) {
+      if (touch) await link.tap();
+      else {
+        await link.focus();
+        await page.keyboard.press('Enter');
+      }
+      await page.waitForURL(base + path);
+      assert.equal(await page.locator('h1').count(), 1);
+      assert(await page.getByRole('main').isVisible());
+      const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+      assert(overflow <= 1, `Page is wider than its viewport at ${path}`);
+    }
+
+    const home = await page.goto(base, { waitUntil: 'load' });
+    assert(home.ok());
+    assert(!await page.locator('#search').isVisible(), 'The inactive search should be hidden without scripts');
+    await page.keyboard.press('Tab');
+    assert.equal(await page.evaluate(() => document.activeElement.textContent), 'Skip to the year index');
+    await page.keyboard.press('Enter');
+    assert.equal(await page.evaluate(() => document.activeElement.id), 'directory');
+
+    await follow(page.getByRole('link', { name: 'Browse records by year', exact: true }), 'records/');
+    await follow(page.getByRole('link', { name: '1943', exact: true }), 'years/1943/');
+    await follow(page.getByRole('link', { name: 'Next page', exact: true }).first(), 'years/1943/page/2/');
+    const record = page.locator('.archive-year-records a').first();
+    const recordUrl = await record.getAttribute('href');
+    assert(recordUrl.startsWith('/records/'));
+    await follow(record, recordUrl.slice(1));
+    assert(await page.getByRole('heading', { name: 'Sources', exact: true }).isVisible());
+    assert(await page.locator('#record-sources a').first().isVisible());
+    assert.equal(await page.locator('button, input, select').count(), 0);
+    assert.equal(await page.locator('script:not([type="application/ld+json"])').count(), 0);
+
+    const exact = await page.goto(base + 'records/ww2-dec27-31-lampang-1943-12-31/', { waitUntil: 'load' });
+    assert(exact.ok());
+    assert(await page.getByRole('heading', { name: 'Fourteenth Air Force bombers raid the Lampang rail yards' }).isVisible());
+    assert.match(await page.locator('#record-sources a').first().getAttribute('href'), /govinfo\.gov\/.+#page=277$/);
+    assert(await page.getByRole('heading', { name: 'Cite this record', exact: true }).isVisible());
+
+    const missing = await page.goto(base + 'records/battle-of-harlem-heights/', { waitUntil: 'load' });
+    assert(missing.ok());
+    assert(await page.getByText('No reference is attached to this starter record yet.').isVisible());
+  } finally {
+    await context.close();
+  }
+}
+
+async function verifyEnhancedRecord(browser, base, width) {
+  const page = await browser.newPage({
+    viewport: { width, height: 850 }, reducedMotion: 'reduce', serviceWorkers: 'block',
+    acceptDownloads: true,
+  });
+  page.setDefaultTimeout(12000);
+  page.setDefaultNavigationTimeout(25000);
+  try {
+    await page.route('**/*', route => route.request().url().startsWith(base) ? route.continue() : route.abort());
+    await page.goto(base + '#year=1775&entry=siege-of-boston', { waitUntil: 'load' });
+    const dialog = page.getByRole('dialog', { name: 'Siege of Boston', exact: true });
+    const permanent = dialog.getByRole('link', { name: 'Open permanent record' });
+    await permanent.waitFor();
+    assert.equal(await permanent.getAttribute('href'), '/records/siege-of-boston/');
+    await page.keyboard.press('Escape');
+    await dialog.waitFor({ state: 'hidden' });
+    const card = page.locator('#record-list a[data-entry="siege-of-boston"]');
+    await card.focus();
+    await page.keyboard.press('Enter');
+    await dialog.waitFor();
+    const [download] = await Promise.all([
+      page.waitForEvent('download'),
+      dialog.getByRole('button', { name: 'Export this record' }).click(),
+    ]);
+    assert.equal(download.suggestedFilename(), 'siege-of-boston.json');
+    await page.keyboard.press('Escape');
+    await dialog.waitFor({ state: 'hidden' });
+    assert.equal(await card.evaluate(node => document.activeElement === node), true, 'Focus should return to the record link');
+    await page.keyboard.press('Enter');
+    await dialog.waitFor();
+    await permanent.focus();
+    await page.keyboard.press('Enter');
+    await page.waitForURL(base + 'records/siege-of-boston/');
+    assert(await page.getByRole('heading', { level: 1, name: 'Siege of Boston' }).isVisible());
+  } finally {
+    await page.close();
+  }
+}
+
+module.exports = { verifyArchiveJourney, verifyEnhancedRecord };

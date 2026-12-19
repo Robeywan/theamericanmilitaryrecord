@@ -1,0 +1,8 @@
+/* Leave working links and the archive introduction visible when scripts are off. */
+.archive-layout,
+.collection-tabs,
+.milestone-stat,
+.footer-links,
+.archive-strip > div:nth-child(2) {
+  display: none !important;
+}

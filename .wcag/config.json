@@ -1,0 +1,66 @@
+{
+  "root": ".build/site",
+  "staticArchive": true,
+  "sampleLimit": 12,
+  "redirect": false,
+  "ready": "#record-list a[data-entry]",
+  "paths": [
+    "records/index.html",
+    "years/1775/index.html",
+    "years/1943/index.html",
+    "years/1943/page/2/index.html",
+    "years/2026/index.html",
+    "records/siege-of-boston/index.html",
+    "records/siege-of-quebec-1775-1776/index.html",
+    "records/nj-amboy-1776-06/index.html",
+    "records/fort-laurens-established/index.html",
+    "records/parkinson-s-relief-party-skirmish-at-tipton-s-farm-1788/index.html",
+    "records/battle-of-harlem-heights/index.html",
+    "records/ww2-dec27-31-lampang-1943-12-31/index.html"
+  ],
+  "noScriptPaths": [
+    "index.html",
+    "records/index.html",
+    "years/1943/page/2/index.html",
+    "records/ww2-dec27-31-lampang-1943-12-31/index.html",
+    "records/battle-of-harlem-heights/index.html"
+  ],
+  "probes": [
+    {
+      "file": "index.html",
+      "name": "record details",
+      "selector": "#record-list a[data-entry]",
+      "key": "Enter",
+      "expect": "#entry-dialog[open] #permanent-entry",
+      "dismiss": "Escape",
+      "text": ""
+    },
+    {
+      "file": "index.html",
+      "name": "year sources",
+      "selector": "#year-research > details > summary",
+      "key": "Enter",
+      "expect": "#year-research > details[open] .year-sources",
+      "dismiss": "",
+      "text": ""
+    },
+    {
+      "file": "index.html",
+      "name": "milestone list",
+      "selector": "#collection-milestones",
+      "key": "Enter",
+      "expect": "#collection-milestones[aria-pressed=true]",
+      "dismiss": "",
+      "text": ""
+    },
+    {
+      "file": "index.html",
+      "name": "search results",
+      "selector": "#search",
+      "key": "",
+      "expect": "#results-count",
+      "dismiss": "",
+      "text": "army"
+    }
+  ]
+}

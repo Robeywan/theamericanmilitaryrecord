@@ -1,0 +1,128 @@
+/* The public record pages use the directory's paper, ink, and archive typography. */
+.archive-masthead {
+  display: flex;
+  justify-content: center;
+  padding-block: clamp(1.5rem, 4vw, 3rem);
+  border-bottom: 1px solid var(--line);
+}
+.archive-home {
+  color: var(--ink);
+  font: 400 clamp(1.75rem, 5vw, 3.25rem)/1.1 var(--serif);
+  text-align: center;
+  text-decoration: none;
+}
+.archive-reading {
+  max-width: 56rem;
+  padding-block: 1.5rem 3rem;
+}
+.archive-paper {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: clamp(1rem, 4vw, 2.5rem);
+  overflow-wrap: anywhere;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.archive-paper h1 {
+  margin: 0 0 .7rem;
+  font: 400 clamp(2.25rem, 6vw, 4rem)/1.09 var(--serif);
+}
+.archive-paper h2 {
+  font: 400 clamp(1.6rem, 4vw, 2.2rem)/1.2 var(--serif);
+  margin: 1.75rem 0 .55rem;
+}
+.archive-paper p { margin-block: 0 .8rem; }
+.archive-summary { font-size: 1.1rem; }
+.archive-paper a,
+.archive-path a,
+.archive-pagination a,
+.archive-footer a,
+.archive-static-link {
+  color: var(--red);
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
+.archive-path,
+.archive-pagination {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+  margin-block: 0 .75rem;
+}
+.archive-path a,
+.archive-pagination a,
+.archive-years a,
+.archive-links a,
+.archive-year-records a,
+.archive-static-link,
+.archive-footer a {
+  display: inline-block;
+  min-block-size: 24px;
+  min-inline-size: 24px;
+}
+.archive-facts { margin: 1rem 0 1.75rem; }
+.archive-facts dd { font-size: 1rem; }
+.archive-links { padding-inline-start: 1.4rem; }
+.archive-links li { margin-block: .5rem; }
+.archive-years,
+.archive-year-records {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.archive-years {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(9rem, 100%), 1fr));
+  gap: .4rem .8rem;
+}
+.archive-years li {
+  padding: .35rem .5rem;
+  border-bottom: 1px solid var(--line);
+}
+.archive-years li span {
+  display: block;
+  font-size: .9rem;
+  color: var(--muted);
+}
+.archive-year-records { margin-block: .9rem; }
+.archive-year-records li {
+  padding-block: .55rem;
+  border-top: 1px solid var(--line);
+}
+.archive-year-records li p { color: var(--muted); margin: .15rem 0 0; }
+.archive-id { font-family: var(--sans); overflow-wrap: anywhere; }
+.archive-footer { flex-wrap: wrap; gap: .75rem; }
+.archive-static-link { font-weight: 600; }
+.archive-reading a:focus-visible,
+.archive-masthead a:focus-visible,
+.archive-footer a:focus-visible,
+.archive-static-link:focus-visible {
+  outline: 3px solid var(--red);
+  outline-offset: 3px;
+}
+@media (forced-colors: active) {
+  .archive-reading a:focus-visible,
+  .archive-static-link:focus-visible { outline-color: Highlight; }
+}
+
+.archive-linkbar { margin-block: .25rem .85rem; }
+#record-list a.record { text-decoration: none; }
+.detail-actions a.outline-button { display: inline-flex; align-items: center; text-decoration: underline; }
+.archive-static-link,
+.archive-noscript-note {
+  color: var(--red);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: .4rem .75rem;
+}
+.archive-noscript-note { color: var(--ink); }
+.archive-static-link:focus-visible {
+  outline-color: var(--card);
+  box-shadow: 0 0 0 6px var(--red);
+}
+@media (forced-colors: active) {
+  .archive-static-link:focus-visible { outline-color: Highlight; }
+}

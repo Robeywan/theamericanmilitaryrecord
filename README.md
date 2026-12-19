@@ -10,12 +10,13 @@ This research edition contains 18,743 directory records, including 457 developme
 
 - Select a year, search across years, or filter engagement types. Results show 25 entries per page.
 - Open the Milestones tab or link directly to `#milestones` to explore all 457 development records.
-- Open a record for provisional historical notes, sources and a shareable link.
+- Use **Browse records by year** to reach every record using ordinary HTML links. The year index, record text and source citations work with JavaScript disabled.
+- The interactive directory still opens a quick view. Its **Open permanent record** link and **Copy entry link** button use the same permanent address.
 - Image credits identify the seven historical images, archive sources, dates and United States public-domain bases. Preserve the credits and military non-endorsement notice.
 
 ## Files and editing
 
-This is a static site with no build dependencies. GitHub Pages publishes the `main` branch from the repository root. The uppercase `CNAME` file retains the custom domain; `.nojekyll` serves the files without Jekyll processing.
+GitHub Actions generates a static Pages artifact from `main`. The build reads `CNAME` to set the canonical origin. The GitHub Pages settings carry the custom domain and use **GitHub Actions** as the publishing source.
 
 - `index.html`, `app.js`, `styles.css`: directory interface.
 - `decor.js`, `decor.css`, `assets/military/`: archival visual design.
@@ -23,7 +24,11 @@ This is a static site with no build dependencies. GitHub Pages publishes the `ma
 - `research.json`: year sources, unresolved leads and research scope.
 - `image-credits.json`: archival provenance and rights information.
 
-Run a static HTTP server in this directory for local development. Search, navigation and dialogs run in the browser. Source data remains available in events.json and research.json. Google Fonts has local system-font fallbacks. Keep honest date precision and explicit uncertainty when editing records. Preserve source links, stable IDs, distinctions between campaigns and components, and the incomplete research status.
+Run `node scripts/build-site.cjs .build/site` with Node 24 to generate a local preview. The output must be a new directory inside `.build`. Serve that directory at the root of a local HTTP server.
+
+Records are generated from `events.json` at `/records/<id>/`. Keep each record's existing ID when correcting its name, date or classification. The generator updates the linked year indexes and XML sitemap each time the data changes. It preserves date precision, provisional research status, source labels and parent records. Only the public build is uploaded.
+
+Before publication, run `npm ci --prefix .wcag`, install the Playwright Chromium browser, and run `node .wcag/release.cjs`. On this Windows machine the runner can use the shared WCAG dependencies and installed Edge. The release runs the complete record and link inventory checks plus browser accessibility checks. Follow the human review in `.wcag/REVIEW.md`.
 
 ## Imagery
 

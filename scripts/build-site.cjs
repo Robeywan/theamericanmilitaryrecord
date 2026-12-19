@@ -1,0 +1,267 @@
+'use strict';
+
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+
+const root = path.resolve(__dirname, '..');
+const buildRoot = path.join(root, '.build');
+const publicFiles = [
+  '.nojekyll', 'CNAME', 'app.js', 'styles.css', 'archive.css', 'homepage-noscript.css',
+  'decor.js', 'decor.css', 'events.json', 'research.json', 'image-credits.json',
+];
+const firstYear = 1775;
+const pageSize = 75;
+const categoryNames = {
+  battle: 'Battle', siege: 'Siege', skirmish: 'Skirmish', naval: 'Naval action',
+  air: 'Air action', operation: 'Operation', development: 'Development', massacre: 'Massacre',
+};
+const statuses = {
+  listed: 'Listed from a discovery source · verification pending',
+  'references-located': 'Initial references located · detailed verification pending',
+  indexed: 'Indexed · further verification pending',
+};
+const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const entities = { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' };
+const html = value => String(value ?? '').replace(/[&<>"']/g, character => entities[character]);
+const read = name => fs.readFileSync(path.join(root, name), 'utf8');
+const yearOf = date => Number(date.slice(0, 4));
+const recordPath = id => `/records/${id}/`;
+const yearPath = (year, page = 1) => `/years/${year}/${page === 1 ? '' : `page/${page}/`}`;
+
+function sourceLink(source) {
+  const url = new URL(source.url);
+  assert(url.protocol === 'https:' && !url.username && !url.password, 'Expected a public HTTPS source URL');
+  return `<li><a href="${html(url.href)}">${html(source.title)}</a></li>`;
+}
+
+function dateMarkup(date) {
+  const [year, month, day] = date.split('-');
+  if (!month) return `<time datetime="${year}">${year}</time> (month and day to verify)`;
+  const label = day ? `${months[Number(month) - 1]} ${Number(day)}, ${year}` : `${months[Number(month) - 1]} ${year}`;
+  return `<time datetime="${html(date)}">${html(label)}</time>${day ? '' : ' (day to verify)'}`;
+}
+
+function dates(event) {
+  return dateMarkup(event.startDate) + (event.endDate ? ' – ' + dateMarkup(event.endDate) : '');
+}
+
+function compareRecords(a, b) {
+  return yearOf(a.startDate) - yearOf(b.startDate) ||
+    Number(a.startDate.length === 4) - Number(b.startDate.length === 4) ||
+    a.startDate.localeCompare(b.startDate, 'en') ||
+    a.title.localeCompare(b.title, 'en') || a.id.localeCompare(b.id, 'en');
+}
+
+function documentPage({ title, description, route, body, origin, siteName, data }) {
+  const canonical = origin + route;
+  const structuredData = data
+    ? `\n  <script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>` : '';
+  return `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2e9">
+  <meta name="description" content="${html(description)}">
+  <title>${html(title)} · ${html(siteName)}</title>
+  <link rel="canonical" href="${html(canonical)}">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/archive.css">${structuredData}
+</head>
+<body class="permanent-archive">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="topline"><span>Independent historical directory</span><span>Research edition</span></div>
+  <header class="archive-masthead page-width">
+    <a class="archive-home" href="/">${html(siteName)}</a>
+  </header>
+  <main class="page-width archive-reading" id="main-content" tabindex="-1">
+${body}
+  </main>
+  <footer class="site-footer page-width archive-footer">
+    <a class="footer-brand" href="/">${html(siteName)}</a>
+    <a href="/records/">Browse records by year</a>
+  </footer>
+</body>
+</html>
+`;
+}
+
+function recordPage(event, records, components, site) {
+  const route = recordPath(event.id);
+  const canonical = site.origin + route;
+  const firstYearOfRecord = yearOf(event.startDate);
+  const publicNotes = event.researchNotes
+    ? (Array.isArray(event.researchNotes) ? event.researchNotes : [event.researchNotes]) : [];
+  const parent = records.get(event.parentId);
+  const childRecords = components.get(event.id) ?? [];
+  const sourceTitle = event.researchStatus === 'listed' ? 'Discovery pointers' : 'Initial references';
+  const data = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    '@id': canonical,
+    url: canonical,
+    name: event.title,
+    description: event.summary,
+    inLanguage: 'en',
+    isPartOf: { '@type': 'WebSite', '@id': site.origin + '/#website', url: site.origin + '/', name: site.siteName },
+    mainEntity: {
+      '@type': 'CreativeWork', '@id': canonical + '#record', identifier: event.id,
+      name: event.title, description: event.summary,
+      ...(event.sources.length ? {
+        citation: event.sources.map(source => ({ '@type': 'CreativeWork', name: source.title, url: new URL(source.url).href })),
+      } : {}),
+    },
+  };
+  const parentMarkup = parent ? `<p>Part of <a href="${recordPath(parent.id)}">${html(parent.title)}</a>.</p>` : '';
+  const childrenMarkup = childRecords.length
+    ? `<ul class="archive-links">${childRecords.map(child => `<li><a href="${recordPath(child.id)}">${html(child.title)}</a></li>`).join('')}</ul>` : '';
+  const body = `
+    <nav class="archive-path" aria-label="Record navigation">
+      <a href="/records/">All record years</a>
+      <a href="${yearPath(firstYearOfRecord)}">${firstYearOfRecord} records</a>
+    </nav>
+    <article class="archive-paper" id="record" aria-labelledby="record-title">
+      <p class="eyebrow">${html(categoryNames[event.category])} · ${html(event.conflict)}</p>
+      <h1 id="record-title">${html(event.title)}</h1>
+      <p class="archive-summary">${html(event.summary)}</p>
+      <dl class="detail-facts archive-facts">
+        <div><dt>${event.researchStatus === 'listed' ? 'Date as listed' : event.endDate ? 'Dates' : 'Date'}</dt><dd>${dates(event)}</dd></div>
+        <div><dt>Location</dt><dd>${html(event.location)}</dd></div>
+        <div><dt>Participants / services</dt><dd>${html(event.branches.length ? event.branches.join(', ') : 'Participants to be detailed')}</dd></div>
+        <div><dt>Research status</dt><dd>${html(statuses[event.researchStatus])}</dd></div>
+      </dl>
+      <section aria-labelledby="sources-title">
+        <h2 id="sources-title">Sources</h2>
+        ${event.sources.length ? `<p>${sourceTitle}. These references are starting points for research. Dates, terminology, participants and context remain open to verification.</p>
+        <ul class="archive-links" id="record-sources">${event.sources.map(sourceLink).join('')}</ul>` : '<p>No reference is attached to this starter record yet.</p>'}
+      </section>
+      ${publicNotes.length ? `<section aria-labelledby="notes-title">
+        <h2 id="notes-title">Open research questions</h2>
+        <ul>${publicNotes.map(note => `<li>${html(note)}</li>`).join('')}</ul>
+      </section>` : ''}
+      ${parentMarkup || childrenMarkup ? `<section aria-labelledby="relationships-title">
+        <h2 id="relationships-title">Related records</h2>
+        ${parentMarkup}
+        ${childrenMarkup ? '<p>Actions indexed as part of this record.</p>' + childrenMarkup : ''}
+      </section>` : ''}
+      <section aria-labelledby="citation-title">
+        <h2 id="citation-title">Cite this record</h2>
+        <p><cite>${html(event.title)}</cite>, ${html(site.siteName)}. Record ID <span class="archive-id">${html(event.id)}</span>.</p>
+        <p><a href="${html(route)}">${html(canonical)}</a></p>
+      </section>
+    </article>`;
+  return documentPage({ ...site, title: event.title, description: event.summary, route, body, data });
+}
+
+function allYearsPage(years, count, site) {
+  const groups = new Map();
+  for (const [year, records] of years) {
+    const decade = Math.floor(year / 10) * 10;
+    if (!groups.has(decade)) groups.set(decade, []);
+    groups.get(decade).push(`<li><a href="${yearPath(year)}">${year}</a> <span>${records.length} ${records.length === 1 ? 'record' : 'records'}</span></li>`);
+  }
+  const body = `
+    <article class="archive-paper">
+      <h1>Browse records by year</h1>
+      <p class="archive-summary">${count.toLocaleString('en-US')} historical records. The directory remains a work in progress.</p>
+      ${[...groups].map(([decade, links]) => `<section aria-labelledby="decade-${decade}">
+        <h2 id="decade-${decade}">${decade}s</h2>
+        <ul class="archive-years">${links.join('')}</ul>
+      </section>`).join('\n')}
+    </article>`;
+  return documentPage({ ...site, title: 'Browse records by year', description: 'Browse the public historical record directory by year.', route: '/records/', body });
+}
+
+function yearlyPage(year, records, page, site) {
+  const pageCount = Math.max(1, Math.ceil(records.length / pageSize));
+  const title = `${year} historical records${page > 1 ? ` · Page ${page}` : ''}`;
+  const start = (page - 1) * pageSize;
+  const shown = records.slice(start, start + pageSize);
+  const pagination = pageCount > 1 ? `<nav class="archive-pagination" aria-label="Record pages">
+      ${page > 1 ? `<a href="${yearPath(year, page - 1)}">Previous page</a>` : ''}
+      <span>Page ${page} of ${pageCount}</span>
+      ${page < pageCount ? `<a href="${yearPath(year, page + 1)}">Next page</a>` : ''}
+    </nav>` : '';
+  const body = `
+    <nav class="archive-path" aria-label="Year navigation"><a href="/records/">All record years</a></nav>
+    <article class="archive-paper">
+      <h1>${title}</h1>
+      <p class="archive-summary">${records.length} indexed ${records.length === 1 ? 'record' : 'records'}. Coverage is incomplete.</p>
+      ${pagination}
+      ${shown.length ? `<ul class="archive-year-records">
+        ${shown.map(event => `<li><a href="${recordPath(event.id)}">${html(event.title)}</a><p>${dates(event)} · ${html(categoryNames[event.category])}</p></li>`).join('\n        ')}
+      </ul>` : '<p>Indexing is pending for this year.</p>'}
+      ${pagination}
+    </article>`;
+  return documentPage({ ...site, title, description: `Browse the public historical records indexed for ${year}.`, route: yearPath(year, page), body });
+}
+
+function build(requested) {
+  const output = path.resolve(requested || path.join(buildRoot, 'site'));
+  const relative = path.relative(buildRoot, output);
+  assert(relative && !path.isAbsolute(relative) && !relative.split(path.sep).includes('..'), 'Build into a new child folder of .build');
+  fs.mkdirSync(buildRoot, { recursive: true });
+  assert(fs.realpathSync(buildRoot) === buildRoot && !fs.existsSync(output), 'Build output must be a new directory in .build');
+  assert(path.dirname(output) === buildRoot, 'Use a direct child of .build as output');
+  const domain = read('CNAME').trim();
+  assert(/^[a-z0-9-]+(?:\.[a-z0-9-]+)+$/.test(domain), 'Expected one canonical host in CNAME');
+  const site = {
+    origin: 'https://' + domain,
+    siteName: domain === 'theamericanmilitaryrecord.org' ? 'The American Military Record' : 'American Military Record',
+  };
+  const events = JSON.parse(read('events.json'));
+  assert(Array.isArray(events) && events.length, 'The public record index is empty');
+  const records = new Map();
+  const components = new Map();
+  let lastYear = firstYear;
+  for (const event of events) {
+    assert(/^[a-z0-9][a-z0-9-]*$/.test(event.id) && !records.has(event.id), `Invalid or duplicate stable ID ${event.id}`);
+    assert(Object.hasOwn(categoryNames, event.category) && Object.hasOwn(statuses, event.researchStatus), `Invalid record classification for ${event.id}`);
+    assert(/^\d{4}(?:-\d{2}(?:-\d{2})?)?$/.test(event.startDate) &&
+      (!event.endDate || /^\d{4}(?:-\d{2}(?:-\d{2})?)?$/.test(event.endDate)), `Unknown date format for ${event.id}`);
+    records.set(event.id, event);
+    lastYear = Math.max(lastYear, yearOf(event.endDate || event.startDate));
+    if (event.parentId) {
+      if (!components.has(event.parentId)) components.set(event.parentId, []);
+      components.get(event.parentId).push(event);
+    }
+  }
+  const years = new Map(Array.from({length: lastYear - firstYear + 1}, (_, i) => [firstYear + i, []]));
+  for (const event of events.sort(compareRecords)) {
+    for (let year = yearOf(event.startDate); year <= yearOf(event.endDate || event.startDate); year++) {
+      years.get(year).push(event);
+    }
+  }
+
+  fs.mkdirSync(output);
+  for (const name of publicFiles) fs.copyFileSync(path.join(root, name), path.join(output, name));
+  fs.cpSync(path.join(root, 'assets'), path.join(output, 'assets'), { recursive: true });
+  const urls = ['/'];
+  function savePage(route, content) {
+    const save = path.join(output, '.' + route, 'index.html');
+    fs.mkdirSync(path.dirname(save), { recursive: true });
+    fs.writeFileSync(save, content, { flag: 'wx' });
+    urls.push(route);
+  }
+  const homepage = read('index.html');
+  const re = /<link rel="canonical" href="https:\/\/[^"<>]+\/">/;
+  assert(re.test(homepage), 'Homepage canonical element is missing');
+  fs.writeFileSync(path.join(output, 'index.html'), homepage.replace(re, `<link rel="canonical" href="${site.origin}/">`), { flag: 'wx' });
+  savePage('/records/', allYearsPage(years, events.length, site));
+  for (const [year, eventsForYear] of years) {
+    const pageCount = Math.max(1, Math.ceil(eventsForYear.length / pageSize));
+    for (let page = 1; page <= pageCount; page++) {
+      savePage(yearPath(year, page), yearlyPage(year, eventsForYear, page, site));
+    }
+  }
+  for (const event of events) savePage(recordPath(event.id), recordPage(event, records, components, site));
+  assert(urls.length <= 50000, 'Split the sitemap before publishing more than 50,000 URLs');
+  const sitemap = urls.map(route => `  <url><loc>${html(site.origin + route)}</loc></url>`).join('\n');
+  fs.writeFileSync(path.join(output, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap}\n</urlset>\n`);
+  fs.writeFileSync(path.join(output, 'robots.txt'), `User-agent: *\nSitemap: ${site.origin}/sitemap.xml\n`);
+  console.log(`Generated ${events.length.toLocaleString('en-US')} permanent record pages and ${urls.length.toLocaleString('en-US')} sitemap URLs in ${output}.`);
+}
+
+if (require.main === module) build(process.argv[2]);
+module.exports = { recordPath, yearPath, firstYear, pageSize };
