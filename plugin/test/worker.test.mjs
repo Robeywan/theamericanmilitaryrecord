@@ -128,3 +128,16 @@ test('bounds input and handles invalid protocol without contacting the archive',
   assert.equal(get.status,405);
   assert.equal(service.requests.length,0);
 });
+
+test('uses the runtime fetch receiver and omits missing year links',async(t)=>{
+  const service = createArchiveService();
+  t.mock.method(globalThis, 'fetch', function (url) {
+    assert.equal(this, globalThis);
+    assert.equal(url, origin + '/api/v1/years/2100.tsv');
+    return new Response(null, { status: 404 });
+  });
+  const result = (await call(service,'browse_year',{year:2100})).structuredContent;
+  assert.deepEqual(result.records,[]);
+  assert.equal(result.year,2100);
+  assert.equal(result.yearUrl,undefined);
+});

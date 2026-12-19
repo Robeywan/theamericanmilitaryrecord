@@ -1,0 +1,20 @@
+{
+  "name": "american-military-record-dev",
+  "interface": {
+    "displayName": "American Military Record Development"
+  },
+  "plugins": [
+    {
+      "name": "american-military-record",
+      "source": {
+        "source": "local",
+        "path": "./plugin/american-military-record"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Education & Research"
+    }
+  ]
+}

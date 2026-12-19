@@ -1,5 +1,8 @@
 'use strict';
 
+const fs = require('node:fs');
+const path = require('node:path');
+
 module.exports = {
   '/plugin/': {
     title: 'American Military Record plugin',
@@ -18,6 +21,7 @@ module.exports = {
         <li>Open the Siege of Boston record. What dates and source does the archive list?</li>
       </ul>
       <p>The archive is provisional. Some records have no attached reference, and an empty search does not establish that an event did not occur.</p>
+      <p><a href="/plugin/demo/">Watch the Codex walkthrough or read its transcript</a></p>
       <nav class="archive-path" aria-label="Plugin information">
         <a href="/plugin/privacy/">Privacy</a>
         <a href="/plugin/terms/">Terms of use</a>
@@ -57,5 +61,19 @@ module.exports = {
       <p>For an archive lookup problem, include the record link, search words you can share publicly, and what happened. For a historical correction, include the existing record ID and a published reference, including the page number if known.</p>
       <p><a href="https://github.com/Robeywan/theamericanmilitaryrecord/issues">Report a problem in the archive’s GitHub issue tracker</a></p>
       <p>Issues are public. Keep private information, restricted research, and sensitive locations out of the issue. To confirm what the plugin can do, return to <a href="/plugin/">the plugin overview</a>.</p>`,
+  },
+  '/plugin/demo/': {
+    title: 'American Military Record plugin walkthrough',
+    description: 'Watch the American Military Record plugin in Codex and read the prompts, tool calls, and results.',
+    body: `
+      <p>This recording presents the prompts, tool calls, and responses from the American Military Record plugin running in Codex. The video has no audio.</p>
+      <video class="archive-walkthrough" controls preload="metadata" aria-label="American Military Record walkthrough" aria-describedby="walkthrough-transcript-link">
+        <source src="/assets/plugin/codex-review.webm" type="video/webm">
+      </video>
+      <p id="walkthrough-transcript-link"><a href="#walkthrough-transcript">Read the complete transcript</a>.</p>
+      <h2 id="walkthrough-transcript">Transcript</h2>
+      <p>The test used version 1.0.0 from the American Military Record development marketplace and the live public archive.</p>
+      ${fs.readFileSync(path.join(__dirname, 'plugin-walkthrough.html'), 'utf8')}
+      <p><a href="/plugin/">Return to the plugin overview</a></p>`,
   },
 };

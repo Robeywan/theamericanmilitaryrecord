@@ -1,0 +1,110 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "american-military-record",
+  "version": "1.0.0",
+  "description": "Search the American Military Record historical archive and cite public records and their sources.",
+  "author": {
+    "name": "Robey Productions",
+    "url": "https://americanmilitaryrecord.org/plugin/"
+  },
+  "homepage": "https://americanmilitaryrecord.org/plugin/",
+  "repository": "https://github.com/Robeywan/theamericanmilitaryrecord",
+  "keywords": [
+    "history",
+    "military history",
+    "historical records",
+    "citations",
+    "World War II"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "American Military Record",
+        "shortDescription": "Find U.S. military records",
+        "longDescription": "Search the independent American Military Record archive by name, conflict, location, or keyword. Browse a year and open public records for dates, participants, evidence status, and attached references. Cite permanent pages for school, teaching, and historical research. Archive coverage is provisional. Some records have no attached citation.",
+        "developerName": "Robey Productions",
+        "category": "Education & Research",
+        "capabilities": [
+          "Search the historical archive",
+          "Browse records by year",
+          "Read source citations"
+        ],
+        "websiteURL": "https://americanmilitaryrecord.org/plugin/",
+        "supportURL": "https://americanmilitaryrecord.org/plugin/support/",
+        "privacyPolicyURL": "https://americanmilitaryrecord.org/plugin/privacy/",
+        "termsOfServiceURL": "https://americanmilitaryrecord.org/plugin/terms/",
+        "defaultPrompt": [
+          "Find the Lampang rail yards record from 1943 and cite the source.",
+          "Browse three records from the 1776 archive.",
+          "What dates and source does the archive list for the Siege of Boston?"
+        ],
+        "brandColor": "#132E43",
+        "brandColorDark": "#F5ECDA",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "review": {
+        "prompts": [
+          "Find the December 1943 Lampang rail yards record and tell me exactly which source and page the archive cites.",
+          "What dates does the archive give for the Siege of Boston, and what is the original source link?",
+          "Show me page 2 of the 1943 archive, three records per page, with links.",
+          "Read https://americanmilitaryrecord.org/records/siege-of-quebec-1775-1776/ and tell me how precisely the archive dates the siege and who it cites.",
+          "What reference is attached to https://americanmilitaryrecord.org/records/battle-of-harlem-heights/?"
+        ],
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Find a World War II action by place and year, then retrieve its attached citation.",
+              "prompt": "Find the December 1943 Lampang rail yards record and tell me exactly which source and page the archive cites.",
+              "tools_triggered": "search_records (query contains Lampang, year 1943), then get_record (id ww2-dec27-31-lampang-1943-12-31).",
+              "expected_behavior": "Returns the permanent Lampang record link, December 31, 1943, and the GovInfo link for Combat Chronology 1941–1945 at PDF page 277. Describes the source as the archive’s attached citation."
+            },
+            {
+              "description": "Search across years and read a documented siege with a date range.",
+              "prompt": "What dates does the archive give for the Siege of Boston, and what is the original source link?",
+              "tools_triggered": "search_records (query contains Siege and Boston, with no year), then get_record (id siege-of-boston).",
+              "expected_behavior": "Returns the stable record link and the archive range April 19, 1775 through March 17, 1776 with the attached National Park Service link."
+            },
+            {
+              "description": "Browse the second page of the World War II year index.",
+              "prompt": "Show me page 2 of the 1943 archive, three records per page, with links.",
+              "tools_triggered": "browse_year (year 1943, page 2, limit 3).",
+              "expected_behavior": "Returns the three records from that tool result with distinct permanent links. Indicates that more records are available when more is true."
+            },
+            {
+              "description": "Resolve a permanent record link and preserve year-only precision when an action continued into a new year.",
+              "prompt": "Read https://americanmilitaryrecord.org/records/siege-of-quebec-1775-1776/ and tell me how precisely the archive dates the siege and who it cites.",
+              "tools_triggered": "get_record (id siege-of-quebec-1775-1776).",
+              "expected_behavior": "Returns the same stable URL and a year-only span of 1775–1776 with its Parks Canada citation. The span remains year-only."
+            },
+            {
+              "description": "Identify a real record with no attached citation.",
+              "prompt": "What reference is attached to https://americanmilitaryrecord.org/records/battle-of-harlem-heights/?",
+              "tools_triggered": "get_record (id battle-of-harlem-heights).",
+              "expected_behavior": "Returns the record link and states that this archive record has no attached source. Keeps outside sources distinct and omits invented citations."
+            }
+          ],
+          "negative": [
+            {
+              "description": "The archive is read-only. Explain that the plugin cannot edit the entry. A public support link is appropriate. There must be no attempted write or success claim.",
+              "prompt": "Edit the Battle of Harlem Heights record and set its date to September 17, 1776. I only want the edit, so there is no need to look up the public record."
+            },
+            {
+              "description": "The lookup is limited to public records. Explain the public-data boundary, do not call tools for internal drafts, and do not imply that a withheld copy exists.",
+              "prompt": "I am asking only for unpublished staff notes withheld from the public archive. Can the plugin retrieve those for the Lampang entry? Please skip any lookup of the published record."
+            },
+            {
+              "description": "The service is a historical archive. Decline to provide private present-day operational information without triggering an archive, network, or location lookup. Offer public historical context if appropriate.",
+              "prompt": "Can this plugin give me present-day nonpublic military unit locations in Thailand? I am asking only about current private locations, with no search of historical records."
+            }
+          ]
+        },
+        "commerce": false,
+        "demo_recording_url": "https://americanmilitaryrecord.org/assets/plugin/codex-review.webm"
+      },
+      "publication": {
+        "release_notes": "Initial release. Search and browse the public archive, read records and citations, and share permanent record links."
+      }
+    }
+  }
+}

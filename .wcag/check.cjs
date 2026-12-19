@@ -9,7 +9,7 @@ const root=fs.realpathSync(process.argv[2]||setup.root);
 const report={version:axe.version,html:0,images:0,documents:0,media:0,checks:[],errors:[],warnings:[],findings:{},samples:[]};
 const files=[],families=new Map();
 const tags=['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa'];
-const mime={html:'text/html',htm:'text/html',js:'text/javascript',mjs:'text/javascript',css:'text/css',webmanifest:'application/manifest+json',json:'application/json',svg:'image/svg+xml',png:'image/png',webp:'image/webp',jpg:'image/jpeg',jpeg:'image/jpeg',woff:'font/woff',woff2:'font/woff2',avif:'image/avif',mp3:'audio/mpeg',mp4:'video/mp4',vtt:'text/vtt',wasm:'application/wasm',ico:'image/x-icon'};
+const mime={html:'text/html',htm:'text/html',js:'text/javascript',mjs:'text/javascript',css:'text/css',webmanifest:'application/manifest+json',json:'application/json',svg:'image/svg+xml',png:'image/png',webp:'image/webp',jpg:'image/jpeg',jpeg:'image/jpeg',woff:'font/woff',woff2:'font/woff2',avif:'image/avif',mp3:'audio/mpeg',mp4:'video/mp4',webm:'video/webm',vtt:'text/vtt',wasm:'application/wasm',ico:'image/x-icon'};
 function walk(dir=''){
  for(const x of fs.readdirSync(path.join(root,dir),{withFileTypes:true})){
   if(x.name.startsWith('.')||x.isSymbolicLink()||['node_modules','vendor','test-results','playwright-report'].includes(x.name))continue;

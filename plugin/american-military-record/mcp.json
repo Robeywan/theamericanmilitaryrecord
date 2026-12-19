@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "american-military-record": {
+      "type": "streamable-http",
+      "url": "https://mcp.americanmilitaryrecord.com/mcp"
+    }
+  }
+}

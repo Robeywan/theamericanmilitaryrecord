@@ -116,6 +116,10 @@ const sitemapUrls = [...sitemap.matchAll(/<url><loc>([^<]+)<\/loc><\/url>/g)].ma
 assert.equal(sitemapUrls.length, publicRoutes.size, 'Sitemap size and public page count disagree');
 assert.deepEqual(new Set(sitemapUrls), new Set([...publicRoutes].map(route => origin + route)), 'Sitemap routes disagree');
 assert(read('robots.txt').includes(`Sitemap: ${origin}/sitemap.xml`), 'Sitemap discovery missing');
+const walkthrough = read('plugin/demo/index.html');
+assert(walkthrough.includes('id="walkthrough-transcript"'), 'The video needs an HTML transcript');
+assert(walkthrough.includes('src="/assets/plugin/codex-review.webm"'), 'The walkthrough video link is missing');
+assert(fs.statSync(path.join(site, 'assets', 'plugin', 'codex-review.webm')).size > 0, 'The walkthrough video is missing');
 
 for (const route of publicRoutes) {
   recordLinks.set(route, checkPage(route, events.get(route)));

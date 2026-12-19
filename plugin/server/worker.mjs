@@ -156,11 +156,11 @@ async function readRequest(request) {
   }
 }
 
-export function createArchiveService(read = fetch) {
+export function createArchiveService(read = (url, options) => globalThis.fetch(url, options)) {
   async function publicData(path, limit) {
     let response;
     try {
-      response = await read(origin + path, { redirect: 'error', cf: { cacheEverything: true, cacheTtl: 300 } });
+      response = await read(origin + path, { redirect: 'manual', cf: { cacheEverything: true, cacheTtl: 300 } });
     } catch {
       throw new UpstreamUnavailable();
     }
@@ -189,7 +189,8 @@ export function createArchiveService(read = fetch) {
       terms ? findRows(data, terms, input.limit) : browseRows(data, input.page, input.limit);
     return {
       ...(terms ? { query: input.query } : { page: input.page }),
-      ...(input.year ? { year: input.year, yearUrl: origin + '/years/' + input.year + '/' } : {}),
+      ...(input.year ? { year: input.year } : {}),
+      ...(input.year && data !== null ? { yearUrl: origin + '/years/' + input.year + '/' } : {}),
       ...matches, message: catalogMessage,
     };
   }

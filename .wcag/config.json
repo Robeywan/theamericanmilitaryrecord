@@ -20,7 +20,8 @@
     "plugin/index.html",
     "plugin/privacy/index.html",
     "plugin/terms/index.html",
-    "plugin/support/index.html"
+    "plugin/support/index.html",
+    "plugin/demo/index.html"
   ],
   "noScriptPaths": [
     "index.html",
@@ -31,7 +32,8 @@
     "plugin/index.html",
     "plugin/privacy/index.html",
     "plugin/terms/index.html",
-    "plugin/support/index.html"
+    "plugin/support/index.html",
+    "plugin/demo/index.html"
   ],
   "probes": [
     {
