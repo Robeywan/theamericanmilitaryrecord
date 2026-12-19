@@ -82,6 +82,15 @@ function checkPage(route, event) {
     assert.equal(data['@type'], 'WebPage', route);
     assert.equal(data.url, origin + route, route);
     assert.equal(data.mainEntity.identifier, event.id, route);
+    const publicRecord = JSON.parse(read(route.slice(1) + 'record.json'));
+    assert.deepEqual(publicRecord, {
+      id: event.id, title: event.title, url: origin + route,
+      startDate: event.startDate, endDate: event.endDate || null,
+      category: event.category, conflict: event.conflict, location: event.location,
+      participants: event.branches, summary: event.summary, researchStatus: event.researchStatus,
+      sources: expected.map(({ name, url }) => ({ title: name, url })),
+      parentId: event.parentId || null,
+    }, 'Public plugin record in ' + route);
     assert.deepEqual((data.mainEntity.citation ?? []).map(({url, name}) => ({url, name})), expected, route);
     if (event.parentId) assert(links.some(link => attr(link, 'href') === recordPath(event.parentId)), `Parent record in ${route}`);
   }
@@ -97,7 +106,7 @@ for (const [route, event] of events) {
   }
 }
 const lastYear = Math.max(...allYears.keys());
-const publicRoutes = new Set(['/', '/records/', ...events.keys()]);
+const publicRoutes = new Set(['/', '/records/', ...Object.keys(require('./plugin-pages.cjs')), ...events.keys()]);
 for (let year = firstYear; year <= lastYear; year++) {
   const entries = allYears.get(year) ?? new Set();
   for (let page = 1; page <= Math.max(1, Math.ceil(entries.size / pageSize)); page++) publicRoutes.add(yearPath(year, page));
@@ -122,6 +131,26 @@ for (let year = firstYear; year <= lastYear; year++) {
   }
   assert.equal(seen.length, expected.size, `Duplicated or missing records for ${year}`);
   assert.deepEqual(new Set(seen), expected, `Year coverage in ${year}`);
+}
+function checkCatalog(file,expected) {
+  const ids=new Set();
+  for(const line of read(file).trimEnd().split('\n').filter(Boolean)){
+    const delimiter=line.indexOf('\t');
+    assert(delimiter>0,'Search index row without a keyword field');
+    const row=JSON.parse(line.slice(delimiter+1));
+    const route=recordPath(row.id), record=events.get(route);
+    assert(record&&expected.has(route)&&!ids.has(route),'Invalid catalog entry '+row.id);
+    assert.deepEqual(row,{
+      id:record.id,title:record.title,startDate:record.startDate,endDate:record.endDate||null,
+      category:record.category,conflict:record.conflict,location:record.location,sourceCount:record.sources.length,
+    },'Catalog metadata for '+row.id);
+    ids.add(route);
+  }
+  assert.deepEqual(ids,expected,'Catalog coverage in '+file);
+}
+checkCatalog('api/v1/catalog.tsv',new Set(events.keys()));
+for(let year=firstYear;year<=lastYear;year++){
+  checkCatalog('api/v1/years/'+year+'.tsv',allYears.get(year)??new Set());
 }
 const reached = new Set(['/']);
 const queue = ['/'];

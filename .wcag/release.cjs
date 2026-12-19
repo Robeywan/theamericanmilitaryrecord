@@ -12,6 +12,8 @@ process.env.WCAG_REPORT ||= path.resolve('.build', 'wcag-report.json');
 try {
   run(['scripts/build-site.cjs', output]);
   run(['scripts/check-records.cjs', output]);
+  process.env.AMR_SITE_OUTPUT = path.resolve(output);
+  run(['--test', 'plugin/test/worker.test.mjs']);
   run([path.join(__dirname, 'check.cjs'), output, ...process.argv.slice(2)]);
 } catch (error) {
   process.exitCode = error.status || 1;

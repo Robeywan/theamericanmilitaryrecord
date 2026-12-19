@@ -16,14 +16,22 @@
     "records/fort-laurens-established/index.html",
     "records/parkinson-s-relief-party-skirmish-at-tipton-s-farm-1788/index.html",
     "records/battle-of-harlem-heights/index.html",
-    "records/ww2-dec27-31-lampang-1943-12-31/index.html"
+    "records/ww2-dec27-31-lampang-1943-12-31/index.html",
+    "plugin/index.html",
+    "plugin/privacy/index.html",
+    "plugin/terms/index.html",
+    "plugin/support/index.html"
   ],
   "noScriptPaths": [
     "index.html",
     "records/index.html",
     "years/1943/page/2/index.html",
     "records/ww2-dec27-31-lampang-1943-12-31/index.html",
-    "records/battle-of-harlem-heights/index.html"
+    "records/battle-of-harlem-heights/index.html",
+    "plugin/index.html",
+    "plugin/privacy/index.html",
+    "plugin/terms/index.html",
+    "plugin/support/index.html"
   ],
   "probes": [
     {

@@ -81,6 +81,7 @@ ${body}
   <footer class="site-footer page-width archive-footer">
     <a class="footer-brand" href="/">${html(siteName)}</a>
     <a href="/records/">Browse records by year</a>
+    <a href="/plugin/">Research plugin</a>
   </footer>
 </body>
 </html>
@@ -197,6 +198,35 @@ function yearlyPage(year, records, page, site) {
   return documentPage({ ...site, title, description: `Browse the public historical records indexed for ${year}.`, route: yearPath(year, page), body });
 }
 
+function recordData(event, origin) {
+  const route = recordPath(event.id);
+  return {
+    id: event.id, title: event.title, url: origin + route,
+    startDate: event.startDate, endDate: event.endDate || null,
+    category: event.category, conflict: event.conflict,
+    location: event.location, participants: event.branches,
+    summary: event.summary, researchStatus: event.researchStatus,
+    sources: event.sources.map(source => ({ title: source.title, url: new URL(source.url).href })),
+    parentId: event.parentId || null,
+  };
+}
+
+function catalogRow(event) {
+  const tokens = [
+    event.id, event.title, event.conflict, event.location, categoryNames[event.category],
+    ...event.branches, ...(Array.isArray(event.aliases) ? event.aliases : []),
+  ].join(' ').normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+  const info = {
+    id: event.id, title: event.title, startDate: event.startDate,
+    endDate: event.endDate || null, category: event.category,
+    conflict: event.conflict, location: event.location, sourceCount: event.sources.length,
+  };
+  return tokens + '\t' + JSON.stringify(info);
+}
+
+const pluginPages = new Map(Object.entries(require('./plugin-pages.cjs')));
+
 function build(requested) {
   const output = path.resolve(requested || path.join(buildRoot, 'site'));
   const relative = path.relative(buildRoot, output);
@@ -255,7 +285,22 @@ function build(requested) {
       savePage(yearPath(year, page), yearlyPage(year, eventsForYear, page, site));
     }
   }
-  for (const event of events) savePage(recordPath(event.id), recordPage(event, records, components, site));
+  for (const [route, entry] of pluginPages) {
+    const body = '<article class="archive-paper"><h1>' + html(entry.title) + '</h1>\n' + entry.body + '</article>';
+    savePage(route, documentPage({ ...site, route, title: entry.title, description: entry.description, body }));
+  }
+  for (const event of events) {
+    const route = recordPath(event.id);
+    savePage(route, recordPage(event, records, components, site));
+    fs.writeFileSync(path.join(output, '.' + route, 'record.json'), JSON.stringify(recordData(event,site.origin)) + '\n', { flag: 'wx' });
+  }
+  const api = path.join(output,'api','v1');
+  fs.mkdirSync(path.join(api,'years'), { recursive: true });
+  const catalog = new Map(events.map(event=>[event.id,catalogRow(event)]));
+  fs.writeFileSync(path.join(api,'catalog.tsv'), events.map(event=>catalog.get(event.id)).join('\n')+'\n');
+  for (const [year, entries] of years) {
+    fs.writeFileSync(path.join(api,'years',year+'.tsv'), entries.map(event=>catalog.get(event.id)).join('\n'));
+  }
   assert(urls.length <= 50000, 'Split the sitemap before publishing more than 50,000 URLs');
   const sitemap = urls.map(route => `  <url><loc>${html(site.origin + route)}</loc></url>`).join('\n');
   fs.writeFileSync(path.join(output, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap}\n</urlset>\n`);
