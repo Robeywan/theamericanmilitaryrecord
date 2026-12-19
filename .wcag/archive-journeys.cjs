@@ -1,6 +1,8 @@
 'use strict';
 
 const assert = require('node:assert/strict');
+const referenceRecord = require('../events.json').find(event => event.id === 'yr26-12-12-george-washington-return');
+assert(referenceRecord && referenceRecord.summary && referenceRecord.sources.length);
 
 async function verifyArchiveJourney(browser, base, width, touch) {
   const context = await browser.newContext({
@@ -54,6 +56,13 @@ async function verifyArchiveJourney(browser, base, width, touch) {
     const missing = await page.goto(base + 'records/battle-of-harlem-heights/', { waitUntil: 'load' });
     assert(missing.ok());
     assert(await page.getByText('No reference is attached to this starter record yet.').isVisible());
+
+    const recent = await page.goto(base + 'records/' + referenceRecord.id + '/', { waitUntil: 'load' });
+    assert(recent.ok());
+    assert(await page.getByRole('heading', { level: 1, name: referenceRecord.title, exact: true }).isVisible());
+    assert.equal(await page.locator('.archive-summary').first().textContent(), referenceRecord.summary);
+    assert.equal(await page.locator('#record-sources a').first().getAttribute('href'), referenceRecord.sources[0].url);
+    assert(await page.getByRole('heading', { name: 'Cite this record', exact: true }).isVisible());
   } finally {
     await context.close();
   }
@@ -93,6 +102,17 @@ async function verifyEnhancedRecord(browser, base, width) {
     await page.keyboard.press('Enter');
     await page.waitForURL(base + 'records/siege-of-boston/');
     assert(await page.getByRole('heading', { level: 1, name: 'Siege of Boston' }).isVisible());
+
+    await page.goto(base + '#year=2026&entry=' + referenceRecord.id, { waitUntil: 'load' });
+    const recentDialog = page.getByRole('dialog', { name: referenceRecord.title, exact: true });
+    await recentDialog.waitFor();
+    assert.equal(await recentDialog.locator('.detail-summary').first().textContent(), referenceRecord.summary);
+    assert.equal(await recentDialog.locator('.source-list a').first().getAttribute('href'), referenceRecord.sources[0].url);
+    const recentPermanent = recentDialog.getByRole('link', { name: 'Open permanent record' });
+    await recentPermanent.focus();
+    await page.keyboard.press('Enter');
+    await page.waitForURL(base + 'records/' + referenceRecord.id + '/');
+    assert.equal(await page.locator('.archive-summary').first().textContent(), referenceRecord.summary);
   } finally {
     await page.close();
   }
