@@ -92,7 +92,7 @@ const cases = [
   ['read the plugin and policy pages at their permanent URLs',async()=>{
     await Promise.all([
       publicPage('/plugin/', /American Military Record plugin/),
-      publicPage('/plugin/privacy/', /Plugin privacy/),
+      publicPage('/plugin/privacy/', /Data retention/),
       publicPage('/plugin/terms/', /Plugin terms of use/),
       publicPage('/plugin/support/', /Plugin support/),
       publicPage('/plugin/demo/', /id="walkthrough-transcript"/),
