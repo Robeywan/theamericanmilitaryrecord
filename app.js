@@ -187,7 +187,7 @@ function render() {
   ['next-year','footer-next'].forEach(id=>$(id).disabled=state.year===LAST_YEAR);
   $('footer-prev').textContent=state.year===FIRST_YEAR?'Beginning of the record':`← ${state.year-1}`;
   $('footer-next').textContent=state.year===LAST_YEAR?'Current year':`${state.year+1} →`;
-  document.title=`${milestoneCollection?'Development milestones':state.scope==='all'?'All years':state.year} · The American Military Record`;
+  document.title=`${milestoneCollection?'Development milestones':state.scope==='all'?'All years':state.year} · American Military Record`;
 }
 
 function emptyState(yearCount) {

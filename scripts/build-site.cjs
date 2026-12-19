@@ -208,7 +208,7 @@ function build(requested) {
   assert(/^[a-z0-9-]+(?:\.[a-z0-9-]+)+$/.test(domain), 'Expected one canonical host in CNAME');
   const site = {
     origin: 'https://' + domain,
-    siteName: domain === 'theamericanmilitaryrecord.org' ? 'The American Military Record' : 'American Military Record',
+    siteName: 'American Military Record',
   };
   const events = JSON.parse(read('events.json'));
   assert(Array.isArray(events) && events.length, 'The public record index is empty');

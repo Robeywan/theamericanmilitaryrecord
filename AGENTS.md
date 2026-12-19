@@ -1,8 +1,8 @@
-# The American Military Record development standards
+# American Military Record development standards
 
 ## Website accessibility, machine readability, and automated navigation
 
-These are standing requirements for The American Military Record. Apply them across the existing website and in all future development, including new content, revisions, navigation, data, and interactive features, unless the project owner explicitly directs otherwise.
+These are standing requirements for American Military Record. Apply them across the existing website and in all future development, including new content, revisions, navigation, data, and interactive features, unless the project owner explicitly directs otherwise.
 
 1. Use semantic HTML, native elements for their intended purposes, descriptive page titles, landmark regions, and a logical heading hierarchy that reflects the content.
 2. Give every public educational page and historical record a permanent, canonical URL. Make each reachable from the site’s navigation or indexes through standard HTML links with meaningful link text. Preserve stable record identifiers and existing links when content moves.
