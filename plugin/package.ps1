@@ -21,6 +21,17 @@ foreach ($file in $files) {
         throw "Missing package file $file"
     }
 }
+$logo = Get-Item -LiteralPath (Join-Path $plugin 'assets/icon.png')
+Add-Type -AssemblyName System.Drawing
+$bitmap = [System.Drawing.Image]::FromFile($logo.FullName)
+try {
+    if ($bitmap.Width -ne $bitmap.Height -or $bitmap.Width -lt 48 -or
+        $bitmap.Width -gt 1024 -or $logo.Length -gt 1MB) {
+        throw 'The OpenAI upload portal requires a square icon of 48 to 1024 pixels and at most 1 MiB.'
+    }
+} finally {
+    $bitmap.Dispose()
+}
 $artifactDir = Join-Path $repository '.build/submissions'
 New-Item -Path $artifactDir -ItemType Directory -Force | Out-Null
 $stamp = (Get-Date).ToUniversalTime().ToString('yyyyMMddTHHmmssZ')
