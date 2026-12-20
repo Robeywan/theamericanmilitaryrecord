@@ -12,6 +12,10 @@ const reviewedRecords = [
   records.get('nav11-2026-09-07-navy-marine-interdiction-and-sinking-of-a-floating-refueling-vessel'),
   records.get('yr26-06-16-boat-eastern-pacific'),
   records.get('yr26-06-21-boat-caribbean'),
+  records.get('yr26-03-19-boat-eastern-pacific'),
+  records.get('yr26-03-27-prince-sultan-march-late'),
+  records.get('port-shuaiba-army-installation-attack-2026'),
+  records.get('iran-f15-shootdown-and-aircrew-rescues-2026'),
 ];
 assert(reviewedRecords.every(event => event && event.summary && event.sources.length));
 assert.match(reviewedRecords[0].summary, /Four Oregon Army National Guard helicopters/);
@@ -19,6 +23,10 @@ assert.match(reviewedRecords[1].summary, /four people[\s\S]*Just Security lists 
 assert.match(reviewedRecords[2].summary, /transfer[\s\S]*planned/);
 assert.match(reviewedRecords[3].summary, /two initial survivors[\s\S]*did not establish that the two were recovered/);
 assert.match(reviewedRecords[4].summary, /six initial survivors[\s\S]*had not confirmed a later rescue/);
+assert.match(reviewedRecords[5].summary, /three initial survivors[\s\S]*one survivor and two deaths[\s\S]*had not established/);
+assert.match(reviewedRecords[6].summary, /Reuters[\s\S]*12 wounded[\s\S]*Associated Press[\s\S]*15/);
+assert.match(reviewedRecords[7].summary, /six soldiers killed[\s\S]*four/);
+assert.match(reviewedRecords[8].summary, /April 2[\s\S]*April 4[\s\S]*April 3[\s\S]*April 5/);
 
 async function verifyArchiveJourney(browser, base, width, touch) {
   const context = await browser.newContext({
