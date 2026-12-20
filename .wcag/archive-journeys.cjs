@@ -124,6 +124,7 @@ const reviewedRecords = [
   records.get('postnav-1951-11-06-soviet-fighters-shoot-down-a-vp-6-neptune'),
   records.get('postnav-1952-07-31-chinese-fighters-attack-a-vp-731-mariner'),
   records.get('postnav-1952-08-27-sarsi-sunk-by-a-mine'),
+  records.get('nav91-1993-01-17-navy-tomahawk-strike-on-the-zaafaraniyah-facility'),
 ];
 assert(reviewedRecords.every(event => event && event.summary && event.sources.length));
 assert.match(reviewedRecords[0].summary, /Four Oregon Army National Guard helicopters/);
@@ -199,6 +200,8 @@ assert.match(records.get('my-lai-four-massacre-1968').summary, /unarmed Vietname
 assert.match(records.get('postnav-1951-11-06-soviet-fighters-shoot-down-a-vp-6-neptune').summary, /ten crew members were killed/);
 assert.match(records.get('postnav-1952-07-31-chinese-fighters-attack-a-vp-731-mariner').summary, /two killed and two wounded/);
 assert.match(records.get('postnav-1952-08-27-sarsi-sunk-by-a-mine').summary, /Army history reports four killed[\s\S]*Navy loss table lists two/);
+assert(records.get('nav91-1993-01-17-navy-tomahawk-strike-on-the-zaafaraniyah-facility').sources.some(source => source.url.includes('la-xpm-1993-01-19-mn-1650-story.html')));
+assert(records.get('nav91-1994-09-24-cap-haitien-central-police-station-shooting').sources.some(source => source.url.includes('la-xpm-1994-09-30-mn-44873-story.html')));
 
 async function verifyArchiveJourney(browser, base, width, touch) {
   const context = await browser.newContext({
