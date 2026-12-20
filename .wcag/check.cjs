@@ -104,16 +104,17 @@ async function test(){
  report.browser=browser.version();
  try{
   const cases=[...pages].map(file=>({file,javaScriptEnabled:true}));
+  for(const variant of setup.variants||[])cases.push({file:variant.file,javaScriptEnabled:true,hash:variant.hash,variant:variant.name});
   for(const file of setup.noScriptPaths||[])cases.push({file,javaScriptEnabled:false});
   const matrix=cases.flatMap(test=>[1366,320,768].map(width=>({...test,width})));
-  async function verifyPage({file,width,javaScriptEnabled}){
+  async function verifyPage({file,width,javaScriptEnabled,hash,variant}){
    const page=await browser.newPage({viewport:{width,height:850},hasTouch:width<1024,serviceWorkers:'block',reducedMotion:'reduce'});
    page.setDefaultTimeout(12000);
    page.setDefaultNavigationTimeout(25000);
-   const rec={file,width,javaScriptEnabled,states:[],violations:[],review:[],runtime:0};report.checks.push(rec);
+   const rec={file,width,javaScriptEnabled,variant:variant||null,states:[],violations:[],review:[],runtime:0};report.checks.push(rec);
    page.on('pageerror',e=>{rec.runtime++; if(process.env.WCAG_DEBUG)console.error(file,e.message.slice(0,120),e.stack?.split('\n')[1])});
    try{
-    const pageUrl=base+file.replace(/(^|\/)index\.html$/i,'$1');
+    const pageUrl=base+file.replace(/(^|\/)index\.html$/i,'$1')+(hash||'');
     await page.route('**/*',r=>{
      const request=r.request();
      if(!request.url().startsWith(base))return r.abort();
@@ -170,10 +171,10 @@ async function test(){
      console.log('Passed no-script record and source journey at '+width+' CSS pixels with '+(touch?'touch.':'keyboard.'));
     }catch(e){report.errors.push(['no-script record journey',width,e.message.slice(0,600)])}
    }
-   for(const width of [1366,320]){
+   for(const [width,touch] of [[1366,false],[320,false],[768,true]]){
     try{
-     await verifyEnhancedRecord(browser,base,width);
-     console.log('Passed legacy record, dialog, export, focus and permanent link at '+width+' CSS pixels.');
+     await verifyEnhancedRecord(browser,base,width,touch);
+     console.log('Passed directory cards, filters, dialog, export, focus and permanent link at '+width+' CSS pixels with '+(touch?'touch.':'keyboard.'));
     }catch(e){report.errors.push(['enhanced record journey',width,e.message.slice(0,600)])}
    }
   }

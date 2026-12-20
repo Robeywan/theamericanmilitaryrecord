@@ -67,7 +67,7 @@ function documentPage({ title, description, route, body, origin, siteName, data 
   <title>${html(title)} · ${html(siteName)}</title>
   <link rel="canonical" href="${html(canonical)}">
   <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/archive.css">${structuredData}
+  <link rel="stylesheet" href="/archive.css?v=20261220-directory-descriptions-1">${structuredData}
 </head>
 <body class="permanent-archive">
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -191,7 +191,7 @@ function yearlyPage(year, records, page, site) {
       <p class="archive-summary">${records.length} indexed ${records.length === 1 ? 'record' : 'records'}. Coverage is incomplete.</p>
       ${pagination}
       ${shown.length ? `<ul class="archive-year-records">
-        ${shown.map(event => `<li><a href="${recordPath(event.id)}">${html(event.title)}</a><p>${dates(event)} · ${html(categoryNames[event.category])}</p></li>`).join('\n        ')}
+        ${shown.map(event => `<li><a href="${recordPath(event.id)}">${html(event.title)}<span class="sr-only">— ${dates(event)}</span></a><p class="archive-record-summary">${html(event.summary)}</p><p>${dates(event)} · ${html(categoryNames[event.category])}</p></li>`).join('\n        ')}
       </ul>` : '<p>Indexing is pending for this year.</p>'}
       ${pagination}
     </article>`;

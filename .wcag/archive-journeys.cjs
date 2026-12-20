@@ -4,15 +4,21 @@ const assert = require('node:assert/strict');
 const records = new Map(require('../events.json').map(event => [event.id, event]));
 const referenceRecord = records.get('yr26-12-12-george-washington-return');
 assert(referenceRecord && referenceRecord.summary && referenceRecord.sources.length);
+const first2026Record = records.get('africom-somalia-airstrike-36167');
+assert(first2026Record && first2026Record.summary && first2026Record.sources.length);
 const reviewedRecords = [
   records.get('yr26-07-29-hagen-fire'),
   records.get('recent-2026-09-19-u-s-strike-on-a-go-fast-vessel-in-the-caribbean'),
   records.get('nav11-2026-09-07-navy-marine-interdiction-and-sinking-of-a-floating-refueling-vessel'),
+  records.get('yr26-06-16-boat-eastern-pacific'),
+  records.get('yr26-06-21-boat-caribbean'),
 ];
 assert(reviewedRecords.every(event => event && event.summary && event.sources.length));
 assert.match(reviewedRecords[0].summary, /Four Oregon Army National Guard helicopters/);
 assert.match(reviewedRecords[1].summary, /four people[\s\S]*Just Security lists three/);
 assert.match(reviewedRecords[2].summary, /transfer[\s\S]*planned/);
+assert.match(reviewedRecords[3].summary, /two initial survivors[\s\S]*did not establish that the two were recovered/);
+assert.match(reviewedRecords[4].summary, /six initial survivors[\s\S]*had not confirmed a later rescue/);
 
 async function verifyArchiveJourney(browser, base, width, touch) {
   const context = await browser.newContext({
@@ -48,6 +54,10 @@ async function verifyArchiveJourney(browser, base, width, touch) {
     await follow(page.getByRole('link', { name: 'Browse records by year', exact: true }), 'records/');
     await follow(page.getByRole('link', { name: '1943', exact: true }), 'years/1943/');
     await follow(page.getByRole('link', { name: 'Next page', exact: true }).first(), 'years/1943/page/2/');
+    const firstListed = page.locator('.archive-year-records li').first();
+    const firstListedId = (await firstListed.locator('a').getAttribute('href')).split('/')[2];
+    assert.equal(await firstListed.locator('.archive-record-summary').textContent(), records.get(firstListedId).summary);
+    assert(await firstListed.locator('.archive-record-summary').isVisible());
     const record = page.locator('.archive-year-records a').first();
     const recordUrl = await record.getAttribute('href');
     assert(recordUrl.startsWith('/records/'));
@@ -62,6 +72,12 @@ async function verifyArchiveJourney(browser, base, width, touch) {
     assert(await page.getByRole('heading', { name: 'Fourteenth Air Force bombers raid the Lampang rail yards' }).isVisible());
     assert.match(await page.locator('#record-sources a').first().getAttribute('href'), /govinfo\.gov\/.+#page=277$/);
     assert(await page.getByRole('heading', { name: 'Cite this record', exact: true }).isVisible());
+
+    const year = await page.goto(base + 'years/2026/', { waitUntil: 'load' });
+    assert(year.ok());
+    const example = page.locator('.archive-year-records li').filter({ has: page.locator('a[href="/records/' + first2026Record.id + '/"]') });
+    assert.equal(await example.locator('.archive-record-summary').textContent(), first2026Record.summary);
+    assert(await example.locator('.archive-record-summary').isVisible());
 
     const missing = await page.goto(base + 'records/battle-of-harlem-heights/', { waitUntil: 'load' });
     assert(missing.ok());
@@ -87,15 +103,69 @@ async function verifyArchiveJourney(browser, base, width, touch) {
   }
 }
 
-async function verifyEnhancedRecord(browser, base, width) {
+async function verifyEnhancedRecord(browser, base, width, touch = false) {
   const page = await browser.newPage({
-    viewport: { width, height: 850 }, reducedMotion: 'reduce', serviceWorkers: 'block',
+    viewport: { width, height: 850 }, hasTouch: touch, reducedMotion: 'reduce', serviceWorkers: 'block',
     acceptDownloads: true,
   });
   page.setDefaultTimeout(12000);
   page.setDefaultNavigationTimeout(25000);
   try {
     await page.route('**/*', route => route.request().url().startsWith(base) ? route.continue() : route.abort());
+    await page.goto(base + '#year=2026', { waitUntil: 'load' });
+    const firstCard = page.locator('#record-list article.record').first();
+    const firstLink = firstCard.getByRole('link', { name: first2026Record.title });
+    await firstLink.waitFor();
+    assert.equal(await firstCard.getByRole('link', { name: first2026Record.title + ' — Jan 1, 2026', exact: true }).count(), 1);
+    assert.equal(await firstCard.locator('.record-summary').textContent(), first2026Record.summary);
+    assert(await firstCard.locator('.record-summary').isVisible());
+    assert.equal(await firstLink.getAttribute('href'), '/records/' + first2026Record.id + '/');
+    await firstLink.focus();
+    await page.keyboard.press('Enter');
+    const firstDialog = page.getByRole('dialog', { name: first2026Record.title, exact: true });
+    await firstDialog.waitFor();
+    assert.equal(await firstDialog.locator('.detail-summary').first().textContent(), first2026Record.summary);
+    await page.keyboard.press('Escape');
+    await firstDialog.waitFor({ state: 'hidden' });
+    assert.equal(await firstLink.evaluate(node => document.activeElement === node), true, 'Focus should return to the card title');
+    await firstCard.locator('.record-summary').scrollIntoViewIfNeeded();
+    const descriptionReceivesPointer = await firstCard.locator('.record-summary').evaluate(node => {
+      const box = node.getBoundingClientRect();
+      const target = document.elementFromPoint(box.left + box.width / 2, box.top + box.height / 2);
+      return target === node || node.contains(target);
+    });
+    assert(descriptionReceivesPointer, 'Description text should remain selectable');
+    const arrow = firstCard.locator('.record-arrow');
+    await arrow.scrollIntoViewIfNeeded();
+    const arrowBox = await arrow.boundingBox();
+    if (touch) await page.touchscreen.tap(arrowBox.x + arrowBox.width / 2, arrowBox.y + arrowBox.height / 2);
+    else await page.mouse.click(arrowBox.x + arrowBox.width / 2, arrowBox.y + arrowBox.height / 2);
+    await firstDialog.waitFor();
+    await page.keyboard.press('Escape');
+    await firstDialog.waitFor({ state: 'hidden' });
+
+    const development = page.locator('.category-tab[data-view="development"]');
+    const developmentBox = await development.boundingBox();
+    assert(developmentBox.x >= 0 && developmentBox.x + developmentBox.width <= width, 'Development filter should remain within the viewport');
+    await development.focus();
+    await page.keyboard.press('Enter');
+    assert.equal(await development.getAttribute('aria-pressed'), 'true');
+    await page.locator('.category-tab[data-view="all"]').focus();
+    await page.keyboard.press('Enter');
+
+    await page.locator('#search').fill('Hagen Fire');
+    const filtered = page.locator('#record-list article.record').first();
+    assert.equal(await filtered.locator('.record-summary').textContent(), reviewedRecords[0].summary);
+    assert(await filtered.locator('.record-summary').isVisible());
+
+    await page.goto(base + '#year=2026&page=2', { waitUntil: 'load' });
+    const paged = page.locator('#record-list article.record').first();
+    const pagedLink = paged.locator('a[data-entry]');
+    await pagedLink.waitFor();
+    const pagedRecord = records.get(await pagedLink.getAttribute('data-entry'));
+    assert(pagedRecord);
+    assert.equal(await paged.locator('.record-summary').textContent(), pagedRecord.summary);
+
     await page.goto(base + '#year=1775&entry=siege-of-boston', { waitUntil: 'load' });
     const dialog = page.getByRole('dialog', { name: 'Siege of Boston', exact: true });
     const permanent = dialog.getByRole('link', { name: 'Open permanent record' });
@@ -143,6 +213,21 @@ async function verifyEnhancedRecord(browser, base, width) {
     await page.keyboard.press('Enter');
     await page.waitForURL(base + 'records/' + wildfire.id + '/');
     assert.equal(await page.locator('.archive-summary').first().textContent(), wildfire.summary);
+
+    await page.goto(base + '#year=2026', { waitUntil: 'load' });
+    const enlargedCard = page.locator('#record-list article.record').first();
+    await enlargedCard.locator('.record-summary').waitFor();
+    await page.addStyleTag({ content: 'html { font-size: 200% !important; } * { line-height: 1.5 !important; letter-spacing: .12em !important; word-spacing: .16em !important; } p { margin-bottom: 2em !important; }' });
+    const reading = await enlargedCard.locator('.record-summary').evaluate(node => {
+      const box = node.getBoundingClientRect(), next = node.nextElementSibling.getBoundingClientRect();
+      const overflowNodes = [...document.querySelectorAll('body *')].filter(item => item.getBoundingClientRect().right > innerWidth + 1).slice(0, 8).map(item => ({ tag: item.tagName, id: item.id, className: typeof item.className === 'string' ? item.className : '', right: Math.round(item.getBoundingClientRect().right) }));
+      return { text: node.innerText, fontSize: parseFloat(getComputedStyle(node).fontSize), pageWidth: document.documentElement.scrollWidth, viewport: innerWidth, contentWidth: node.scrollWidth, containerWidth: node.clientWidth, overlapsNext: next.top < box.bottom, overflowNodes };
+    });
+    assert.equal(reading.text, first2026Record.summary);
+    assert(reading.fontSize >= 28 && reading.pageWidth <= reading.viewport && reading.contentWidth <= reading.containerWidth && !reading.overlapsNext, 'Enlarged and spaced directory text must remain readable and reflow: ' + JSON.stringify({ width, ...reading }));
+    await page.emulateMedia({ forcedColors: 'active' });
+    await enlargedCard.locator('a').focus();
+    assert.notEqual(await enlargedCard.locator('a').evaluate(node => getComputedStyle(node).outlineStyle), 'none', 'Focused card link needs an outline in forced colors');
   } finally {
     await page.close();
   }

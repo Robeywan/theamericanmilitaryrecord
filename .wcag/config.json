@@ -5,12 +5,21 @@
   "sampleLimit": 12,
   "redirect": false,
   "ready": "#record-list a[data-entry]",
+  "variants": [
+    {
+      "file": "index.html",
+      "name": "2026 directory descriptions",
+      "hash": "#year=2026"
+    }
+  ],
   "paths": [
     "records/index.html",
     "years/1775/index.html",
     "years/1943/index.html",
     "years/1943/page/2/index.html",
     "years/2026/index.html",
+    "years/2026/page/2/index.html",
+    "records/africom-somalia-airstrike-36167/index.html",
     "records/siege-of-boston/index.html",
     "records/siege-of-quebec-1775-1776/index.html",
     "records/nj-amboy-1776-06/index.html",
@@ -108,11 +117,43 @@
     "records/yr26-08-11-civil-intercept-geneva/index.html",
     "records/yr26-08-17-ulchi-freedom-shield/index.html",
     "records/yr26-08-28-civil-intercept-houston/index.html",
-    "records/yr26-09-26-nolo-hawaii-floods/index.html"
+    "records/yr26-09-26-nolo-hawaii-floods/index.html",
+    "records/africom-somalia-addendum-36604/index.html",
+    "records/africom-somalia-addendum-36605-06-15/index.html",
+    "records/africom-somalia-addendum-36605-06-16/index.html",
+    "records/africom-somalia-airstrike-36606/index.html",
+    "records/africom-somalia-addendum-36607/index.html",
+    "records/africom-somalia-addendum-36617/index.html",
+    "records/recent-2026-06-08-apache-loss-oman-rescue/index.html",
+    "records/recent-2026-06-09-hormuz-retaliatory-airstrikes/index.html",
+    "records/recent-2026-06-10-additional-iran-strikes/index.html",
+    "records/recent-2026-06-19-northwest-syria-isis-airstrike/index.html",
+    "records/recent-2026-06-26-ever-lovely-response-airstrikes/index.html",
+    "records/recent-2026-06-27-kiku-response-airstrikes/index.html",
+    "records/recent-2026-06-us-venezuelan-strike-targeting-nino-guerrero/index.html",
+    "records/modern-gap-army-space-operations-branch-2026/index.html",
+    "records/yr26-06-02-qeshm-june/index.html",
+    "records/yr26-06-02-lexie/index.html",
+    "records/yr26-06-03-jtf-north-deactivation/index.html",
+    "records/yr26-06-03-boat-eastern-pacific/index.html",
+    "records/yr26-06-05-gulf-june-fifth/index.html",
+    "records/yr26-06-08-marivex/index.html",
+    "records/yr26-06-09-settebello/index.html",
+    "records/yr26-06-10-philippine-sea-bilateral/index.html",
+    "records/yr26-06-10-jalveer/index.html",
+    "records/yr26-06-16-boat-eastern-pacific/index.html",
+    "records/yr26-06-18-seventh-infantry-redesignation/index.html",
+    "records/yr26-06-18-boat-eastern-pacific/index.html",
+    "records/yr26-06-20-civil-intercept-hagerstown/index.html",
+    "records/yr26-06-21-boat-caribbean/index.html",
+    "records/yr26-06-22-valiant-shield/index.html",
+    "records/yr26-06-24-rimpac/index.html"
   ],
   "noScriptPaths": [
     "index.html",
     "records/index.html",
+    "years/2026/index.html",
+    "years/2026/page/2/index.html",
     "years/1943/page/2/index.html",
     "records/ww2-dec27-31-lampang-1943-12-31/index.html",
     "records/battle-of-harlem-heights/index.html",
@@ -126,7 +167,9 @@
     "plugin/demo/index.html",
     "records/yr26-07-29-hagen-fire/index.html",
     "records/recent-2026-09-19-u-s-strike-on-a-go-fast-vessel-in-the-caribbean/index.html",
-    "records/nav11-2026-09-07-navy-marine-interdiction-and-sinking-of-a-floating-refueling-vessel/index.html"
+    "records/nav11-2026-09-07-navy-marine-interdiction-and-sinking-of-a-floating-refueling-vessel/index.html",
+    "records/yr26-06-16-boat-eastern-pacific/index.html",
+    "records/yr26-06-21-boat-caribbean/index.html"
   ],
   "probes": [
     {

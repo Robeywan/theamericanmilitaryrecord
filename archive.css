@@ -104,6 +104,11 @@
   border-top: 1px solid var(--line);
 }
 .archive-year-records li p { color: var(--muted); margin: .15rem 0 0; }
+.archive-year-records li .archive-record-summary {
+  color: var(--ink);
+  margin: .35rem 0;
+  line-height: 1.6;
+}
 .archive-id { font-family: var(--sans); overflow-wrap: anywhere; }
 .archive-footer { flex-wrap: wrap; gap: .75rem; }
 .archive-static-link { font-weight: 600; }
@@ -120,7 +125,27 @@
 }
 
 .archive-linkbar { margin-block: .25rem .85rem; }
-#record-list a.record { text-decoration: none; }
+#record-list .record { position: relative; }
+#record-list .record-body { min-width: 0; }
+#record-list .record-heading { margin: 0; }
+#record-list .record-arrow { pointer-events: none; }
+#record-list a.record-title { color: inherit; text-decoration: none; }
+#record-list a.record-title::after { content: ''; position: absolute; inset: 0; }
+#record-list .record:hover a.record-title { color: var(--red); }
+#record-list .record-summary {
+  position: relative;
+  z-index: 1;
+  color: #343b35;
+  font-size: .875rem;
+  line-height: 1.6;
+  margin: .45rem 0 0;
+  overflow-wrap: anywhere;
+}
+#directory .filter-row { flex-wrap: wrap; }
+#directory .category-tabs { min-width: 0; flex-wrap: wrap; }
+@media (max-width: 420px) {
+  #directory .category-tabs { flex-wrap: wrap; justify-content: flex-start; gap: 0 .75rem; }
+}
 .detail-actions a.outline-button { display: inline-flex; align-items: center; text-decoration: underline; }
 .archive-static-link,
 .archive-noscript-note {

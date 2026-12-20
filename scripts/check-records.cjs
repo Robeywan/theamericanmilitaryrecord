@@ -63,6 +63,18 @@ function checkPage(route, event) {
     assert(!within(doc, node => node.tagName === 'script' && attr(node, 'type') !== 'application/ld+json').length,
       `Executable script in static page ${route}`);
   }
+  if (route.startsWith('/years/')) {
+    for (const list of within(doc, node => attr(node, 'class') === 'archive-year-records')) {
+      for (const item of children(list).filter(node => node.tagName === 'li')) {
+        const links = within(item, node => node.tagName === 'a');
+        assert.equal(links.length, 1, `Record link in ${route}`);
+        const indexed = events.get(attr(links[0], 'href'));
+        assert(indexed, `Unknown record in ${route}`);
+        const summaries = within(item, node => attr(node, 'class') === 'archive-record-summary');
+        assert.deepEqual(summaries.map(text), [indexed.summary], `Directory summary for ${indexed.id} in ${route}`);
+      }
+    }
+  }
   if (event) {
     assert.equal(text(headings[0]), event.title, route);
     const summaries = within(doc, node => attr(node, 'class') === 'archive-summary');
