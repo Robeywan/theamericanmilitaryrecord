@@ -16,6 +16,11 @@ const reviewedRecords = [
   records.get('yr26-03-27-prince-sultan-march-late'),
   records.get('port-shuaiba-army-installation-attack-2026'),
   records.get('iran-f15-shootdown-and-aircrew-rescues-2026'),
+  records.get('yr26-02-28-minab-school'),
+  records.get('yr26-01-23-boat-eastern-pacific'),
+  records.get('nigeria-lake-chad-combat-force-drawdown-2026'),
+  records.get('nav11-2025-12-30-strike-on-a-three-boat-convoy-and-coast-guard-survivor-search'),
+  records.get('farragut-west-guard-ambush-2025'),
 ];
 assert(reviewedRecords.every(event => event && event.summary && event.sources.length));
 assert.match(reviewedRecords[0].summary, /Four Oregon Army National Guard helicopters/);
@@ -27,6 +32,11 @@ assert.match(reviewedRecords[5].summary, /three initial survivors[\s\S]*one surv
 assert.match(reviewedRecords[6].summary, /Reuters[\s\S]*12 wounded[\s\S]*Associated Press[\s\S]*15/);
 assert.match(reviewedRecords[7].summary, /six soldiers killed[\s\S]*four/);
 assert.match(reviewedRecords[8].summary, /April 2[\s\S]*April 4[\s\S]*April 3[\s\S]*April 5/);
+assert.match(reviewedRecords[9].summary, /reasonable grounds to attribute the strike to the United States[\s\S]*death tolls vary/);
+assert.match(reviewedRecords[10].summary, /two people killed and one initial survivor[\s\S]*survivor had not been found/);
+assert.match(reviewedRecords[11].summary, /did not establish the month or day/);
+assert.match(reviewedRecords[12].summary, /eight people went overboard[\s\S]*without recovering them[\s\S]*does not establish each person/);
+assert.match(reviewedRecords[13].summary, /One member died the following day[\s\S]*seriously injured[\s\S]*charges remain allegations/);
 
 async function verifyArchiveJourney(browser, base, width, touch) {
   const context = await browser.newContext({
