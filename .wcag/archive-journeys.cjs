@@ -1,8 +1,18 @@
 'use strict';
 
 const assert = require('node:assert/strict');
-const referenceRecord = require('../events.json').find(event => event.id === 'yr26-12-12-george-washington-return');
+const records = new Map(require('../events.json').map(event => [event.id, event]));
+const referenceRecord = records.get('yr26-12-12-george-washington-return');
 assert(referenceRecord && referenceRecord.summary && referenceRecord.sources.length);
+const reviewedRecords = [
+  records.get('yr26-07-29-hagen-fire'),
+  records.get('recent-2026-09-19-u-s-strike-on-a-go-fast-vessel-in-the-caribbean'),
+  records.get('nav11-2026-09-07-navy-marine-interdiction-and-sinking-of-a-floating-refueling-vessel'),
+];
+assert(reviewedRecords.every(event => event && event.summary && event.sources.length));
+assert.match(reviewedRecords[0].summary, /Four Oregon Army National Guard helicopters/);
+assert.match(reviewedRecords[1].summary, /four people[\s\S]*Just Security lists three/);
+assert.match(reviewedRecords[2].summary, /transfer[\s\S]*planned/);
 
 async function verifyArchiveJourney(browser, base, width, touch) {
   const context = await browser.newContext({
@@ -63,6 +73,15 @@ async function verifyArchiveJourney(browser, base, width, touch) {
     assert.equal(await page.locator('.archive-summary').first().textContent(), referenceRecord.summary);
     assert.equal(await page.locator('#record-sources a').first().getAttribute('href'), referenceRecord.sources[0].url);
     assert(await page.getByRole('heading', { name: 'Cite this record', exact: true }).isVisible());
+
+    for (const event of reviewedRecords) {
+      const response = await page.goto(base + 'records/' + event.id + '/', { waitUntil: 'load' });
+      assert(response.ok());
+      assert(await page.getByRole('heading', { level: 1, name: event.title, exact: true }).isVisible());
+      assert.equal(await page.locator('.archive-summary').first().textContent(), event.summary);
+      assert.equal(await page.locator('#record-sources a').last().getAttribute('href'), event.sources.at(-1).url);
+      assert(await page.getByRole('heading', { name: 'Cite this record', exact: true }).isVisible());
+    }
   } finally {
     await context.close();
   }
@@ -113,6 +132,17 @@ async function verifyEnhancedRecord(browser, base, width) {
     await page.keyboard.press('Enter');
     await page.waitForURL(base + 'records/' + referenceRecord.id + '/');
     assert.equal(await page.locator('.archive-summary').first().textContent(), referenceRecord.summary);
+
+    const wildfire = reviewedRecords[0];
+    await page.goto(base + '#year=2026&entry=' + wildfire.id, { waitUntil: 'load' });
+    const wildfireDialog = page.getByRole('dialog', { name: wildfire.title, exact: true });
+    await wildfireDialog.waitFor();
+    assert.equal(await wildfireDialog.locator('.detail-summary').first().textContent(), wildfire.summary);
+    assert.equal(await wildfireDialog.locator('.source-list a').first().getAttribute('href'), wildfire.sources[0].url);
+    await wildfireDialog.getByRole('link', { name: 'Open permanent record' }).focus();
+    await page.keyboard.press('Enter');
+    await page.waitForURL(base + 'records/' + wildfire.id + '/');
+    assert.equal(await page.locator('.archive-summary').first().textContent(), wildfire.summary);
   } finally {
     await page.close();
   }
