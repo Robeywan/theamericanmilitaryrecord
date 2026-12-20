@@ -57,6 +57,33 @@ const reviewedRecords = [
   records.get('yakla-yemen-seal-raid-2017'),
   records.get('africom-29815-2017-08-16'),
   records.get('tongo-tongo-ambush-2017'),
+  records.get('sabratha-american-airstrike-2016'),
+  records.get('boz-qandahari-spooky43-air-support-2016'),
+  records.get('kunduz-msf-hospital-us-gunship-attack-2015'),
+  records.get('khorasan-opening-strikes-syria-2014-09-22'),
+  records.get('nav11-2013-01-15-operation-new-hope-at-kajaki'),
+  records.get('nav11-2013-02-27-operation-psarlay-taba'),
+  records.get('nav11-2012-07-16-rappahannock-firing-on-a-civilian-fishing-boat'),
+  records.get('unified-protector-us-participation-2011'),
+  records.get('uruzgan-civilian-convoy-attack-2010'),
+  records.get('farah-gerani-air-strikes-2009'),
+  records.get('azizabad-american-air-support-2008'),
+  records.get('modern-gap-somalia-ac130-jan7-2007'),
+  records.get('mahmudiyah-al-janabi-family-killings-2006'),
+  records.get('nav01-2005-11-19-haditha-patrol-bombing-and-civilian-killings'),
+  records.get('first-battle-of-fallujah-2004'),
+  records.get('second-battle-of-fallujah'),
+  records.get('operation-iraqi-freedom-2003'),
+  records.get('hazer-qadam-compound-raid-2002'),
+  records.get('pentagon-attack-september11-2001'),
+  records.get('nav91-2000-10-12-bomb-boat-attack-on-cole-at-aden'),
+  records.get('modern-gap-zamboanga-bombing-2002'),
+  records.get('modern-gap-cobra-lightning-2005'),
+  records.get('modern-gap-squeeze-play-2005'),
+  records.get('modern-gap-uscybercom-initial-capability-2010'),
+  records.get('operation-southern-watch-1992'),
+  records.get('operation-northern-watch-1997'),
+  records.get('operation-joint-forge-1998'),
 ];
 assert(reviewedRecords.every(event => event && event.summary && event.sources.length));
 assert.match(reviewedRecords[0].summary, /Four Oregon Army National Guard helicopters/);
@@ -111,6 +138,18 @@ assert.match(reviewedRecords[46].summary, /38 people killed[\s\S]*one civilian l
 assert.match(reviewedRecords[47].summary, /civilians[\s\S]*estimates differ/);
 assert.match(reviewedRecords[48].summary, /seven civilians killed[\s\S]*connection[\s\S]*uncertain/);
 assert.match(reviewedRecords[49].summary, /Four U.S. and four Nigerien soldiers were killed/);
+
+// Preserve source attribution, casualty uncertainty and the corrected year of the Psarlay Taba record.
+assert.match(records.get('sabratha-american-airstrike-2016').summary, /Serbian officials[\s\S]*Pentagon said it had no evidence/);
+assert.match(records.get('boz-qandahari-spooky43-air-support-2016').summary, /UNAMA[\s\S]*32 civilians killed and 36 injured/);
+assert.match(records.get('kunduz-msf-hospital-us-gunship-attack-2015').summary, /MSF reported[\s\S]*42 people/);
+assert.match(records.get('nav11-2012-07-16-rappahannock-firing-on-a-civilian-fishing-boat').summary, /Navy said[\s\S]*survivors said/);
+assert.match(records.get('farah-gerani-air-strikes-2009').summary, /U.S. inquiry[\s\S]*26 civilian deaths[\s\S]*Afghan government inquiry[\s\S]*140/);
+assert.match(records.get('azizabad-american-air-support-2008').summary, /33 civilian deaths[\s\S]*about 90/);
+assert.match(records.get('hazer-qadam-compound-raid-2002').summary, /sixteen Afghans[\s\S]*released the detainees/);
+assert.match(records.get('nav91-2000-10-12-bomb-boat-attack-on-cole-at-aden').summary, /Seventeen sailors[\s\S]*37 wounded[\s\S]*totals vary/);
+assert.equal(records.get('nav11-2013-02-27-operation-psarlay-taba').startDate, '2012');
+assert.equal(records.get('nav11-2013-02-27-operation-psarlay-taba').endDate, null);
 
 async function verifyArchiveJourney(browser, base, width, touch) {
   const context = await browser.newContext({
@@ -170,6 +209,22 @@ async function verifyArchiveJourney(browser, base, width, touch) {
     const example = page.locator('.archive-year-records li').filter({ has: page.locator('a[href="/records/' + first2026Record.id + '/"]') });
     assert.equal(await example.locator('.archive-record-summary').textContent(), first2026Record.summary);
     assert(await example.locator('.archive-record-summary').isVisible());
+
+    const year2000 = await page.goto(base + 'years/2000/', { waitUntil: 'load' });
+    assert(year2000.ok());
+    for (const id of ['operation-southern-watch-1992', 'operation-northern-watch-1997', 'operation-joint-forge-1998']) {
+      const item = page.locator('.archive-year-records li').filter({ has: page.locator('a[href="/records/' + id + '/"]') });
+      assert.equal(await item.locator('.archive-record-summary').textContent(), records.get(id).summary);
+      assert(await item.locator('.archive-record-summary').isVisible());
+    }
+
+    const corrected2012 = await page.goto(base + 'years/2012/', { waitUntil: 'load' });
+    assert(corrected2012.ok());
+    const correctedLink = page.locator('.archive-year-records a[href="/records/nav11-2013-02-27-operation-psarlay-taba/"]');
+    assert(await correctedLink.isVisible());
+    const corrected2013 = await page.goto(base + 'years/2013/', { waitUntil: 'load' });
+    assert(corrected2013.ok());
+    assert.equal(await page.locator('.archive-year-records a[href="/records/nav11-2013-02-27-operation-psarlay-taba/"]').count(), 0);
 
     const missing = await page.goto(base + 'records/battle-of-harlem-heights/', { waitUntil: 'load' });
     assert(missing.ok());
@@ -257,6 +312,47 @@ async function verifyEnhancedRecord(browser, base, width, touch = false) {
     const pagedRecord = records.get(await pagedLink.getAttribute('data-entry'));
     assert(pagedRecord);
     assert.equal(await paged.locator('.record-summary').textContent(), pagedRecord.summary);
+
+    await page.goto(base + '#year=2000', { waitUntil: 'load' });
+    for (const id of ['operation-southern-watch-1992', 'operation-northern-watch-1997', 'operation-joint-forge-1998']) {
+      const item = page.locator('#record-list article.record').filter({ has: page.locator('a[data-entry="' + id + '"]') });
+      await item.locator('.record-summary').waitFor();
+      assert.equal(await item.locator('.record-summary').textContent(), records.get(id).summary);
+      assert(await item.locator('.record-summary').isVisible());
+    }
+
+    for (const hash of ['#year=2012', '#year=2012&page=2']) {
+      await page.goto(base + hash, { waitUntil: 'load' });
+      await page.locator('#record-list a[data-entry]').first().waitFor();
+      const sourceToggle = page.locator('#year-research > details > summary');
+      await sourceToggle.waitFor();
+      if (!await page.locator('#year-research > details').evaluate(node => node.open)) {
+        await sourceToggle.focus();
+        await page.keyboard.press('Enter');
+      }
+      const publisher = page.locator('#year-research .source-kind').filter({ hasText: 'medcoeckapwstorprd01.blob.core.usgovcloudapi.net' });
+      await publisher.waitFor();
+      assert(await publisher.evaluate(node => node.scrollWidth <= node.clientWidth + 1), 'Long source publisher should wrap within the panel');
+      assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'Year sources should not cause page-wide overflow');
+    }
+
+    await page.goto(base + '#year=2009', { waitUntil: 'load' });
+    await page.locator('#search').fill('Uzbin Valley partnered-patrol ambush');
+    const recordWithSources = page.locator('#record-list a[data-entry="fourth-gap-uzbin-nagel-patrol-2009-07-29"]');
+    await recordWithSources.waitFor();
+    await recordWithSources.focus();
+    await page.keyboard.press('Enter');
+    const sourcesDialog = page.locator('#entry-dialog[open]');
+    await sourcesDialog.waitFor();
+    const sourceLinks = sourcesDialog.locator('.source-list a');
+    assert((await sourceLinks.count()) >= 2, 'The regression record should retain its sources');
+    for (const link of await sourceLinks.all()) {
+      const box = await link.boundingBox();
+      assert(box && box.width >= 24 && box.height >= 24, 'Record source links should have a 24 CSS pixel target');
+    }
+    await page.keyboard.press('Escape');
+    await sourcesDialog.waitFor({ state: 'hidden' });
+    assert(await recordWithSources.evaluate(node => document.activeElement === node), 'Focus should return to the record after closing its sources');
 
     await page.goto(base + '#year=1775&entry=siege-of-boston', { waitUntil: 'load' });
     const dialog = page.getByRole('dialog', { name: 'Siege of Boston', exact: true });

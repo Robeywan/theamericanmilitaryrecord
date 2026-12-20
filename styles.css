@@ -16,3 +16,5 @@
 /* Accessibility */
 .research-note p, .results-meta, .source-count { font-size: max(.8rem, 12px); }
 .record:focus-visible, .year-cell:focus-visible { outline: 3px solid #652d26; outline-offset: 2px; }
+.year-research-body { overflow-wrap: anywhere; }
+.source-list a { display: inline-block; box-sizing: border-box; min-width: 24px; min-height: 24px; max-width: 100%; padding-block: 4px; overflow-wrap: anywhere; }
