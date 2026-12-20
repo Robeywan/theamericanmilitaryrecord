@@ -21,6 +21,15 @@ const reviewedRecords = [
   records.get('nigeria-lake-chad-combat-force-drawdown-2026'),
   records.get('nav11-2025-12-30-strike-on-a-three-boat-convoy-and-coast-guard-survivor-search'),
   records.get('farragut-west-guard-ambush-2025'),
+  records.get('nav11-2025-10-27-u-s-strikes-on-three-boats-in-the-eastern-pacific'),
+  records.get('third-gap-maritime-2025-10-24'),
+  records.get('third-gap-maritime-2025-09-15'),
+  records.get('nav11-2025-09-02-opening-caribbean-boat-strike-and-subsequent-restrike'),
+  records.get('third-gap-al-udeid-missile-defense-2025-06-23'),
+  records.get('operation-rough-rider-2025'),
+  records.get('modern-gap-africom-35826-2025-05-11-south-of-qandala'),
+  records.get('africom-somalia-airstrike-35735-feb-22'),
+  records.get('third-gap-dayr-zawr-sdf-capture-jan2025'),
 ];
 assert(reviewedRecords.every(event => event && event.summary && event.sources.length));
 assert.match(reviewedRecords[0].summary, /Four Oregon Army National Guard helicopters/);
@@ -37,6 +46,17 @@ assert.match(reviewedRecords[10].summary, /two people killed and one initial sur
 assert.match(reviewedRecords[11].summary, /did not establish the month or day/);
 assert.match(reviewedRecords[12].summary, /eight people went overboard[\s\S]*without recovering them[\s\S]*does not establish each person/);
 assert.match(reviewedRecords[13].summary, /One member died the following day[\s\S]*seriously injured[\s\S]*charges remain allegations/);
+assert.match(reviewedRecords[14].summary, /four vessels[\s\S]*14 people[\s\S]*one initial survivor[\s\S]*missing person presumed dead/);
+assert.match(reviewedRecords[15].summary, /October 24[\s\S]*October 23 or 24/);
+assert.equal(reviewedRecords[15].startDate, '2025-10-23');
+assert.equal(reviewedRecords[15].endDate, '2025-10-24');
+assert.match(reviewedRecords[16].summary, /alleged[\s\S]*family[\s\S]*complaint/);
+assert.match(reviewedRecords[17].summary, /11 people[\s\S]*second strike[\s\S]*two people survived/);
+assert.match(reviewedRecords[18].summary, /no U.S. or Qatari casualties[\s\S]*one Iranian missile struck the base/);
+assert.match(reviewedRecords[19].summary, /Airwars[\s\S]*224 civilian deaths[\s\S]*ceasefire/);
+assert.match(reviewedRecords[20].summary, /several airstrikes[\s\S]*May 11[\s\S]*did not disclose a casualty count/);
+assert.match(reviewedRecords[21].summary, /February 21 and 22[\s\S]*three operatives[\s\S]*combined action/);
+assert.match(reviewedRecords[22].summary, /January 2–3[\s\S]*capture of an ISIS attack-cell leader/);
 
 async function verifyArchiveJourney(browser, base, width, touch) {
   const context = await browser.newContext({
