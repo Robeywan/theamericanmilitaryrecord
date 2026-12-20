@@ -135,11 +135,12 @@ async function test(){
     async function scan(state){
      const result=await withinTime(page.evaluate(async tags=>{
       const a=await window.axe.run(document,{runOnly:{type:'tag',values:tags},resultTypes:['violations','incomplete']});
-      return {violations:a.violations.map(v=>({id:v.id,count:v.nodes.length,sc:v.tags.filter(t=>/^wcag\d{3,}$/.test(t)),nodes:v.nodes.slice(0,5).map(n=>({target:n.target,reason:n.failureSummary?.slice(-250)}))})),review:a.incomplete.map(i=>[i.id,i.nodes.length]),passes:a.passes.length,overflow:document.documentElement.scrollWidth-window.innerWidth};
+      return {violations:a.violations.map(v=>({id:v.id,count:v.nodes.length,sc:v.tags.filter(t=>/^wcag\d{3,}$/.test(t)),nodes:v.nodes.slice(0,5).map(n=>({target:n.target,reason:n.failureSummary?.slice(-250)}))})),review:a.incomplete.map(i=>[i.id,i.nodes.length]),passes:a.passes.length,overflow:document.documentElement.scrollWidth-window.innerWidth,dialogOverflow:Math.max(0,...[...document.querySelectorAll('dialog[open]')].map(d=>d.scrollWidth-d.clientWidth))};
      },tags),'Accessibility engine timed out');
      rec.states.push(state);rec.violations.push(...result.violations.map(v=>({...v,state})));
      rec.review.push(...result.review);rec.passes=result.passes;rec.overflow=Math.max(rec.overflow||0,result.overflow);
      if(result.overflow>1)rec.violations.push({state,id:'horizontal-overflow-review',count:1});
+     if(result.dialogOverflow>1)rec.violations.push({state,id:'horizontal-dialog-overflow',count:1});
     }
     await scan('initial');
     await page.keyboard.press('Tab');
@@ -159,10 +160,19 @@ async function test(){
    }catch(e){report.errors.push([file,width,javaScriptEnabled,e.message.split('\n')[0].slice(0,300)])}
    finally{await page.close()}
   }
-  let nextCase=0;
-  await Promise.all(Array.from({length:3},async()=>{
-   while(nextCase<matrix.length)await verifyPage(matrix[nextCase++]);
+  const workerCount=Number(process.env.WCAG_WORKERS||3);
+  if(!Number.isInteger(workerCount)||workerCount<1||workerCount>12)throw Error('WCAG_WORKERS must be an integer from 1 to 12');
+  let nextCase=0,completed=0;
+  console.log('Running '+matrix.length+' accessibility browser cases with '+workerCount+' workers.');
+  await Promise.all(Array.from({length:Math.min(workerCount,matrix.length)},async()=>{
+   while(nextCase<matrix.length){
+    const test=matrix[nextCase++];
+    await verifyPage(test);
+    completed++;
+    if(completed%250===0||completed===matrix.length)console.log('Completed '+completed+' / '+matrix.length+' accessibility browser cases.');
+   }
   }));
+  if(completed!==matrix.length||report.checks.length!==matrix.length)throw Error('Accessibility browser matrix did not complete');
   console.log('Completed '+matrix.length+' accessibility browser cases.');
   if(setup.staticArchive){
    for(const [width,touch] of [[1366,false],[320,false],[768,true]]){

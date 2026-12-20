@@ -95,6 +95,32 @@ const reviewedRecords = [
   records.get('amiriyah-al-firdos-shelter-bombing-1991'),
   records.get('ganienkeh-police-cordon-1990'),
   records.get('operation-just-cause'),
+  records.get('ph-heitman-0668-1900-01-01'),
+  records.get('cuba-first-military-government-1898-1902'),
+  records.get('nav-1902-01-19-samar-porter-executions'),
+  records.get('phil-bud-dajo-1906'),
+  records.get('ludlow-battle-massacre-1914'),
+  records.get('meuse-argonne-offensive'),
+  records.get('tulsa-race-massacre-1921'),
+  records.get('bonus-army-expulsion-1932'),
+  records.get('ww2nav-1941-12-08-defense-of-wake-island'),
+  records.get('bataan-death-march-1942'),
+  records.get('japanese-american-military-removal-1942'),
+  records.get('tule-lake-army-control-1943'),
+  records.get('ww2-dec27-31-lampang-1943-12-31'),
+  records.get('wwii-aaf-u-s-bombing-of-the-auschwitz-monowitz-industrial-complex-1944-08-20'),
+  records.get('wwii-aaf-atomic-bombing-of-hiroshima-1945-08-06'),
+  records.get('no-gun-ri-massacre-1950'),
+  records.get('korea-usaf-usaf-bombing-of-toksan-dam-1953-05-13'),
+  records.get('little-rock-federal-military-protection-1957'),
+  records.get('selma-bloody-sunday-1965'),
+  records.get('my-lai-four-massacre-1968'),
+  records.get('kent-state-shootings-1970'),
+  records.get('wounded-knee-armed-standoff-1973'),
+  records.get('operation-babylift-1975'),
+  records.get('nav76-1983-10-23-beirut-marine-barracks-bombing'),
+  records.get('nav76-1988-07-03-uss-vincennes-shoots-down-iran-air-flight-655'),
+  records.get('just-cause-usaf-opening-air-operation-1989'),
 ];
 assert(reviewedRecords.every(event => event && event.summary && event.sources.length));
 assert.match(reviewedRecords[0].summary, /Four Oregon Army National Guard helicopters/);
@@ -161,6 +187,12 @@ assert.match(records.get('hazer-qadam-compound-raid-2002').summary, /sixteen Afg
 assert.match(records.get('nav91-2000-10-12-bomb-boat-attack-on-cole-at-aden').summary, /Seventeen sailors[\s\S]*37 wounded[\s\S]*totals vary/);
 assert.equal(records.get('nav11-2013-02-27-operation-psarlay-taba').startDate, '2012');
 assert.equal(records.get('nav11-2013-02-27-operation-psarlay-taba').endDate, null);
+assert.match(records.get('ph-heitman-0668-1900-01-01').summary, /OCR[\s\S]*need comparison[\s\S]*unverified/);
+assert.match(records.get('phil-bud-dajo-1906').summary, /women and children[\s\S]*not everyone/);
+assert.match(records.get('nav-1902-01-19-samar-porter-executions').summary, /executed without trial/);
+assert.match(records.get('japanese-american-military-removal-1942').summary, /Ancestry and incarceration did not establish/);
+assert.match(records.get('no-gun-ri-massacre-1950').summary, /civilian refugees[\s\S]*dispute/);
+assert.match(records.get('my-lai-four-massacre-1968').summary, /unarmed Vietnamese civilians[\s\S]*estimates vary/);
 
 async function verifyArchiveJourney(browser, base, width, touch) {
   const context = await browser.newContext({
@@ -229,7 +261,7 @@ async function verifyArchiveJourney(browser, base, width, touch) {
       assert(await item.locator('.archive-record-summary').isVisible());
     }
 
-    for (const [year, id] of [[1999, 'chinese-embassy-belgrade-bombing-1999'], [1991, 'amiriyah-al-firdos-shelter-bombing-1991'], [1990, 'ganienkeh-police-cordon-1990'], [1990, 'operation-just-cause']]) {
+    for (const [year, id] of [[1999, 'chinese-embassy-belgrade-bombing-1999'], [1991, 'amiriyah-al-firdos-shelter-bombing-1991'], [1990, 'ganienkeh-police-cordon-1990'], [1990, 'operation-just-cause'], [1900, 'ph-heitman-0668-1900-01-01'], [1902, 'nav-1902-01-19-samar-porter-executions'], [1906, 'phil-bud-dajo-1906'], [1914, 'ludlow-battle-massacre-1914'], [1921, 'tulsa-race-massacre-1921'], [1932, 'bonus-army-expulsion-1932'], [1942, 'japanese-american-military-removal-1942'], [1943, 'tule-lake-army-control-1943'], [1944, 'wwii-aaf-u-s-bombing-of-the-auschwitz-monowitz-industrial-complex-1944-08-20'], [1945, 'wwii-aaf-atomic-bombing-of-hiroshima-1945-08-06'], [1950, 'no-gun-ri-massacre-1950'], [1968, 'my-lai-four-massacre-1968'], [1975, 'operation-babylift-1975'], [1988, 'nav76-1988-07-03-uss-vincennes-shoots-down-iran-air-flight-655']]) {
       const rows = [...records.values()].filter(e => Number(e.startDate.slice(0, 4)) <= year && Number((e.endDate || e.startDate).slice(0, 4)) >= year);
       rows.sort((a, b) => Number(a.startDate.slice(0, 4)) - Number(b.startDate.slice(0, 4)) || Number(a.startDate.length === 4) - Number(b.startDate.length === 4) || a.startDate.localeCompare(b.startDate, 'en') || a.title.localeCompare(b.title, 'en') || a.id.localeCompare(b.id, 'en'));
       const index = rows.findIndex(e => e.id === id); assert(index >= 0, id);
@@ -358,6 +390,44 @@ async function verifyEnhancedRecord(browser, base, width, touch = false) {
       assert(await publisher.evaluate(node => node.scrollWidth <= node.clientWidth + 1), 'Long source publisher should wrap within the panel');
       assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'Year sources should not cause page-wide overflow');
     }
+
+    await page.goto(base + '#year=1991&page=4', { waitUntil: 'load' });
+    const longTitle = page.locator('#record-list a[data-entry="task-force-iron-counterreconnaissance-1991"]');
+    await longTitle.waitFor();
+    assert(await longTitle.evaluate(node => node.scrollWidth <= node.clientWidth + 1), 'Long record titles should wrap within their cards');
+    assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'Long record titles should not cause page-wide overflow');
+    await longTitle.focus();
+    await page.keyboard.press('Enter');
+    const longTitleDialog = page.locator('#entry-dialog[open]');
+    await longTitleDialog.waitFor();
+    assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'The record dialog should not cause page-wide overflow');
+    assert(await longTitleDialog.evaluate(node => node.scrollWidth <= node.clientWidth + 1), 'Long record titles should wrap inside the dialog');
+    await page.keyboard.press('Escape');
+    await longTitleDialog.waitFor({ state: 'hidden' });
+    assert(await longTitle.evaluate(node => document.activeElement === node), 'Focus should return to the long record title');
+    const longTitleSources = page.locator('#year-research > details > summary');
+    await longTitleSources.focus();
+    if (!await page.locator('#year-research > details').evaluate(node => node.open)) await page.keyboard.press('Enter');
+    await page.locator('#year-research > details[open] .year-sources').waitFor();
+    assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'Year sources should not cause page-wide overflow');
+
+    await page.goto(base + '#year=1901&page=10', { waitUntil: 'load' });
+    const longDialogTitle = page.locator('#record-list a[data-entry="phil-batangas-concentration-1901-1902"]');
+    await longDialogTitle.waitFor();
+    await longDialogTitle.focus();
+    await page.keyboard.press('Enter');
+    const longDialog = page.locator('#entry-dialog[open]');
+    await longDialog.waitFor();
+    assert(await longDialog.evaluate(node => node.scrollWidth <= node.clientWidth + 1), 'Long headings should not overflow the record dialog');
+    const dialogHeader = await longDialog.evaluate(node => {
+      const label = node.querySelector('.eyebrow'), close = node.querySelector('.dialog-close');
+      const labelBox = label.getBoundingClientRect(), closeBox = close.getBoundingClientRect();
+      return { textRight: labelBox.right - parseFloat(getComputedStyle(label).paddingRight), textTop: labelBox.top, closeLeft: closeBox.left, closeBottom: closeBox.bottom };
+    });
+    assert(dialogHeader.textRight <= dialogHeader.closeLeft - 2 || dialogHeader.textTop >= dialogHeader.closeBottom, 'Dialog label should not run under its close control');
+    await page.keyboard.press('Escape');
+    await longDialog.waitFor({ state: 'hidden' });
+    assert(await longDialogTitle.evaluate(node => document.activeElement === node), 'Focus should return after closing the record dialog');
 
     await page.goto(base + '#year=2009', { waitUntil: 'load' });
     await page.locator('#search').fill('Uzbin Valley partnered-patrol ambush');

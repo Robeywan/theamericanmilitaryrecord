@@ -8,7 +8,7 @@ permissions:
 jobs:
   accessibility:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 360
     steps:
       - uses: actions/checkout@v4
         with:
@@ -19,6 +19,7 @@ jobs:
       - name: Build the public archive and run release checks
         env:
           AMR_SITE_OUTPUT: .build/site
+          WCAG_WORKERS: '8'
         run: |
           npm ci --prefix .wcag --ignore-scripts --no-fund --no-audit
           node .wcag/node_modules/playwright/cli.js install --with-deps --only-shell chromium
