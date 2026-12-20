@@ -162,16 +162,29 @@ async function test(){
   }
   const workerCount=Number(process.env.WCAG_WORKERS||3);
   if(!Number.isInteger(workerCount)||workerCount<1||workerCount>12)throw Error('WCAG_WORKERS must be an integer from 1 to 12');
-  let nextCase=0,completed=0;
-  console.log('Running '+matrix.length+' accessibility browser cases with '+workerCount+' workers.');
-  await Promise.all(Array.from({length:Math.min(workerCount,matrix.length)},async()=>{
-   while(nextCase<matrix.length){
-    const test=matrix[nextCase++];
-    await verifyPage(test);
-    completed++;
-    if(completed%250===0||completed===matrix.length)console.log('Completed '+completed+' / '+matrix.length+' accessibility browser cases.');
-   }
-  }));
+  // Each enhanced directory loads the entire archive. Running too many of
+  // these expensive states together can prevent a ready page from rendering
+  // before the unchanged 12-second readiness deadline. Keep all cases and
+  // probes, but limit this workload separately from ordinary record pages.
+  const isInteractiveDirectory=test=>Boolean(setup.ready&&test.javaScriptEnabled&&test.file==='index.html');
+  const ordinaryCases=matrix.filter(test=>!isInteractiveDirectory(test));
+  const interactiveCases=matrix.filter(isInteractiveDirectory);
+  if(ordinaryCases.length+interactiveCases.length!==matrix.length)throw Error('Accessibility browser matrix partition failed');
+  let completed=0;
+  async function runCases(cases,limit){
+   let nextCase=0;
+   await Promise.all(Array.from({length:Math.min(limit,cases.length)},async()=>{
+    while(nextCase<cases.length){
+     const test=cases[nextCase++];
+     await verifyPage(test);
+     completed++;
+     if(completed%250===0||completed===matrix.length)console.log('Completed '+completed+' / '+matrix.length+' accessibility browser cases.');
+    }
+   }));
+  }
+  console.log('Running '+matrix.length+' accessibility browser cases with '+workerCount+' workers ('+Math.min(workerCount,4)+' for interactive directories).');
+  await runCases(ordinaryCases,workerCount);
+  await runCases(interactiveCases,Math.min(workerCount,4));
   if(completed!==matrix.length||report.checks.length!==matrix.length)throw Error('Accessibility browser matrix did not complete');
   console.log('Completed '+matrix.length+' accessibility browser cases.');
   if(setup.staticArchive){
