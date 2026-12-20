@@ -121,6 +121,9 @@ const reviewedRecords = [
   records.get('nav76-1983-10-23-beirut-marine-barracks-bombing'),
   records.get('nav76-1988-07-03-uss-vincennes-shoots-down-iran-air-flight-655'),
   records.get('just-cause-usaf-opening-air-operation-1989'),
+  records.get('postnav-1951-11-06-soviet-fighters-shoot-down-a-vp-6-neptune'),
+  records.get('postnav-1952-07-31-chinese-fighters-attack-a-vp-731-mariner'),
+  records.get('postnav-1952-08-27-sarsi-sunk-by-a-mine'),
 ];
 assert(reviewedRecords.every(event => event && event.summary && event.sources.length));
 assert.match(reviewedRecords[0].summary, /Four Oregon Army National Guard helicopters/);
@@ -193,6 +196,9 @@ assert.match(records.get('nav-1902-01-19-samar-porter-executions').summary, /exe
 assert.match(records.get('japanese-american-military-removal-1942').summary, /Ancestry and incarceration did not establish/);
 assert.match(records.get('no-gun-ri-massacre-1950').summary, /civilian refugees[\s\S]*dispute/);
 assert.match(records.get('my-lai-four-massacre-1968').summary, /unarmed Vietnamese civilians[\s\S]*estimates vary/);
+assert.match(records.get('postnav-1951-11-06-soviet-fighters-shoot-down-a-vp-6-neptune').summary, /ten crew members were killed/);
+assert.match(records.get('postnav-1952-07-31-chinese-fighters-attack-a-vp-731-mariner').summary, /two killed and two wounded/);
+assert.match(records.get('postnav-1952-08-27-sarsi-sunk-by-a-mine').summary, /Army history reports four killed[\s\S]*Navy loss table lists two/);
 
 async function verifyArchiveJourney(browser, base, width, touch) {
   const context = await browser.newContext({

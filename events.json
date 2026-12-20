@@ -265440,7 +265440,7 @@
     "branches": [
       "Navy"
     ],
-    "summary": "Soviet aircraft shot down the Navy patrol aircraft. The service chronology identifies the action; detailed reports remain to be reviewed.",
+    "summary": "Soviet aircraft shot down the Navy patrol aircraft. The Navy casualty list reports that all ten crew members were killed.",
     "sources": [
       {
         "title": "Naval Historical Center — Navy and Marine casualties in hostile incidents",
@@ -266716,7 +266716,7 @@
     "branches": [
       "Navy"
     ],
-    "summary": "Chinese fighters attacked the Navy patrol flying boat. The service chronology identifies the action; detailed reports remain to be reviewed.",
+    "summary": "Chinese fighters attacked the Navy patrol flying boat. The Navy casualty list reports two killed and two wounded.",
     "sources": [
       {
         "title": "Naval Historical Center — Navy and Marine casualties in hostile incidents",
@@ -266799,11 +266799,19 @@
     "branches": [
       "Navy"
     ],
-    "summary": "An enemy mine sank the American fleet tug. The service chronology identifies the action; detailed reports remain to be reviewed.",
+    "summary": "The fleet tug USS Sarsi struck a mine off Hungnam and sank during the Korean War. An Army history reports four killed, while a Navy loss table lists two; the discrepancy requires further research.",
     "sources": [
       {
         "title": "Army Special Operations History — CIA paramilitary operations in Korea",
         "url": "https://arsof-history.org/articles/v9n1_cia_paramilitary_page_1.html"
+      },
+      {
+        "title": "Naval History and Heritage Command — Ships sunk and damaged during the Korean War",
+        "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/s/ships-sunk-and-damaged-in-action-during-the-korean-conflict.html"
+      },
+      {
+        "title": "Naval History and Heritage Command — Korean War chronology, May–August 1952",
+        "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/k/korean-war-chronology/may-august-1952.html"
       }
     ],
     "researchStatus": "listed",
