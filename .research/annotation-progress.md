@@ -2,7 +2,11 @@
 
 The editorial pass adds concise, source-attributed context to existing records in `events.json`, starting with the newest records in 2026 and working backward through 2000 inclusive. Do not add new events as part of this pass. Preserve existing source links, date precision, unresolved research notes, research statuses, privacy protections, and geographic sensitivity. The summaries are an introduction to the cited material, not a claim that every aspect of a record has been fully verified.
 
-All 348 existing 2026 records have been annotated, including records known only to the month or year. All 151 existing records with 2025 start dates have also been reviewed. Continue with December 2024, beginning with the latest dated record, and proceed backward through 2000. Do not add new events during this pass.
+All 348 existing 2026 records have been annotated, including records known only to the month or year. The editorial pass has also reviewed all records starting in 2025 (151), 2024 (54), 2023 (62), 2022 (41), and 2021 (42). Continue with December 2020, beginning with the latest dated record, and proceed backward through 2000. Do not add new events during this pass.
+
+The 2024 al-Asad record follows Central Command’s later clarification that the attack involved unguided ballistic rockets. The 2024 Jilib and Dayr al-Zawr summaries distinguish civilian-harm allegations from the military’s later assessments. The 2023 Masto and Shuhayl records note acknowledged civilian harm, and the Chinese balloon record attributes the differing American and Chinese descriptions.
+
+The 2022 Atmeh, Ghwayran, and Jilib descriptions preserve reported civilian consequences and uncertainty. The 2021 Kabul and Abbey Gate records reflect later military reviews, including the Kabul strike’s civilian victims and the Abbey Gate investigation’s findings. The January 1 Qunyo Barrow summary includes AFRICOM’s later assessment that the strike likely injured three civilians; the January 19 Jamaame summary attributes a civilian-harm allegation and AFRICOM’s assessment. The January 6 National Guard response retains day-level timing because accounts differ.
 
 The September 19 Caribbean vessel-strike summary attributes the conflicting published casualty counts and leaves their discrepancy unresolved. The September 7 interdiction summary now distinguishes a planned transfer from a confirmed one, and the July 29 Hagen Fire summary follows the Guard's account of four helicopters.
 

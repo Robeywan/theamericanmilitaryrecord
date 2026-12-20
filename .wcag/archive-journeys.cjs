@@ -30,6 +30,20 @@ const reviewedRecords = [
   records.get('modern-gap-africom-35826-2025-05-11-south-of-qandala'),
   records.get('africom-somalia-airstrike-35735-feb-22'),
   records.get('third-gap-dayr-zawr-sdf-capture-jan2025'),
+  records.get('al-asad-missile-rocket-attack-2024'),
+  records.get('modern-gap-africom-35418-2024-02-15-jilib'),
+  records.get('third-gap-dayr-zawr-weapons-truck-strike-2024'),
+  records.get('third-gap-qurqanya-masto-strike-2023'),
+  records.get('third-gap-shuhayl-maddad-partnered-raid-2023'),
+  records.get('carolina-chinese-balloon-shootdown-2023'),
+  records.get('atmeh-qurayshi-ground-raid-2022'),
+  records.get('ghwayran-prison-joint-battle-2022'),
+  records.get('africom-somalia-airstrike-34758'),
+  records.get('kabul-ahmadi-family-drone-strike-2021'),
+  records.get('abbey-gate-airport-attack-2021'),
+  records.get('capitol-january6-guard-response-2021'),
+  records.get('africom-somalia-airstrike-33391'),
+  records.get('africom-somalia-airstrike-33426-jamaame'),
 ];
 assert(reviewedRecords.every(event => event && event.summary && event.sources.length));
 assert.match(reviewedRecords[0].summary, /Four Oregon Army National Guard helicopters/);
@@ -57,6 +71,20 @@ assert.match(reviewedRecords[19].summary, /Airwars[\s\S]*224 civilian deaths[\s\
 assert.match(reviewedRecords[20].summary, /several airstrikes[\s\S]*May 11[\s\S]*did not disclose a casualty count/);
 assert.match(reviewedRecords[21].summary, /February 21 and 22[\s\S]*three operatives[\s\S]*combined action/);
 assert.match(reviewedRecords[22].summary, /January 2–3[\s\S]*capture of an ISIS attack-cell leader/);
+assert.match(reviewedRecords[23].summary, /initially reported missiles and rockets[\s\S]*unguided ballistic rockets/);
+assert.match(reviewedRecords[24].summary, /two civilians[\s\S]*later assessed/);
+assert.match(reviewedRecords[25].summary, /Airwars[\s\S]*coalition later assessed/);
+assert.match(reviewedRecords[26].summary, /civilian[\s\S]*misidentified/);
+assert.match(reviewedRecords[27].summary, /child[\s\S]*shattered glass/);
+assert.match(reviewedRecords[28].summary, /surveillance[\s\S]*China said/);
+assert.match(reviewedRecords[29].summary, /civilian deaths[\s\S]*differing/);
+assert.match(reviewedRecords[30].summary, /displaced[\s\S]*children/);
+assert.match(reviewedRecords[31].summary, /reports that two civilians[\s\S]*unsubstantiated/);
+assert.match(reviewedRecords[32].summary, /ten civilians[\s\S]*seven children[\s\S]*mistaken/);
+assert.match(reviewedRecords[33].summary, /13 U.S.[\s\S]*Afghan civilians[\s\S]*one bomber/);
+assert.match(reviewedRecords[34].summary, /later[\s\S]*differ/);
+assert.match(reviewedRecords[35].summary, /one strike with two engagements[\s\S]*likely injured three civilians/);
+assert.match(reviewedRecords[36].summary, /report that a civilian was killed[\s\S]*unsubstantiated/);
 
 async function verifyArchiveJourney(browser, base, width, touch) {
   const context = await browser.newContext({
