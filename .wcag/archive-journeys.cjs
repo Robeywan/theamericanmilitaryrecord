@@ -44,6 +44,19 @@ const reviewedRecords = [
   records.get('capitol-january6-guard-response-2021'),
   records.get('africom-somalia-airstrike-33391'),
   records.get('africom-somalia-airstrike-33426-jamaame'),
+  records.get('modern-gap-africom-32564-2020-02-02-jilib'),
+  records.get('modern-gap-africom-33140-2020-02-17-jilib'),
+  records.get('louisville-mcatee-guard-shooting-2020'),
+  records.get('modern-gap-africom-31561-2019-02-23-kunyow-barrow'),
+  records.get('modern-gap-africom-31645-2019-03-18-awdheegle'),
+  records.get('baghuz-american-airstrike-civilian-harm-2019'),
+  records.get('somalia-el-burr-airstrike-civilian-harm-2018'),
+  records.get('africom-historical-31420-2018-12-08-basra'),
+  records.get('africom-historical-31409-2018-11-29-al-uwaynat'),
+  records.get('al-jinah-mosque-us-airstrike-2017'),
+  records.get('yakla-yemen-seal-raid-2017'),
+  records.get('africom-29815-2017-08-16'),
+  records.get('tongo-tongo-ambush-2017'),
 ];
 assert(reviewedRecords.every(event => event && event.summary && event.sources.length));
 assert.match(reviewedRecords[0].summary, /Four Oregon Army National Guard helicopters/);
@@ -85,6 +98,19 @@ assert.match(reviewedRecords[33].summary, /13 U.S.[\s\S]*Afghan civilians[\s\S]*
 assert.match(reviewedRecords[34].summary, /later[\s\S]*differ/);
 assert.match(reviewedRecords[35].summary, /one strike with two engagements[\s\S]*likely injured three civilians/);
 assert.match(reviewedRecords[36].summary, /report that a civilian was killed[\s\S]*unsubstantiated/);
+assert.match(reviewedRecords[37].summary, /one civilian was killed and three others were injured/);
+assert.match(reviewedRecords[38].summary, /injured two civilians/);
+assert.match(reviewedRecords[39].summary, /Guard bullet killed McAtee[\s\S]*declined charges/);
+assert.match(reviewedRecords[40].summary, /two civilians were likely killed and three injured/);
+assert.match(reviewedRecords[41].summary, /three people killed were civilians[\s\S]*disputed/);
+assert.match(reviewedRecords[42].summary, /four civilians killed and 15 injured[\s\S]*higher civilian-harm allegations/);
+assert.match(reviewedRecords[43].summary, /two civilians were killed/);
+assert.match(reviewedRecords[44].summary, /one civilian and injured another[\s\S]*correspondence require further verification/);
+assert.match(reviewedRecords[45].summary, /disputing the victims’ identities[\s\S]*unsubstantiated/);
+assert.match(reviewedRecords[46].summary, /38 people killed[\s\S]*one civilian likely killed/);
+assert.match(reviewedRecords[47].summary, /civilians[\s\S]*estimates differ/);
+assert.match(reviewedRecords[48].summary, /seven civilians killed[\s\S]*connection[\s\S]*uncertain/);
+assert.match(reviewedRecords[49].summary, /Four U.S. and four Nigerien soldiers were killed/);
 
 async function verifyArchiveJourney(browser, base, width, touch) {
   const context = await browser.newContext({

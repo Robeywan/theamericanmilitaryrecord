@@ -2,7 +2,9 @@
 
 The editorial pass adds concise, source-attributed context to existing records in `events.json`, starting with the newest records in 2026 and working backward through 2000 inclusive. Do not add new events as part of this pass. Preserve existing source links, date precision, unresolved research notes, research statuses, privacy protections, and geographic sensitivity. The summaries are an introduction to the cited material, not a claim that every aspect of a record has been fully verified.
 
-All 348 existing 2026 records have been annotated, including records known only to the month or year. The editorial pass has also reviewed all records starting in 2025 (151), 2024 (54), 2023 (62), 2022 (41), and 2021 (42). Continue with December 2020, beginning with the latest dated record, and proceed backward through 2000. Do not add new events during this pass.
+All 348 existing 2026 records have been annotated, including records known only to the month or year. The editorial pass has also reviewed all records starting in 2025 (151), 2024 (54), 2023 (62), 2022 (41), 2021 (42), 2020 (62), 2019 (91), 2018 (67), and 2017 (59). Continue with the latest 2016 record and proceed backward through 2000. Do not add new events during this pass.
+
+The 2020 Jilib and 2019 Kunyow Barrow records include later AFRICOM assessments acknowledging civilian deaths or injuries. The 2019 Awdheegle and Baghuz records distinguish official assessments from independent reporting. The 2018 Basra and Al Uwaynat entries retain uncertainties and competing accounts, while the El Burr record notes a later acknowledgment of civilian deaths. The 2017 al-Jinah, Yakla and Jilib accounts identify civilian-harm findings or allegations without treating contested claims as settled.
 
 The 2024 al-Asad record follows Central Command’s later clarification that the attack involved unguided ballistic rockets. The 2024 Jilib and Dayr al-Zawr summaries distinguish civilian-harm allegations from the military’s later assessments. The 2023 Masto and Shuhayl records note acknowledged civilian harm, and the Chinese balloon record attributes the differing American and Chinese descriptions.
 
