@@ -84,6 +84,17 @@ const reviewedRecords = [
   records.get('operation-southern-watch-1992'),
   records.get('operation-northern-watch-1997'),
   records.get('operation-joint-forge-1998'),
+  records.get('chinese-embassy-belgrade-bombing-1999'),
+  records.get('nav91-1998-08-07-nairobi-embassy-bombing-and-marine-guard-casualties'),
+  records.get('onondaga-state-police-dispersal-1997'),
+  records.get('khobar-towers-bombing-1996'),
+  records.get('oklahoma-city-murrah-bombing-1995'),
+  records.get('nav91-1994-09-24-cap-haitien-central-police-station-shooting'),
+  records.get('battle-of-mogadishu'),
+  records.get('ruby-ridge-armed-standoff-1992'),
+  records.get('amiriyah-al-firdos-shelter-bombing-1991'),
+  records.get('ganienkeh-police-cordon-1990'),
+  records.get('operation-just-cause'),
 ];
 assert(reviewedRecords.every(event => event && event.summary && event.sources.length));
 assert.match(reviewedRecords[0].summary, /Four Oregon Army National Guard helicopters/);
@@ -213,6 +224,18 @@ async function verifyArchiveJourney(browser, base, width, touch) {
     const year2000 = await page.goto(base + 'years/2000/', { waitUntil: 'load' });
     assert(year2000.ok());
     for (const id of ['operation-southern-watch-1992', 'operation-northern-watch-1997', 'operation-joint-forge-1998']) {
+      const item = page.locator('.archive-year-records li').filter({ has: page.locator('a[href="/records/' + id + '/"]') });
+      assert.equal(await item.locator('.archive-record-summary').textContent(), records.get(id).summary);
+      assert(await item.locator('.archive-record-summary').isVisible());
+    }
+
+    for (const [year, id] of [[1999, 'chinese-embassy-belgrade-bombing-1999'], [1991, 'amiriyah-al-firdos-shelter-bombing-1991'], [1990, 'ganienkeh-police-cordon-1990'], [1990, 'operation-just-cause']]) {
+      const rows = [...records.values()].filter(e => Number(e.startDate.slice(0, 4)) <= year && Number((e.endDate || e.startDate).slice(0, 4)) >= year);
+      rows.sort((a, b) => Number(a.startDate.slice(0, 4)) - Number(b.startDate.slice(0, 4)) || Number(a.startDate.length === 4) - Number(b.startDate.length === 4) || a.startDate.localeCompare(b.startDate, 'en') || a.title.localeCompare(b.title, 'en') || a.id.localeCompare(b.id, 'en'));
+      const index = rows.findIndex(e => e.id === id); assert(index >= 0, id);
+      const number = Math.floor(index / 75) + 1;
+      const response = await page.goto(base + 'years/' + year + '/' + (number === 1 ? '' : 'page/' + number + '/'), { waitUntil: 'load' });
+      assert(response.ok());
       const item = page.locator('.archive-year-records li').filter({ has: page.locator('a[href="/records/' + id + '/"]') });
       assert.equal(await item.locator('.archive-record-summary').textContent(), records.get(id).summary);
       assert(await item.locator('.archive-record-summary').isVisible());
