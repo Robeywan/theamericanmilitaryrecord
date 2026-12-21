@@ -1,5 +1,11 @@
 # Record annotation progress
 
+The 1775–1900 pass covers 4,764 existing records beginning in 1775–1899 and the previously reviewed 1900 records. It revises 4,692 descriptions and retains 72 already multi-sentence descriptions. It preserves every record identifier, date, previous source, and research status; no events were added or removed. The Harlem Heights, White Plains, and Fort Washington records now have public references where none were attached before.
+
+The descriptions distinguish non-federal expeditions, attacks on civilians, the removal of Indigenous communities, naval seizures, and provisional catalogue entries. The 77 Heitman Philippine entries identify their OCR origin and unresolved details. Many catalogue listings retain uncertain dates, locations, participants, and outcomes; 812 otherwise brief records point readers to their existing references for further research. Campaign overviews supply background, not independent verification of every event. The cited material and the original research notes remain the starting points for deeper source review.
+
+After replacing unavailable newly added references and avoiding a document containing sensitive geographic detail, a follow-up availability probe returned successful responses for all 50 distinct newly added source URLs. A successful response establishes link availability at the time of the probe, not independent verification of every underlying record.
+
 The editorial pass adds concise, source-attributed context to existing records in `events.json`, starting with the newest records in 2026 and working backward through 1900 inclusive. Do not add new events as part of this pass. Preserve existing source links, date precision, unresolved research notes, research statuses, privacy protections, and geographic sensitivity. The summaries are an introduction to the cited material, not a claim that every aspect of a record has been fully verified.
 
 The 1900–1999 draft covers 12,144 existing records: 12,142 beginning in those years and two earlier operations continuing into 1900. Relative to the pre-century baseline, it revises 7,570 summaries and retains 4,574 already multi-sentence summaries. No records were added or removed, and all previous source links and record identities were preserved. The 1990–1999 portion includes three 1989 operations continuing into 1990.

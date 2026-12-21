@@ -97,7 +97,17 @@ test('preserves cross-year coverage and explicit absence of citations',async()=>
   const continued=(await call(service,'search_records',{query:'Siege of Boston',year:1776})).structuredContent;
   assert(continued.records.some(hit=>hit.id==='siege-of-boston'&&hit.startDate.startsWith('1775')));
   const provisional=(await call(service,'get_record',{id:'battle-of-harlem-heights'})).structuredContent.record;
-  assert.deepEqual(provisional.sources,[]);
+  assert.equal(provisional.sources[0].url,'https://www.nps.gov/articles/000/primus-hall-story-map.htm');
+  // All current records have sources. Keep the absence case with a private
+  // response fixture rather than publishing an invented archive record.
+  const uncited={...provisional,id:'unsourced-fixture',title:'Unsourced fixture',url:origin+'/records/unsourced-fixture/',sources:[]};
+  const uncitedService=createArchiveService(async url=>{
+    assert.equal(url,origin+'/records/unsourced-fixture/record.json');
+    return new Response(JSON.stringify(uncited),{headers:{'Content-Type':'application/json'}});
+  });
+  const uncitedResult=(await call(uncitedService,'get_record',{id:'unsourced-fixture'})).structuredContent;
+  assert.equal(uncitedResult.found,true);
+  assert.deepEqual(uncitedResult.record.sources,[]);
   const missing=(await call(service,'get_record',{id:'not-in-the-public-archive-xyzzy'})).structuredContent;
   assert.equal(missing.found,false);
 });

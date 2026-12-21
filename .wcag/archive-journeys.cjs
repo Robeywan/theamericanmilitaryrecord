@@ -1,6 +1,7 @@
 'use strict';
 
 const assert = require('node:assert/strict');
+const { recordPage } = require('../scripts/build-site.cjs');
 const records = new Map(require('../events.json').map(event => [event.id, event]));
 const referenceRecord = records.get('yr26-12-12-george-washington-return');
 assert(referenceRecord && referenceRecord.summary && referenceRecord.sources.length);
@@ -290,9 +291,25 @@ async function verifyArchiveJourney(browser, base, width, touch) {
     assert(corrected2013.ok());
     assert.equal(await page.locator('.archive-year-records a[href="/records/nav11-2013-02-27-operation-psarlay-taba/"]').count(), 0);
 
-    const missing = await page.goto(base + 'records/battle-of-harlem-heights/', { waitUntil: 'load' });
+    const harlem = await page.goto(base + 'records/battle-of-harlem-heights/', { waitUntil: 'load' });
+    assert(harlem.ok());
+    assert.equal(await page.locator('#record-sources a').first().getAttribute('href'),
+      'https://www.nps.gov/articles/000/primus-hall-story-map.htm');
+    assert(await page.getByRole('heading', { name: 'Cite this record', exact: true }).isVisible());
+
+    // All current records have sources. Exercise the no-source rendering with
+    // a generated, intercepted fixture rather than publishing a fake record.
+    const fixture = { ...records.get('battle-of-harlem-heights'), id: 'accessibility-unsourced-fixture',
+      title: 'Unsourced record accessibility fixture', sources: [], researchNotes: [], parentId: null };
+    const fixtureUrl = base + 'records/accessibility-unsourced-fixture/';
+    const fixtureHtml = recordPage(fixture, new Map([[fixture.id, fixture]]), new Map(),
+      { origin: 'https://americanmilitaryrecord.org', siteName: 'American Military Record' });
+    await page.route(fixtureUrl, route => route.fulfill({ status: 200, contentType: 'text/html; charset=utf-8', body: fixtureHtml }));
+    const missing = await page.goto(fixtureUrl, { waitUntil: 'load' });
     assert(missing.ok());
     assert(await page.getByText('No reference is attached to this starter record yet.').isVisible());
+    assert.equal(await page.locator('#record-sources a').count(), 0);
+    assert(await page.getByRole('heading', { name: 'Cite this record', exact: true }).isVisible());
 
     const recent = await page.goto(base + 'records/' + referenceRecord.id + '/', { waitUntil: 'load' });
     assert(recent.ok());

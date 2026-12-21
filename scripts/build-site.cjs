@@ -309,4 +309,4 @@ function build(requested) {
 }
 
 if (require.main === module) build(process.argv[2]);
-module.exports = { recordPath, yearPath, firstYear, pageSize };
+module.exports = { recordPage, recordPath, yearPath, firstYear, pageSize };
