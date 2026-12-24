@@ -1,4 +1,4 @@
-const origin = 'https://americanmilitaryrecord.org';
+const origin = 'https://americanmilitaryrecord.com';
 const acceptedOrigins = new Set([origin, 'https://chatgpt.com', 'https://platform.openai.com', 'https://chat.openai.com']);
 const supported = new Set(['2025-11-25', '2025-06-18', '2025-03-26']);
 const version = '1.0.0';

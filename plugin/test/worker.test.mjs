@@ -4,7 +4,7 @@ import path from 'node:path';
 import test from 'node:test';
 import { createArchiveService } from '../server/worker.mjs';
 
-const origin = 'https://americanmilitaryrecord.org';
+const origin = 'https://americanmilitaryrecord.com';
 const output = path.resolve(process.env.AMR_SITE_OUTPUT || '.build/plugin-data-candidate');
 
 function fixtureService() {

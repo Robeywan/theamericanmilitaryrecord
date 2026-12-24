@@ -1,6 +1,8 @@
 'use strict';
 
 const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
 const { recordPage } = require('../scripts/build-site.cjs');
 const records = new Map(require('../events.json').map(event => [event.id, event]));
 const referenceRecord = records.get('yr26-12-12-george-washington-return');
@@ -303,7 +305,7 @@ async function verifyArchiveJourney(browser, base, width, touch) {
       title: 'Unsourced record accessibility fixture', sources: [], researchNotes: [], parentId: null };
     const fixtureUrl = base + 'records/accessibility-unsourced-fixture/';
     const fixtureHtml = recordPage(fixture, new Map([[fixture.id, fixture]]), new Map(),
-      { origin: 'https://americanmilitaryrecord.org', siteName: 'American Military Record' });
+      { origin: 'https://' + fs.readFileSync(path.join(__dirname, '..', 'CNAME'), 'utf8').trim(), siteName: 'American Military Record' });
     await page.route(fixtureUrl, route => route.fulfill({ status: 200, contentType: 'text/html; charset=utf-8', body: fixtureHtml }));
     const missing = await page.goto(fixtureUrl, { waitUntil: 'load' });
     assert(missing.ok());

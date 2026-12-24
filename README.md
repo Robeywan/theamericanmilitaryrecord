@@ -2,7 +2,7 @@
 
 An independent historical directory of United States military engagements and development, covering every calendar year from 1775 through 2026.
 
-Intended public address: **https://americanmilitaryrecord.org/**
+Public address: **https://americanmilitaryrecord.com/**. The `.org` address and the two domains that begin with `the` redirect to the same paths on `.com`.
 
 This research edition contains 18,743 directory records, including 457 development milestones, with 252 year-resource panels and 3,548 held research leads. Coverage is incomplete in every period. Campaigns and their component actions overlap; the directory total is not a count of distinct verified battles. Dates, terminology, participation and sources remain open to further verification.
 
@@ -34,4 +34,4 @@ Before publication, run `npm ci --prefix .wcag`, install the Playwright Chromium
 
 The historical images have individual public-domain records in the United States; the Met artwork image also carries CC0. These individual image statuses do not grant a blanket license to every part of the repository or imply institutional endorsement. See the site's Image credits dialog and `image-credits.json` for the source records and notices.
 
-The [2026 index](https://americanmilitaryrecord.org/#year=2026) lists 348 records, including 27 development milestones. The review covers January 1 through December 12, 2026. Reports can appear after the events they describe, and coverage remains incomplete.
+The [2026 index](https://americanmilitaryrecord.com/#year=2026) lists 348 records, including 27 development milestones. The review covers January 1 through December 12, 2026. Reports can appear after the events they describe, and coverage remains incomplete.

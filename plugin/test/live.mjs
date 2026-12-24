@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 
-const site = 'https://americanmilitaryrecord.org';
+const site = 'https://americanmilitaryrecord.com';
 const endpoint = 'https://mcp.americanmilitaryrecord.com/mcp';
 const protocol = '2025-11-25';
 
@@ -52,6 +52,7 @@ const cases = [
     assert(match);
     const { record } = await tool('get_record', { id: match.id });
     assert.equal(record.url, match.url);
+    assert.equal(new URL(record.url).origin, site);
     assert.equal(record.startDate, '1943-12-31');
     assert.match(record.sources[0].url, /^https:\/\/www\.govinfo\.gov\/.+#page=277$/);
     await publicPage(new URL(record.url).pathname, /PDF page 277/);
@@ -71,11 +72,11 @@ const cases = [
     assert.equal(second.more, true);
     assert(second.records.every(item=>!first.records.some(old=>old.id===item.id)));
   }],
-  ['year-only dates and an absent source',async()=>{
+  ['year-only dates and a historical citation',async()=>{
     const { record: siege } = await tool('get_record', { id: 'siege-of-quebec-1775-1776' });
     assert.deepEqual([siege.startDate,siege.endDate], ['1775','1776']);
     const { record: battle } = await tool('get_record', { id: 'battle-of-harlem-heights' });
-    assert.deepEqual(battle.sources, []);
+    assert.equal(battle.sources[0].url, 'https://www.nps.gov/articles/000/primus-hall-story-map.htm');
   }],
   ['reject write and invalid and untrusted requests',async()=>{
     for (const [name,args] of [

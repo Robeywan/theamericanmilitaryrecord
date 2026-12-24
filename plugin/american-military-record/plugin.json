@@ -5,9 +5,9 @@
   "description": "Search the American Military Record historical archive and cite public records and their sources.",
   "author": {
     "name": "Robey Productions",
-    "url": "https://americanmilitaryrecord.org/plugin/"
+    "url": "https://americanmilitaryrecord.com/plugin/"
   },
-  "homepage": "https://americanmilitaryrecord.org/plugin/",
+  "homepage": "https://americanmilitaryrecord.com/plugin/",
   "repository": "https://github.com/Robeywan/theamericanmilitaryrecord",
   "keywords": [
     "history",
@@ -29,10 +29,10 @@
           "Browse records by year",
           "Read source citations"
         ],
-        "websiteURL": "https://americanmilitaryrecord.org/plugin/",
-        "supportURL": "https://americanmilitaryrecord.org/plugin/support/",
-        "privacyPolicyURL": "https://americanmilitaryrecord.org/plugin/privacy/",
-        "termsOfServiceURL": "https://americanmilitaryrecord.org/plugin/terms/",
+        "websiteURL": "https://americanmilitaryrecord.com/plugin/",
+        "supportURL": "https://americanmilitaryrecord.com/plugin/support/",
+        "privacyPolicyURL": "https://americanmilitaryrecord.com/plugin/privacy/",
+        "termsOfServiceURL": "https://americanmilitaryrecord.com/plugin/terms/",
         "defaultPrompt": [
           "Find the Lampang rail yards record from 1943 and cite the source.",
           "Browse three records from the 1776 archive.",
@@ -48,8 +48,8 @@
           "Find the December 1943 Lampang rail yards record and tell me exactly which source and page the archive cites.",
           "What dates does the archive give for the Siege of Boston, and what is the original source link?",
           "Show me page 2 of the 1943 archive, three records per page, with links.",
-          "Read https://americanmilitaryrecord.org/records/siege-of-quebec-1775-1776/ and tell me how precisely the archive dates the siege and who it cites.",
-          "What reference is attached to https://americanmilitaryrecord.org/records/battle-of-harlem-heights/?"
+          "Read https://americanmilitaryrecord.com/records/siege-of-quebec-1775-1776/ and tell me how precisely the archive dates the siege and who it cites.",
+          "What reference is attached to https://americanmilitaryrecord.com/records/battle-of-harlem-heights/?"
         ],
         "test_cases": {
           "positive": [
@@ -73,13 +73,13 @@
             },
             {
               "description": "Resolve a permanent record link and preserve year-only precision when an action continued into a new year.",
-              "prompt": "Read https://americanmilitaryrecord.org/records/siege-of-quebec-1775-1776/ and tell me how precisely the archive dates the siege and who it cites.",
+              "prompt": "Read https://americanmilitaryrecord.com/records/siege-of-quebec-1775-1776/ and tell me how precisely the archive dates the siege and who it cites.",
               "tools_triggered": "get_record (id siege-of-quebec-1775-1776).",
               "expected_behavior": "Returns the same stable URL and a year-only span of 1775–1776 with its Parks Canada citation. The span remains year-only."
             },
             {
               "description": "Identify a real record with no attached citation.",
-              "prompt": "What reference is attached to https://americanmilitaryrecord.org/records/battle-of-harlem-heights/?",
+              "prompt": "What reference is attached to https://americanmilitaryrecord.com/records/battle-of-harlem-heights/?",
               "tools_triggered": "get_record (id battle-of-harlem-heights).",
               "expected_behavior": "Returns the record link and states that this archive record has no attached source. Keeps outside sources distinct and omits invented citations."
             }
@@ -100,7 +100,7 @@
           ]
         },
         "commerce": false,
-        "demo_recording_url": "https://americanmilitaryrecord.org/assets/plugin/codex-review.webm"
+        "demo_recording_url": "https://americanmilitaryrecord.com/assets/plugin/codex-review.webm"
       },
       "publication": {
         "release_notes": "Initial release. Search and browse the public archive, read records and citations, and share permanent record links."

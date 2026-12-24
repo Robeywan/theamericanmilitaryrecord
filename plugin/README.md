@@ -1,6 +1,6 @@
 # American Military Record plugin
 
-This portable plugin connects Codex to the independent archive published by Robey Productions. Its three read-only tools search public records, browse a year, and retrieve a record with its existing citations. The release package and its review cases live in [american-military-record](american-military-record/). The [public walkthrough and transcript](https://americanmilitaryrecord.org/plugin/demo/) show actual Codex sessions.
+This portable plugin connects Codex to the independent archive published by Robey Productions. Its three read-only tools search public records, browse a year, and retrieve a record with its existing citations. The release package and its review cases live in [american-military-record](american-military-record/). The [public walkthrough and transcript](https://americanmilitaryrecord.com/plugin/demo/) show actual Codex sessions.
 
 ## Data and deployment
 
