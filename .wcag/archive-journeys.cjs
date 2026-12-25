@@ -333,6 +333,48 @@ async function verifyArchiveJourney(browser, base, width, touch) {
   }
 }
 
+async function verifyRenderedContrast(page, locator, label) {
+  await locator.scrollIntoViewIfNeeded();
+  const color = await locator.evaluate(node => getComputedStyle(node).color);
+  const match = color.match(/^rgb\(\s*(\d+),\s*(\d+),\s*(\d+)\s*\)$/);
+  assert(match, label + ' needs an opaque text color for the contrast check');
+  await locator.evaluate(node => node.setAttribute('data-contrast-review', ''));
+  let overlay;
+  try {
+    const foreground = await locator.screenshot({ animations: 'disabled' });
+    overlay = await page.addStyleTag({ content: '[data-contrast-review], [data-contrast-review] * { color: transparent !important; -webkit-text-fill-color: transparent !important; text-shadow: none !important; caret-color: transparent !important; }' });
+    const background = await locator.screenshot({ animations: 'disabled' });
+    const result = await page.evaluate(async ({ foreground, background, ink }) => {
+      async function pixels(value) {
+        const image = new Image(); image.src = 'data:image/png;base64,' + value; await image.decode();
+        const canvas = document.createElement('canvas'); canvas.width = image.naturalWidth; canvas.height = image.naturalHeight;
+        const context = canvas.getContext('2d', { willReadFrequently: true }); context.drawImage(image, 0, 0);
+        return { width: canvas.width, height: canvas.height, data: context.getImageData(0, 0, canvas.width, canvas.height).data };
+      }
+      const a = await pixels(foreground), b = await pixels(background);
+      if (a.width !== b.width || a.height !== b.height) throw Error('Contrast screenshot dimensions changed');
+      const linear = value => { value /= 255; return value <= .04045 ? value / 12.92 : ((value + .055) / 1.055) ** 2.4; };
+      const luminance = value => .2126 * linear(value[0]) + .7152 * linear(value[1]) + .0722 * linear(value[2]);
+      const inkLuminance = luminance(ink); let minimum = Infinity, count = 0;
+      for (let i = 0; i < a.data.length; i += 4) {
+        let distance = 0, difference = 0;
+        for (let j = 0; j < 3; j++) { distance += (a.data[i+j] - ink[j]) ** 2; difference += (a.data[i+j] - b.data[i+j]) ** 2; }
+        if (distance < 25 ** 2 && difference > 35 ** 2) {
+          const backgroundLuminance = luminance([b.data[i], b.data[i+1], b.data[i+2]]);
+          minimum = Math.min(minimum, (Math.max(inkLuminance, backgroundLuminance) + .05) / (Math.min(inkLuminance, backgroundLuminance) + .05));
+          count++;
+        }
+      }
+      return { minimum, count };
+    }, { foreground: foreground.toString('base64'), background: background.toString('base64'), ink: match.slice(1).map(Number) });
+    assert(result.count >= 3, label + ' contrast could not be measured from rendered text');
+    assert(result.minimum >= 4.5, label + ' needs 4.5:1 contrast; measured ' + result.minimum.toFixed(2) + ':1');
+  } finally {
+    if (overlay) await overlay.evaluate(node => node.remove());
+    await locator.evaluate(node => node.removeAttribute('data-contrast-review'));
+  }
+}
+
 async function verifyEnhancedRecord(browser, base, width, touch = false) {
   const page = await browser.newPage({
     viewport: { width, height: 850 }, hasTouch: touch, reducedMotion: 'reduce', serviceWorkers: 'block',
@@ -350,6 +392,9 @@ async function verifyEnhancedRecord(browser, base, width, touch = false) {
     assert.equal(await firstCard.locator('.record-summary').textContent(), first2026Record.summary);
     assert(await firstCard.locator('.record-summary').isVisible());
     assert.equal(await firstLink.getAttribute('href'), '/records/' + first2026Record.id + '/');
+    for (const selector of ['.record-date', '.record-conflict', '.record-tag']) {
+      await verifyRenderedContrast(page, firstCard.locator(selector), selector + ' at ' + width + 'px');
+    }
     await firstLink.focus();
     await page.keyboard.press('Enter');
     const firstDialog = page.getByRole('dialog', { name: first2026Record.title, exact: true });
@@ -365,6 +410,26 @@ async function verifyEnhancedRecord(browser, base, width, touch = false) {
       return target === node || node.contains(target);
     });
     assert(descriptionReceivesPointer, 'Description text should remain selectable');
+    const description = firstCard.locator('.record-summary');
+    if (!touch && width >= 1000) {
+      const drag = await description.evaluate(node => {
+        const text = node.firstChild, range = document.createRange();
+        if (!text || text.nodeType !== Node.TEXT_NODE || text.length < 12) throw Error('Missing selectable summary text');
+        range.setStart(text, 0); range.setEnd(text, 1); const first = range.getBoundingClientRect();
+        range.setStart(text, 10); range.setEnd(text, 11); const last = range.getBoundingClientRect();
+        return { x1: first.left + 1, y1: first.top + first.height / 2, x2: last.right - 1, y2: last.top + last.height / 2 };
+      });
+      await page.mouse.move(drag.x1, drag.y1); await page.mouse.down();
+      await page.mouse.move(drag.x2, drag.y2, { steps: 8 }); await page.mouse.up();
+      assert((await page.evaluate(() => window.getSelection().toString())).length > 0, 'Dragging over a description should select text');
+      assert.equal(await firstDialog.isVisible(), false, 'Selecting description text must not open the record');
+      await page.evaluate(() => window.getSelection().removeAllRanges());
+    }
+    if (touch) await description.tap(); else await description.click();
+    await firstDialog.waitFor({ timeout: 3000 });
+    if (touch) await firstDialog.getByRole('button', { name: 'Close entry' }).tap(); else await page.keyboard.press('Escape');
+    await firstDialog.waitFor({ state: 'hidden' });
+    assert.equal(await firstLink.evaluate(node => document.activeElement === node), true, 'Focus should return after opening a description');
     const arrow = firstCard.locator('.record-arrow');
     await arrow.scrollIntoViewIfNeeded();
     const arrowBox = await arrow.boundingBox();
@@ -542,6 +607,104 @@ async function verifyEnhancedRecord(browser, base, width, touch = false) {
   }
 }
 
+async function verifyMobileCard(browser, base) {
+  const context = await browser.newContext({
+    viewport: { width: 412, height: 839 }, screen: { width: 412, height: 915 },
+    deviceScaleFactor: 2.625, isMobile: true, hasTouch: true,
+    reducedMotion: 'reduce', serviceWorkers: 'block',
+  });
+  const page = await context.newPage();
+  page.setDefaultTimeout(12000);
+  try {
+    await page.route('**/*', route => route.request().url().startsWith(base) ? route.continue() : route.abort());
+    for (const year of [1775, 2026]) {
+      await page.goto(base + '#year=' + year, { waitUntil: 'load' });
+      const card = page.locator('#record-list article.record').first();
+      const link = card.locator('a[data-entry]');
+      await link.waitFor();
+      const event = records.get(await link.getAttribute('data-entry'));
+      assert(event && event.summary);
+      for (const part of ['.record-title', '.record-summary', '.record-arrow']) {
+        const target = card.locator(part);
+        await target.scrollIntoViewIfNeeded();
+        const box = await target.boundingBox();
+        await page.touchscreen.tap(box.x + box.width / 2, box.y + box.height / 2);
+        const dialog = page.getByRole('dialog', { name: event.title, exact: true });
+        await dialog.waitFor({ timeout: 3000 });
+        assert.equal(await dialog.locator('.detail-summary').first().textContent(), event.summary);
+        await dialog.getByRole('button', { name: 'Close entry' }).tap();
+        await dialog.waitFor({ state: 'hidden' });
+        assert.equal(await link.evaluate(node => document.activeElement === node), true, 'Focus should return after a mobile card tap');
+      }
+    }
+  } finally {
+    await context.close();
+  }
+}
+
+async function verifyExtremeZoomReflow(browser, base) {
+  for (const width of [220, 234, 240, 280, 320, 375]) {
+    const page = await browser.newPage({ viewport: { width, height: 800 }, reducedMotion: 'reduce', serviceWorkers: 'block' });
+    page.setDefaultTimeout(12000);
+    try {
+      await page.route('**/*', route => route.request().url().startsWith(base) ? route.continue() : route.abort());
+      await page.goto(base + '#year=1775', { waitUntil: 'load' });
+      const firstLink = page.locator('#record-list a[data-entry]').first();
+      await firstLink.waitFor();
+      const escapedStats = await page.locator('.archive-strip').evaluate(container => [...container.children].flatMap(card => {
+        const box = card.getBoundingClientRect();
+        return [...card.children].filter(child => { const item = child.getBoundingClientRect(); return item.left < box.left - 1 || item.right > box.right + 1; }).map(child => child.textContent.trim());
+      }));
+      assert.equal(escapedStats.length, 0, 'Archive statistics must stay inside their cards at ' + width + 'px: ' + escapedStats.join(', '));
+      for (const selector of ['.milestone-stat small', '#collection-index > small', '#collection-milestones > small']) {
+        await verifyRenderedContrast(page, page.locator(selector), selector + ' at ' + width + 'px');
+      }
+      if (width === 375) {
+        await page.locator('#collection-milestones').hover();
+        await verifyRenderedContrast(page, page.locator('#collection-milestones > small'), 'Milestones tab while hovered');
+        await page.locator('.milestone-stat').hover();
+        await verifyRenderedContrast(page, page.locator('.milestone-stat small'), 'Milestone shortcut while hovered');
+        await page.mouse.move(0, 0);
+        await page.keyboard.press('Tab');
+        await page.locator('.milestone-stat').focus();
+        assert(await page.locator('.milestone-stat').evaluate(node => node.matches(':focus-visible')), 'Milestone shortcut should show keyboard focus');
+        await verifyRenderedContrast(page, page.locator('.milestone-stat small'), 'Milestone shortcut with keyboard focus');
+      }
+      for (const state of ['year', 'all years', 'milestones']) {
+        if (state === 'all years') await page.locator('#search-scope').selectOption('all');
+        if (state === 'milestones') await page.locator('#collection-milestones').click();
+        const layout = await page.evaluate(() => {
+          const heading = document.querySelector('.year-heading');
+          const headingBox = heading.getBoundingClientRect();
+          const elements = ['#year-era', '#active-year', '#year-label', '#prev-year', '#next-year']
+            .map(selector => document.querySelector(selector))
+            .filter(node => node && node.getClientRects().length && getComputedStyle(node).visibility !== 'hidden');
+          const boxes = elements.map(node => { const r = node.getBoundingClientRect(); return { id: node.id, left: r.left, right: r.right, top: r.top, bottom: r.bottom, overflow: node.scrollWidth - node.clientWidth }; });
+          const labels = boxes.filter(box => ['year-era', 'active-year', 'year-label'].includes(box.id));
+          const arrows = boxes.filter(box => ['prev-year', 'next-year'].includes(box.id));
+          return {
+            viewport: innerWidth, page: document.documentElement.scrollWidth,
+            clippedLabels: labels.filter(box => box.overflow > 1).map(box => box.id),
+            outOfBounds: boxes.filter(box => box.left < headingBox.left - 1 || box.right > headingBox.right + 1 || box.top < headingBox.top - 1 || box.bottom > headingBox.bottom + 1).map(box => box.id),
+            overlap: labels.flatMap(label => arrows.filter(arrow => label.left < arrow.right && arrow.left < label.right && label.top < arrow.bottom && arrow.top < label.bottom).map(arrow => label.id + ' / ' + arrow.id)),
+          };
+        });
+        assert(layout.page <= layout.viewport + 1 && !layout.clippedLabels.length && !layout.outOfBounds.length && !layout.overlap.length,
+          state + ' must reflow at ' + width + 'px: ' + JSON.stringify(layout));
+      }
+      await page.goto(base + '#year=1775', { waitUntil: 'load' });
+      await firstLink.waitFor(); await firstLink.focus(); await page.keyboard.press('Enter');
+      const dialog = page.locator('#entry-dialog[open]'); await dialog.waitFor();
+      assert(await dialog.evaluate(node => node.scrollWidth <= node.clientWidth + 1), 'Record details must reflow at ' + width + 'px');
+      assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'The record dialog must not widen the page at ' + width + 'px');
+      await page.keyboard.press('Escape'); await dialog.waitFor({ state: 'hidden' });
+      assert(await firstLink.evaluate(node => document.activeElement === node), 'Focus should return after the enlarged dialog closes');
+    } finally {
+      await page.close();
+    }
+  }
+}
+
 async function verifyPluginWalkthrough(browser, base, width) {
   const page = await browser.newPage({
     viewport: { width, height: 850 }, javaScriptEnabled: false,
@@ -572,4 +735,4 @@ async function verifyPluginWalkthrough(browser, base, width) {
   }
 }
 
-module.exports = { verifyArchiveJourney, verifyEnhancedRecord, verifyPluginWalkthrough };
+module.exports = { verifyArchiveJourney, verifyEnhancedRecord, verifyMobileCard, verifyExtremeZoomReflow, verifyPluginWalkthrough };

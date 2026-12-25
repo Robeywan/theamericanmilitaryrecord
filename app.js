@@ -316,9 +316,16 @@ async function initialize() {
     $('collection-index').addEventListener('click',()=>{state.view='all';state.scope='year';state.type='all';state.query='';state.page=1;syncHash();render();scrollToDirectory();});
     $('record-list').addEventListener('click',e=>{
       if(e.target.closest('[data-all-milestones]')){openMilestones();return;}
-      const record=e.target.closest('a[data-entry]');
+      let record=e.target.closest('a[data-entry]');
+      const description=e.target.closest('.record-summary');
+      if(!record && description && !e.target.closest('a,button,input,select,textarea,[contenteditable]')) {
+        const selection=window.getSelection();
+        if(selection && !selection.isCollapsed && selection.containsNode(description,true))return;
+        record=description.closest('.record')?.querySelector('a[data-entry]');
+      }
       if(record && !e.defaultPrevented && e.button===0 && !e.altKey && !e.ctrlKey && !e.metaKey && !e.shiftKey) {
         e.preventDefault();
+        record.focus({preventScroll:true});
         openEntry(record.dataset.entry);
         return;
       }
