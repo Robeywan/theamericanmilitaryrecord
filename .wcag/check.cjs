@@ -1,6 +1,7 @@
 // WCAG 2.2 Level AA release check. Node 22+, see REVIEW.md.
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),http=require('node:http');
+const {gzipSync}=require('node:zlib');
 const modules=[__dirname,path.join(require('node:os').homedir(),'Codex Projects','Tools','WCAG-2.2-AA','.wcag')]; const dependency=name=>require(require.resolve(name,{paths:modules}));
 const {chromium}=dependency('playwright'),axe=dependency('axe-core'),{parse,serialize}=dependency('parse5');
 const {verifyArchiveJourney,verifyEnhancedRecord,verifyMobileCard,verifyExtremeZoomReflow,verifyPluginWalkthrough}=require('./archive-journeys.cjs');
@@ -72,6 +73,9 @@ async function withinTime(promise,label){
   })]);
  }finally{clearTimeout(timer)}
 }
+// Serve the actual build's large indexes with HTTP compression. Thousands of
+// fresh browser contexts request both files during a single release check.
+const compressedIndexes=new Map();
 const server=http.createServer((req,res)=>{
  try{
   const u=new URL(req.url,'http://localhost'),segments=decodeURIComponent(u.pathname).split('/').filter(Boolean);
@@ -82,6 +86,16 @@ const server=http.createServer((req,res)=>{
   if(relative.startsWith('..')||path.isAbsolute(relative)||!fs.statSync(file).isFile())throw Error();
   const ext=path.extname(file).slice(1).toLowerCase();
   res.setHeader('Content-Type',(mime[ext]||'application/octet-stream')+(/^(html?|js|mjs|css|json)$/.test(ext)?'; charset=utf-8':''));
+  if(relative==='events.json'||relative==='research.json'){
+   res.setHeader('Vary','Accept-Encoding');
+   if((req.headers['accept-encoding']||'').split(',').some(token=>token.trim()==='gzip')){
+    if(!compressedIndexes.has(relative)){
+     compressedIndexes.set(relative,gzipSync(fs.readFileSync(file),{level:1}));
+    }
+    res.setHeader('Content-Encoding','gzip');
+    return res.end(compressedIndexes.get(relative));
+   }
+  }
   fs.createReadStream(file).on('error',()=>res.destroy()).pipe(res);
  }catch{res.writeHead(404);res.end()}
 });
@@ -146,9 +160,10 @@ async function test(){
     await page.keyboard.press('Tab');
     rec.focus=await page.evaluate(()=>{const el=document.activeElement;return el&&el!==document.body?el.tagName:null});
     if(!rec.focus&&await page.locator('a[href]:visible, button:visible:enabled, input:visible:enabled, select:visible:enabled, summary:visible').count())throw Error('First Tab did not reach an interactive element');
-    for(const probe of (setup.probes||[]).filter(p=>javaScriptEnabled&&p.file===file&&(!p.width||p.width===width))){
+    for(const probe of (setup.probes||[]).filter(p=>javaScriptEnabled&&p.file===file&&(!p.width||p.width===width)&&(!p.hashPrefix||hash?.startsWith(p.hashPrefix)))){
      const control=page.locator(probe.selector).first();
      await control.focus();
+     if(probe.selectValue)await control.selectOption({value:probe.selectValue});
      if(probe.text)await page.keyboard.type(probe.text);
      if(probe.key)await page.keyboard.press(probe.key);
      await page.waitForTimeout(350);
@@ -166,6 +181,7 @@ async function test(){
   // these expensive states together can prevent a ready page from rendering
   // before the unchanged 12-second readiness deadline. Keep all cases and
   // probes, but limit this workload separately from ordinary record pages.
+  const directoryWorkers=Math.min(workerCount,process.platform==='win32'?2:4);
   const isInteractiveDirectory=test=>Boolean(setup.ready&&test.javaScriptEnabled&&test.file==='index.html');
   const ordinaryCases=matrix.filter(test=>!isInteractiveDirectory(test));
   const interactiveCases=matrix.filter(isInteractiveDirectory);
@@ -182,9 +198,9 @@ async function test(){
     }
    }));
   }
-  console.log('Running '+matrix.length+' accessibility browser cases with '+workerCount+' workers ('+Math.min(workerCount,4)+' for interactive directories).');
+  console.log('Running '+matrix.length+' accessibility browser cases with '+workerCount+' workers ('+directoryWorkers+' for interactive directories).');
   await runCases(ordinaryCases,workerCount);
-  await runCases(interactiveCases,Math.min(workerCount,4));
+  await runCases(interactiveCases,directoryWorkers);
   if(completed!==matrix.length||report.checks.length!==matrix.length)throw Error('Accessibility browser matrix did not complete');
   console.log('Completed '+matrix.length+' accessibility browser cases.');
   if(setup.staticArchive){

@@ -128,6 +128,15 @@ const reviewedRecords = [
   records.get('postnav-1952-07-31-chinese-fighters-attack-a-vp-731-mariner'),
   records.get('postnav-1952-08-27-sarsi-sunk-by-a-mine'),
   records.get('nav91-1993-01-17-navy-tomahawk-strike-on-the-zaafaraniyah-facility'),
+  records.get('r4-1775-boston-light-july20'),
+  records.get('r4-1775-boston-light-july31'),
+  records.get('nj-acquackanonk-1776-11-21'),
+  records.get('inventory-sc-hanging-rock-2-1780-08-06'),
+  records.get('washington-resigns-commission'),
+  records.get('ww2-jan01-07-herring-nagoya-maru-1944-01-01'),
+  records.get('saidor-army-landing-1944'),
+  records.get('ww2-jan01-07-pt145-1944-01-04'),
+  records.get('ww2-jan01-07-piva-cape-st-george-1944-01-07'),
 ];
 assert(reviewedRecords.every(event => event && event.summary && event.sources.length));
 assert.match(reviewedRecords[0].summary, /Four Oregon Army National Guard helicopters/);
@@ -617,13 +626,15 @@ async function verifyMobileCard(browser, base) {
   page.setDefaultTimeout(12000);
   try {
     await page.route('**/*', route => route.request().url().startsWith(base) ? route.continue() : route.abort());
-    for (const year of [1775, 2026]) {
+    for (const year of [1775, 1777, 1781, 1783, 1944, 2026]) {
       await page.goto(base + '#year=' + year, { waitUntil: 'load' });
       const card = page.locator('#record-list article.record').first();
       const link = card.locator('a[data-entry]');
       await link.waitFor();
       const event = records.get(await link.getAttribute('data-entry'));
       assert(event && event.summary);
+      assert.equal(await card.locator('.record-summary').textContent(), event.summary);
+      assert(await card.locator('.record-summary').isVisible());
       for (const part of ['.record-title', '.record-summary', '.record-arrow']) {
         const target = card.locator(part);
         await target.scrollIntoViewIfNeeded();

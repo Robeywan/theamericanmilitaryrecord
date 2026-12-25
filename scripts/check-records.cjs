@@ -20,6 +20,22 @@ const allYears = new Map();
 const recordLinks = new Map();
 const outputFiles = new Set(fs.readdirSync(site));
 
+// The same description feeds the interactive directory, static index and citation page.
+// Detect boilerplate across collections, even when the opening sentence varies.
+const revolutionaryEndings = new Map();
+for (const event of sourceRecords) {
+  const year = Number(event.startDate.slice(0, 4));
+  if (year < 1775 || year > 1783) continue;
+  const sentences = event.summary.trim()
+    .replace(/\b(St|Gen|Maj|Col|Capt|Lt|Mr|Mrs|Dr|Ft|Jr|Sr|[A-Z])\. /gu, '$1 ')
+    .split(/(?<=[.!?])\s+(?=[A-Z0-9“‘])/u);
+  assert(sentences.length > 1, `Missing context for ${event.id}`);
+  const ending = sentences.at(-1).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  assert(!revolutionaryEndings.has(ending),
+    `Repeated closing sentence on ${event.id} and ${revolutionaryEndings.get(ending)}`);
+  revolutionaryEndings.set(ending, event.id);
+}
+
 for (const name of ['.wcag', '.github', 'scripts', '.git', 'AGENTS.md', '.env', 'README.md']) {
   assert(!outputFiles.has(name), `Internal file in publish output: ${name}`);
 }
@@ -135,6 +151,11 @@ assert(fs.statSync(path.join(site, 'assets', 'plugin', 'codex-review.webm')).siz
 
 for (const route of publicRoutes) {
   recordLinks.set(route, checkPage(route, events.get(route)));
+}
+for (const [route, event] of events) {
+  if (!event.parentId) continue;
+  const parent = recordPath(event.parentId);
+  assert(recordLinks.get(parent)?.includes(route), `Missing related record ${route} on ${parent}`);
 }
 for (let year = firstYear; year <= lastYear; year++) {
   const expected = allYears.get(year) ?? new Set();

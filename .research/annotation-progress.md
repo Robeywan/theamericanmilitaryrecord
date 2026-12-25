@@ -1,5 +1,13 @@
 # Record annotation progress
 
+## December 24, 2026
+
+The Revolutionary War review gives 1,415 records from 1775–1783 individual descriptions with distinct closing sentences. The 729 New Jersey catalogue entries and 508 Carolina listings retain their research qualifications. Narrative sources and selected contemporary accounts supplement the remaining actions. Dates, identifiers and prior citations are preserved. The release check compares the summaries on record and year pages and detects repeated endings across the period.
+
+The January 1–7, 1944 review adds 173 records, including 12 development milestones, and expands the existing entries for Saidor, Target Hill, Suicide Creek, San Vittore, Monte Porchia and Monte Majo. Conflicting accounts of the dates of specific actions and aircrew claims remain qualified. Continue with January 8–14, including the flights through Piva, the advance beyond the Dallman River and the last Tarung position.
+
+## Earlier reviews
+
 The 1775–1900 pass covers 4,764 existing records beginning in 1775–1899 and the previously reviewed 1900 records. It revises 4,692 descriptions and retains 72 already multi-sentence descriptions. It preserves every record identifier, date, previous source, and research status; no events were added or removed. The Harlem Heights, White Plains, and Fort Washington records now have public references where none were attached before.
 
 The descriptions distinguish non-federal expeditions, attacks on civilians, the removal of Indigenous communities, naval seizures, and provisional catalogue entries. The 77 Heitman Philippine entries identify their OCR origin and unresolved details. Many catalogue listings retain uncertain dates, locations, participants, and outcomes; 812 otherwise brief records point readers to their existing references for further research. Campaign overviews supply background, not independent verification of every event. The cited material and the original research notes remain the starting points for deeper source review.
