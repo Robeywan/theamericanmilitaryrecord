@@ -114,7 +114,8 @@ async function test(){
  await new Promise((resolve,reject)=>server.on('error',reject).listen(0,'127.0.0.1',resolve));
  const base='http://127.0.0.1:'+server.address().port+'/';
  const edge=path.join(process.env['ProgramFiles(x86)']||'','Microsoft','Edge','Application','msedge.exe');
- const browser=await chromium.launch({executablePath:process.env.WCAG_BROWSER||(process.platform==='win32'&&fs.existsSync(edge)?edge:undefined)});
+ const launch=()=>chromium.launch({executablePath:process.env.WCAG_BROWSER||(process.platform==='win32'&&fs.existsSync(edge)?edge:undefined)});
+ let browser=await launch();
  report.browser=browser.version();
  try{
   const cases=[...pages].map(file=>({file,javaScriptEnabled:true}));
@@ -167,12 +168,18 @@ async function test(){
      if(probe.text)await page.keyboard.type(probe.text);
      if(probe.key)await page.keyboard.press(probe.key);
      await page.waitForTimeout(350);
-     if(probe.expect)await page.locator(probe.expect).first().waitFor({state:'visible',timeout:4000});
+     // Directory controls update synchronously. Require the expected element
+     // on the first visibility check after settling, without polling for it.
+     if(probe.expect){
+      const visible=await withinTime(page.locator(probe.expect).first().isVisible(),probe.name+' visibility query timed out');
+      if(!visible)throw Error(probe.name+' did not show '+probe.expect);
+     }
+     if(probe.text&&await control.inputValue()!==probe.text)throw Error(probe.name+' input did not match');
      await scan(probe.name);
      if(probe.dismiss)await page.keyboard.press(probe.dismiss);
     }
     if(rec.runtime)throw Error('Uncaught page error. Check required services and scripts.');
-   }catch(e){report.errors.push([file,width,javaScriptEnabled,e.message.split('\n')[0].slice(0,300)])}
+   }catch(e){report.errors.push([file+(hash||''),width,javaScriptEnabled,e.message.split('\n')[0].slice(0,300)])}
    finally{await page.close()}
   }
   const workerCount=Number(process.env.WCAG_WORKERS||3);
@@ -200,6 +207,12 @@ async function test(){
   }
   console.log('Running '+matrix.length+' accessibility browser cases with '+workerCount+' workers ('+directoryWorkers+' for interactive directories).');
   await runCases(ordinaryCases,workerCount);
+  // Keep the directory journeys independent of the preceding record scans.
+  if(ordinaryCases.length&&interactiveCases.length){
+   await browser.close();
+   browser=await launch();
+   if(browser.version()!==report.browser)throw Error('Browser version changed during the release check');
+  }
   await runCases(interactiveCases,directoryWorkers);
   if(completed!==matrix.length||report.checks.length!==matrix.length)throw Error('Accessibility browser matrix did not complete');
   console.log('Completed '+matrix.length+' accessibility browser cases.');

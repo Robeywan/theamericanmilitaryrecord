@@ -274,7 +274,11 @@ function build(requested) {
     fs.writeFileSync(save, content, { flag: 'wx' });
     urls.push(route);
   }
-  const homepage = read('index.html');
+  const milestones = events.filter(event => event.category === 'development').length;
+  const homepage = read('index.html')
+    .replace('id="total-entries">—', `id="total-entries">${events.length}`)
+    .replace('id="total-milestones">—', `id="total-milestones">${milestones}`)
+    .replace('id="collection-milestone-count">—', `id="collection-milestone-count">${milestones}`);
   const re = /<link rel="canonical" href="https:\/\/[^"<>]+\/">/;
   assert(re.test(homepage), 'Homepage canonical element is missing');
   fs.writeFileSync(path.join(output, 'index.html'), homepage.replace(re, `<link rel="canonical" href="${site.origin}/">`), { flag: 'wx' });

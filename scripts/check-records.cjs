@@ -72,6 +72,12 @@ function checkPage(route, event) {
   assert.equal(within(doc, node => node.tagName === 'main').length, 1, `Landmark in ${route}`);
   const headings = within(doc, node => node.tagName === 'h1');
   assert.equal(headings.length, 1, `Primary heading in ${route}`);
+  if (route === '/') {
+    const milestones = sourceRecords.filter(event => event.category === 'development').length;
+    for (const [id, count] of [['total-entries', sourceRecords.length], ['total-milestones', milestones], ['collection-milestone-count', milestones]]) {
+      assert.deepEqual(within(doc, node => attr(node, 'id') === id).map(text), [String(count)], `Homepage count for ${id}`);
+    }
+  }
   for (const link of links) {
     assert(text(link).trim() || attr(link, 'aria-label'), `Unnamed link at ${route}`);
   }
