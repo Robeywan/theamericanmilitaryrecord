@@ -343,6 +343,7 @@ async function verifyArchiveJourney(browser, base, width, touch) {
 }
 
 async function verifyRenderedContrast(page, locator, label) {
+  await page.evaluate(() => document.fonts.ready.then(() => true));
   await locator.scrollIntoViewIfNeeded();
   const color = await locator.evaluate(node => getComputedStyle(node).color);
   const match = color.match(/^rgb\(\s*(\d+),\s*(\d+),\s*(\d+)\s*\)$/);
@@ -351,31 +352,46 @@ async function verifyRenderedContrast(page, locator, label) {
   let overlay;
   try {
     const foreground = await locator.screenshot({ animations: 'disabled' });
-    overlay = await page.addStyleTag({ content: '[data-contrast-review], [data-contrast-review] * { color: transparent !important; -webkit-text-fill-color: transparent !important; text-shadow: none !important; caret-color: transparent !important; }' });
-    const background = await locator.screenshot({ animations: 'disabled' });
-    const result = await page.evaluate(async ({ foreground, background, ink }) => {
+    overlay = await page.addStyleTag({ content: '[data-contrast-review], [data-contrast-review] * { -webkit-text-fill-color: var(--review-fill) !important; text-shadow: none !important; caret-color: transparent !important; }' });
+    async function sample(fill) {
+      await overlay.evaluate((el, value) => el.sheet.cssRules[0].style.setProperty('--review-fill', value), fill);
+      return (await locator.screenshot({ animations: 'disabled' })).toString('base64');
+    }
+    const background = await sample('transparent');
+    const black = await sample('black');
+    const white = await sample('white');
+    const result = await page.evaluate(async ({ foreground, background, black, white, ink }) => {
       async function pixels(value) {
         const image = new Image(); image.src = 'data:image/png;base64,' + value; await image.decode();
         const canvas = document.createElement('canvas'); canvas.width = image.naturalWidth; canvas.height = image.naturalHeight;
         const context = canvas.getContext('2d', { willReadFrequently: true }); context.drawImage(image, 0, 0);
         return { width: canvas.width, height: canvas.height, data: context.getImageData(0, 0, canvas.width, canvas.height).data };
       }
-      const a = await pixels(foreground), b = await pixels(background);
-      if (a.width !== b.width || a.height !== b.height) throw Error('Contrast screenshot dimensions changed');
+      const [a, b, dark, light] = await Promise.all([foreground, background, black, white].map(pixels));
+      if ([b, dark, light].some(image => image.width !== a.width || image.height !== a.height)) throw Error('Contrast screenshot dimensions changed');
       const linear = value => { value /= 255; return value <= .04045 ? value / 12.92 : ((value + .055) / 1.055) ** 2.4; };
       const luminance = value => .2126 * linear(value[0]) + .7152 * linear(value[1]) + .0722 * linear(value[2]);
       const inkLuminance = luminance(ink); let minimum = Infinity, count = 0;
       for (let i = 0; i < a.data.length; i += 4) {
-        let distance = 0, difference = 0;
-        for (let j = 0; j < 3; j++) { distance += (a.data[i+j] - ink[j]) ** 2; difference += (a.data[i+j] - b.data[i+j]) ** 2; }
-        if (distance < 25 ** 2 && difference > 35 ** 2) {
+        // Small glyphs may have no fully covered pixels. Black and white
+        // renders reveal coverage per channel at the same pixel. Recover
+        // the ink color and require the same match as for solid strokes.
+        let distance = 0, recoveredDistance = 0, difference = 0;
+        for (let j = 0; j < 3; j++) {
+          const k = i + j;
+          const coverage = (light.data[k] - dark.data[k]) / 255;
+          distance += (a.data[k] - ink[j]) ** 2;
+          difference += (a.data[k] - b.data[k]) ** 2;
+          recoveredDistance += coverage >= 0.4 ? ((a.data[k] - dark.data[k]) / coverage - ink[j]) ** 2 : Infinity;
+        }
+        if (Math.min(distance, recoveredDistance) < 25 ** 2 && difference > 35 ** 2) {
           const backgroundLuminance = luminance([b.data[i], b.data[i+1], b.data[i+2]]);
           minimum = Math.min(minimum, (Math.max(inkLuminance, backgroundLuminance) + .05) / (Math.min(inkLuminance, backgroundLuminance) + .05));
           count++;
         }
       }
       return { minimum, count };
-    }, { foreground: foreground.toString('base64'), background: background.toString('base64'), ink: match.slice(1).map(Number) });
+    }, { foreground: foreground.toString('base64'), background, black, white, ink: match.slice(1).map(Number) });
     assert(result.count >= 3, label + ' contrast could not be measured from rendered text');
     assert(result.minimum >= 4.5, label + ' needs 4.5:1 contrast; measured ' + result.minimum.toFixed(2) + ':1');
   } finally {
@@ -393,6 +409,11 @@ async function verifyEnhancedRecord(browser, base, width, touch = false) {
   page.setDefaultNavigationTimeout(25000);
   try {
     await page.route('**/*', route => route.request().url().startsWith(base) ? route.continue() : route.abort());
+    // Check both sides of the contrast threshold with small, smoothed text.
+    await page.setContent('<body style="background:white;font:9px Arial,sans-serif"><span style="color:#505b4e">Listed for research</span><span style="color:#999">Listed for research</span></body>');
+    await verifyRenderedContrast(page, page.locator('span').first(), 'Dark reference label');
+    await assert.rejects(verifyRenderedContrast(page, page.locator('span').last(), 'Pale reference label'),
+      /Pale reference label needs 4\.5:1 contrast/);
     await page.goto(base + '#year=2026', { waitUntil: 'load' });
     const firstCard = page.locator('#record-list article.record').first();
     const firstLink = firstCard.getByRole('link', { name: first2026Record.title });
