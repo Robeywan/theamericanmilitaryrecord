@@ -1,5 +1,9 @@
 # Record annotation progress
 
+## December 26, 2026
+
+The January 8–14, 1944 review adds 208 provisional records, including 16 milestones and three actions that began on the night of January 7–8. The five expanded entries retain their permanent links and prior citations. They cover the Shortlands, Wotje, the January 11 mission over Germany, Cervaro and Hill 660. The 1944 directory now includes 676 records. Continue with January 15–21. The patrol off Pommern Bay is already indexed under January 7–8. Avoid recounting the loss of Yamabiko Maru or the defense of Hill 660.
+
 ## December 24, 2026
 
 The Revolutionary War review gives 1,415 records from 1775–1783 individual descriptions with distinct closing sentences. The 729 New Jersey catalogue entries and 508 Carolina listings retain their research qualifications. Narrative sources and selected contemporary accounts supplement the remaining actions. Dates, identifiers and prior citations are preserved. The release check compares the summaries on record and year pages and detects repeated endings across the period.

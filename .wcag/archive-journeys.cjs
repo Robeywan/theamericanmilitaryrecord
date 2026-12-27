@@ -137,6 +137,14 @@ const reviewedRecords = [
   records.get('saidor-army-landing-1944'),
   records.get('ww2-jan01-07-pt145-1944-01-04'),
   records.get('ww2-jan01-07-piva-cape-st-george-1944-01-07'),
+  records.get('wwii-cervaro-1944'),
+  records.get('ww2marine-1944-01-14-capture-and-defense-of-hill-660'),
+  records.get('ww2-jan08-14-pommern-bay-1944-01-07'),
+  records.get('ww2-jan08-14-tobera-1944-01-09'),
+  records.get('ww2-jan08-14-yms127-1944-01-10'),
+  records.get('ww2-jan08-14-shingle-final-1944-01-12'),
+  records.get('ww2-jan08-14-tarung-last-1944-01-13'),
+  records.get('ww2-jan08-14-simpson-harbor-1944-01-14'),
 ];
 assert(reviewedRecords.every(event => event && event.summary && event.sources.length));
 assert.match(reviewedRecords[0].summary, /Four Oregon Army National Guard helicopters/);

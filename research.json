@@ -1,6 +1,6 @@
 {
   "title": "The American Military Record — Source Discovery",
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-26",
   "scopeStart": 1775,
   "scopeEnd": 2026,
   "coverageStatus": "Incomplete discovery pass. Sources located do not imply that every engagement has been identified or every field verified.",
@@ -12197,7 +12197,7 @@
     {
       "year": 1944,
       "stage": "inventory-first",
-      "summary": "468 provisional records are indexed for 1944, including 12 development milestones. A review of January 1–7 added 173 records and expanded six existing accounts. The week follows the Saidor landings, the fighting on New Britain and in Italy, the advance along the Huon coast, and air and naval operations across several theaters.",
+      "summary": "676 provisional records are indexed for 1944, including 28 development milestones. The January review now covers the first two weeks, from the landings at Saidor to the fighting at Hill 660 and Cervaro. The second week adds 208 records and expands five existing accounts, including the raid on German aircraft works and the capture of Cervaro.",
       "sources": [
         {
           "title": "National Park Service — Martial law in Hawaii",
@@ -12253,15 +12253,15 @@
           "publisher": "U.S. Army Center of Military History",
           "kind": "engagement",
           "note": "Daily sequence of land operations, commands, reliefs and plans across theaters.",
-          "checkedOn": "2026-12-24"
+          "checkedOn": "2026-12-26"
         },
         {
           "title": "Robert J. Cressman, The Official Chronology of the U.S. Navy in World War II, January 1944",
           "url": "https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1944.html",
           "publisher": "Naval History and Heritage Command",
           "kind": "engagement",
-          "note": "Convoy attacks, blockade runners, air operations, ship losses and rescues in the first week of January.",
-          "checkedOn": "2026-12-24"
+          "note": "Convoy attacks, blockade runners, air operations, ship losses and rescues in the first two weeks of January.",
+          "checkedOn": "2026-12-26"
         },
         {
           "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, January 1944, PDF page 278",
@@ -12284,16 +12284,16 @@
           "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-7.html",
           "publisher": "U.S. Marine Corps",
           "kind": "engagement",
-          "note": "Target Hill, the crossing of Suicide Creek and the approach to Aogiri Ridge.",
-          "checkedOn": "2026-12-24"
+          "note": "The crossing of Suicide Creek, Aogiri Ridge and the capture and defense of Hill 660.",
+          "checkedOn": "2026-12-26"
         },
         {
           "title": "U.S. Marine Corps, Isolation of Rabaul, the South Pacific air offensive",
           "url": "https://www.ibiblio.org/hyperwar/USMC/II/USMC-II-V-3.html",
           "publisher": "U.S. Marine Corps",
           "kind": "engagement",
-          "note": "The opening January attempts to reach Rabaul from the Solomons.",
-          "checkedOn": "2026-12-24"
+          "note": "Flights through Piva Uncle to Tobera and the diversion from Lakunai to ships in Simpson Harbor.",
+          "checkedOn": "2026-12-26"
         },
         {
           "title": "David Dexter, The New Guinea Offensives, On to Sio, PDF page 17",
@@ -12308,8 +12308,8 @@
           "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Command/USA-CBI-Command-4.html",
           "publisher": "U.S. Army Center of Military History",
           "kind": "engagement",
-          "note": "The fighting near Yupbang Ga and the attempts on the remaining Tarung strongpoint.",
-          "checkedOn": "2026-12-24"
+          "note": "The fighting near Yupbang Ga, the last Tarung strongpoint and the advance toward Taihpa Ga.",
+          "checkedOn": "2026-12-26"
         },
         {
           "title": "Martin Blumenson, U.S. Army, Salerno to Cassino, The Preliminaries for Anzio, pp. 305–310",
@@ -12318,13 +12318,69 @@
           "kind": "engagement",
           "note": "The 34th Division, Task Force Allen and the First Special Service Force on the Winter Line.",
           "checkedOn": "2026-12-24"
+        },
+        {
+          "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, January 1944, PDF page 282",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=282",
+          "publisher": "Office of Air Force History",
+          "kind": "engagement",
+          "note": "PDF pages 282–287 cover the air war from January 8 through 14. Daily figures sometimes distinguish aircraft sent from those reaching the target.",
+          "checkedOn": "2026-12-26"
+        },
+        {
+          "title": "David Dexter, The New Guinea Offensives, On to Sio, PDF page 20",
+          "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070062/document/5519391.PDF#page=20",
+          "publisher": "Australian War Memorial",
+          "kind": "engagement",
+          "note": "PDF pages 20–23 trace the 2/17th Battalion from the Dallman to Nambariwa and describe PT boat patrols.",
+          "checkedOn": "2026-12-26"
+        },
+        {
+          "title": "Robert J. Bulkley, Jr., U.S. Navy, At Close Quarters, part IV, section 20, New Guinea patrols, pp. 220–221",
+          "url": "https://www.ibiblio.org/hyperwar/USN/CloseQuarters/PT-4.html",
+          "publisher": "U.S. Navy",
+          "kind": "engagement",
+          "note": "Patrol reports and the New Guinea coastal campaign, including the disputed sequence of the Pommern Bay and Nambariwa patrols.",
+          "checkedOn": "2026-12-26"
+        },
+        {
+          "title": "Martin Blumenson, U.S. Army, Salerno to Cassino, chapter 18, the approaches to the Liri Valley",
+          "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Salerno/USA-MTO-Salerno-18.html",
+          "publisher": "U.S. Army Center of Military History",
+          "kind": "engagement",
+          "note": "The defense of Cervaro and II Corps operations on the approaches to the Rapido.",
+          "checkedOn": "2026-12-26"
+        },
+        {
+          "title": "Martin Blumenson, U.S. Army, Salerno to Cassino, chapter 20, the orders for the Anzio operation",
+          "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Salerno/USA-MTO-Salerno-20.html",
+          "publisher": "U.S. Army Center of Military History",
+          "kind": "engagement",
+          "note": "The January 12 orders for Operation Shingle and the priorities given to VI Corps.",
+          "checkedOn": "2026-12-26"
+        },
+        {
+          "title": "U.S. Pacific Fleet, January 1944 communiqués, CINCPAC releases 223–227, west longitude dates",
+          "url": "https://www.ibiblio.org/pha/comms/1944-01.html",
+          "publisher": "U.S. Pacific Fleet",
+          "kind": "engagement",
+          "note": "Wartime accounts of raids in the Marshalls and Gilberts. Some dates follow the west longitude calendar and early loss claims differ from later histories.",
+          "checkedOn": "2026-12-26"
+        },
+        {
+          "title": "Naval History and Heritage Command, Dictionary of American Naval Fighting Ships, Ute (AT-76), Tanaga salvage",
+          "url": "https://www.history.navy.mil/research/histories/ship-histories/danfs/u/ute.html",
+          "publisher": "Naval History and Heritage Command",
+          "kind": "engagement",
+          "note": "The tug’s service history documents the salvage of YMS-127 after its grounding at Tanaga.",
+          "checkedOn": "2026-12-26"
         }
       ],
       "gaps": [
         "Continue finding small, unnamed, local, privateer and Indigenous actions beyond the current discovery sources.",
         "Reconcile aliases, component actions and contradictory dates before treating the records as distinct verified engagements.",
         "Seek participant-specific accounts, primary correspondence and unit or vessel logs; full verification is pending.",
-        "Compare ship and patrol reports for the loss of PT-145 and check aircrew claims against loss records. Extend the daily review beyond January 7. Campaigns and individual engagements overlap."
+        "Compare ship and patrol reports for the loss of PT-145 and check aircrew claims against loss records. Continue the daily review with January 15. Compare conflicting dates for patrols and ship losses, including the tow of Yamabiko Maru. Campaigns and individual engagements overlap."
       ]
     },
     {
@@ -54898,12 +54954,12 @@
     }
   ],
   "inventoryPass": {
-    "asOf": "2026-12-24",
+    "asOf": "2026-12-26",
     "scopeStart": 1775,
     "scopeEnd": 2026,
     "stage": "inventory-first",
     "policy": "List identifiable individual actions before detailed research. Published lists are discovery provenance, not independent verification. Preserve unknown dates, captures without confirmed fighting, campaigns versus component actions, and unresolved aliases.",
-    "newRecords": 18720,
+    "newRecords": 18928,
     "reviewedDateCorrections": [
       {
         "id": "burning-of-uss-philadelphia",
@@ -60503,6 +60559,63 @@
         ],
         "sourceUrl": "https://history.army.mil/portals/143/Images/Publications/catalog/6-3.pdf#page=324",
         "note": "Expanded the account of Capture and defense of Monte Majo with the cited campaign evidence. Original dates and identifier retained."
+      },
+      {
+        "id": "ww2nav-1944-01-08-bombardment-of-faisi-poporang-and-the-shortlands",
+        "asOf": "2026-12-26",
+        "fields": [
+          "summary",
+          "sources",
+          "aliases"
+        ],
+        "sourceUrl": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+        "note": "Expanded the account of Bombardment of Faisi, Poporang and the Shortlands with the cited evidence. Original dates and identifier retained."
+      },
+      {
+        "id": "ww2nav-1944-01-08-navy-aerial-mining-and-strafing-at-wotje",
+        "asOf": "2026-12-26",
+        "fields": [
+          "summary",
+          "sources",
+          "aliases",
+          "researchNotes"
+        ],
+        "sourceUrl": "https://wartimearchive.com/document/compatron-72-aircraft-action-report-mine-laying-in-wotje-atoll-1944",
+        "note": "Expanded the account of Navy aerial mining and strafing at Wotje with the cited evidence. Original dates and identifier retained."
+      },
+      {
+        "id": "wwii-aaf-oschersleben-halberstadt-brunswick-bombing-mission-1944-01-11",
+        "asOf": "2026-12-26",
+        "fields": [
+          "summary",
+          "sources",
+          "aliases",
+          "researchNotes"
+        ],
+        "sourceUrl": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+        "note": "Expanded the account of Oschersleben-Halberstadt-Brunswick bombing mission with the cited evidence. Original dates and identifier retained."
+      },
+      {
+        "id": "wwii-cervaro-1944",
+        "asOf": "2026-12-26",
+        "fields": [
+          "summary",
+          "sources",
+          "aliases"
+        ],
+        "sourceUrl": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=73",
+        "note": "Expanded the account of Capture of Cervaro with the cited evidence. Original dates and identifier retained."
+      },
+      {
+        "id": "ww2marine-1944-01-14-capture-and-defense-of-hill-660",
+        "asOf": "2026-12-26",
+        "fields": [
+          "summary",
+          "sources",
+          "researchNotes"
+        ],
+        "sourceUrl": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-NBrit/USMC-M-NBrit-7.html",
+        "note": "Expanded the account of Capture and defense of Hill 660 with the cited evidence. Original dates and identifier retained."
       }
     ],
     "inventorySources": [
@@ -96397,6 +96510,196 @@
         "title": "David Dexter, The New Guinea Offensives, On to Sio, PDF page 20",
         "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070062/document/5519391.PDF#page=20",
         "access": "Consulted for the January 1–7, 1944 review. See individual records for qualifications."
+      },
+      {
+        "title": "U.S. Navy, Patrol Squadron 72, Wotje aircraft action report, January 8–9, 1944, The Wartime Archive",
+        "url": "https://wartimearchive.com/document/compatron-72-aircraft-action-report-mine-laying-in-wotje-atoll-1944",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "Congressional Medal of Honor Society, James Howell Howard, award citation for January 11, 1944",
+        "url": "https://www.cmohs.org/recipients/james-h-howard",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "U.S. Fifth Army, Fifth Army History, Part III, The Winter Line, scan page 73",
+        "url": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=73",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "Martin Blumenson, U.S. Army, Salerno to Cassino, chapter 18, the approaches to the Liri Valley",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Salerno/USA-MTO-Salerno-18.html",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, January 1944, PDF page 284",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=284",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "U.S. Seventh Fleet, PT-134 and PT-146 action report, night of January 7–8, 1944, The Wartime Archive",
+        "url": "https://wartimearchive.com/document/mtb-rons-7th-fleet-action-report-pt-134-and-pt-146-night-1944",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, On to Sio, PDF page 21",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070062/document/5519391.PDF#page=21",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "U.S. Navy, Motor Torpedo Boat Squadron 18, PT-324 and PT-363 action reports, night of January 7–8, 1944, The Wartime Archive",
+        "url": "https://wartimearchive.com/document/mtb-ron-18-action-reports-pts-324-and-363-night-1944",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "Bureau of Naval Personnel Information Bulletin, August 1944, Frank Cecil Walker’s Navy Cross citation, Hall of Valor",
+        "url": "https://valor.militarytimes.com/recipient/recipient-21047/",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "U.S. Fifth Army, Fifth Army History, Part III, The Winter Line, scan page 72",
+        "url": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=72",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "USAAF Combat Operations, January 1944, expanded daily chronology credited to Carter, Mueller and Jack McKillop, Aircrew Remembered",
+        "url": "https://aircrewremembered.com/USAAFCombatOperations/Jan.44.html",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, January 1944, PDF page 283",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=283",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "History of Allied Force Headquarters, part III, section 1, transfer of command, PDF page 32",
+        "url": "https://www.ibiblio.org/hyperwar/NHC/NewPDFs/UN/UN%20Hist%20Allied%20Force%20HQ%20Pt%203%20Sect%201%201943-12%20to%201944-07.pdf#page=32",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "U.S. Pacific Fleet, January 1944 communiqués, CINCPAC releases 223–227, west longitude dates",
+        "url": "https://www.ibiblio.org/pha/comms/1944-01.html",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "U.S. Navy, Motor Torpedo Boat Squadron 21, PT-320 and PT-323 action reports, January 8–9, 1944, The Wartime Archive",
+        "url": "https://wartimearchive.com/document/mtb-ron-21-reports-of-act-by-pts-320-and-323-night-1944",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "Naval History and Heritage Command, Naval Aviation in World War II, January 1944, South Atlantic rescues",
+        "url": "https://www.history.navy.mil/research/histories/naval-aviation-history/involvement-by-conflict/world-war-ii/naval-aviation-in-wwii.html#page=54",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "U.S. Fifth Army, Fifth Army History, Part III, The Winter Line, scan page 74",
+        "url": "https://88thinfantrydivisionarchive.com/5th-army/5th-army-history-9part/5th-army-history-part-3-thewinterline-147pgs.pdf#page=74",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "Guðmundur Helgason, U-81, loss at Pola, uboat.net",
+        "url": "https://www.uboat.net/boats/u81.html",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, January 1944, PDF page 285",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=285",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "Sofia News Agency, eightieth anniversary account of the January 1944 raids on Sofia",
+        "url": "https://www.novinite.com/articles/223467/80%2BYears%2BAgo%3A%2BUS-UK%2BForces%2BUnleashed%2BDestruction%2Bon%2BSofia%2Bin%2BWWII",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "Naval History and Heritage Command, Dictionary of American Naval Fighting Ships, Ute (AT-76), Tanaga salvage",
+        "url": "https://www.history.navy.mil/research/histories/ship-histories/danfs/u/ute.html",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "NavSource Naval History, motor minesweeper YMS-127, Tanaga and Adak",
+        "url": "https://www.navsource.net/archives/11/19127.htm",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "Naval History and Heritage Command, Dictionary of American Naval Fighting Ships, Seawolf I (SS-197)",
+        "url": "https://www.history.navy.mil/content/history/nhhc/research/histories/ship-histories/danfs/s/seawolf-i.html",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "Combined Fleet, Japanese repair ship Yamabiko Maru, movement chronology for January 10–14, 1944",
+        "url": "https://www.combinedfleet.com/Yamabiko_t.htm",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "Georgios Loutsidis and colleagues, Athens Criminology Museum, the 1944 bombardment of Piraeus Harbour, PDF page 187",
+        "url": "https://en.uoa.gr/fileadmin/user_upload/PDF-files/anakoinwseis/ekdoseis/2205_universeum-teliko-screen.pdf#page=187",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, January 1944, PDF page 286",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=286",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "U.S. Army, Anzio Beachhead, plans and preparations for the landing",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-A-Anzio/USA-A-Anzio-1.html",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, On to Sio, PDF page 22",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070062/document/5519391.PDF#page=22",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "Martin Blumenson, U.S. Army, Salerno to Cassino, chapter 20, the orders for the Anzio operation",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Salerno/USA-MTO-Salerno-20.html",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "Naval History and Heritage Command, Naval Aviation in World War II, Port Lyautey and the Gibraltar patrols",
+        "url": "https://www.history.navy.mil/research/histories/naval-aviation-history/involvement-by-conflict/world-war-ii/naval-aviation-in-wwii.html#page=55",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "Naval History and Heritage Command, Dictionary of American Naval Fighting Ships, Albacore II (SS-218)",
+        "url": "https://www.history.navy.mil/content/history/nhhc/research/histories/ship-histories/danfs/a/albacore-ss-218-ii.html",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "The Army Air Forces in World War II, volume IV, chapter 17, Admiral Nimitz’s Central Pacific plans",
+        "url": "https://www.ibiblio.org/hyperwar/AAF/IV/AAF-IV-17.html",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "Philip A. Crowl and Edmund G. Love, U.S. Army, Seizure of the Gilberts and Marshalls, chapter 21, campaign plans",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Gilberts/USA-P-Gilberts-21.html",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "David Dexter, The New Guinea Offensives, On to Sio, PDF page 23",
+        "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070062/document/5519391.PDF#page=23",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "Naval History and Heritage Command, Swordfish (SS-193), tenth war patrol",
+        "url": "https://www.history.navy.mil/browse-by-topic/ships/submarines/swordfish-ss-193.html",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "Kit C. Carter and Robert Mueller, Combat Chronology 1941–1945, Army Air Forces, January 1944, PDF page 287",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48331/pdf/GOVPUB-D301-PURL-LPS48331.pdf#page=287",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "The Army Air Forces in World War II, volume VII, chapter 10, aviation engineers at Cape Gloucester",
+        "url": "https://www.ibiblio.org/hyperwar/AAF/VII/AAF-VII-10.html",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "Romanus and Sunderland, U.S. Army, Stilwell’s Command Problems, chapter 8, Roosevelt’s message on the Burma Road",
+        "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Command/USA-CBI-Command-8.html",
+        "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
       }
     ],
     "coverageNotes": [
@@ -97084,7 +97387,8 @@
       "Review of January 1 through December 12, 2026. Added 106 entries and updated 11 existing records. Separate entries document reported actions, exercises, rescues and changes in military organization. The review preserves disputed accounts and distinguishes initial rescue reports from later outcomes.",
       "The December 27–31 review added 155 sourced records for 1943 and revised 8 existing entries. The review includes the Battle of the Bay of Biscay, the first Ledo Road convoy to Shingbwiyang, Piva Uncle, the Tarung River fighting and the Cape Gloucester airfields.",
       "New card descriptions for 1,415 records dated 1775–1783 draw on the cited accounts. The catalogue dates and identifications remain provisional. Some New Jersey entries use a report date or the end of an action, and some Carolina listings may refer to the same encounter.",
-      "January 1–7, 1944 added 173 entries and expanded six records in place. Aircraft claims, unconfirmed losses and differences between official chronologies are identified where relevant."
+      "January 1–7, 1944 added 173 entries and expanded six records in place. Aircraft claims, unconfirmed losses and differences between official chronologies are identified where relevant.",
+      "The January 8–14, 1944 review added 208 records, including three actions that began on the night of January 7–8, and expanded five records in place. Conflicting accounts of dates, rescues and ship losses remain identified in the entries."
     ],
     "resolvedLeads": 26,
     "addenda": [
@@ -109483,6 +109787,238 @@
           "1944": 468
         },
         "coverageStatus": "Focused review of January 1–7, 1944. Other actions, dates and participants remain to be researched."
+      },
+      {
+        "id": "ww2-jan08-14-20261226",
+        "asOf": "2026-12-26",
+        "years": [
+          1944
+        ],
+        "newRecords": 208,
+        "newRecordIds": [
+          "ww2-jan08-14-beauforts-1944-01-07",
+          "ww2-jan08-14-nambariwa-rafts-1944-01-07",
+          "ww2-jan08-14-pommern-bay-1944-01-07",
+          "ww2-jan08-14-dallman-junction-1944-01-08",
+          "ww2-jan08-14-frosinone-1944-01-08",
+          "ww2-jan08-14-tarquinia-1944-01-08",
+          "ww2-jan08-14-cedro-1944-01-08",
+          "ww2-jan08-14-leaflets-belgium-1944-01-08",
+          "ww2-jan08-14-kendari-1944-01-08",
+          "ww2-jan08-14-uligan-1944-01-08",
+          "ww2-jan08-14-hopin-1944-01-08",
+          "ww2-jan08-14-sag-sag-1944-01-08",
+          "ww2-jan08-14-reggio-1944-01-08",
+          "ww2-jan08-14-wilson-devers-1944-01-08",
+          "ww2-jan08-14-aogiri-1944-01-08",
+          "ww2-jan08-14-mostar-1944-01-08",
+          "ww2-jan08-14-tuscany-yards-1944-01-08",
+          "ww2-jan08-14-jaluit-mitchells-1944-01-08",
+          "ww2-jan08-14-metkovic-1944-01-08",
+          "ww2-jan08-14-arawe-bombers-1944-01-08",
+          "ww2-jan08-14-mindiri-maragum-1944-01-08",
+          "ww2-jan08-14-marshalls-liberators-1944-01-08",
+          "ww2-jan08-14-hill1109-1944-01-08",
+          "ww2-jan08-14-solomons-1944-01-08",
+          "ww2-jan08-14-liberator-groups-1944-01-08",
+          "ww2-jan08-14-yangkai-1944-01-08",
+          "ww2-jan08-14-marblehead-1944-01-08",
+          "ww2-jan08-14-winslow-1944-01-08",
+          "ww2-jan08-14-cbi-plans-1944-01-08",
+          "ww2-jan08-14-trocchio-air-1944-01-08",
+          "ww2-jan08-14-torokina-ditching-1944-01-09",
+          "ww2-jan08-14-pola-1944-01-09",
+          "ww2-jan08-14-loilaw-return-1944-01-09",
+          "ww2-jan08-14-wotje-night-1944-01-09",
+          "ww2-jan08-14-ancona-1944-01-09",
+          "ww2-jan08-14-tanai-battery-1944-01-09",
+          "ww2-jan08-14-cervaro-cover-1944-01-09",
+          "ww2-jan08-14-puchi-1944-01-09",
+          "ww2-jan08-14-sadon-laokay-1944-01-09",
+          "ww2-jan08-14-yp281-1944-01-09",
+          "ww2-jan08-14-cervaro-orders-1944-01-09",
+          "ww2-jan08-14-estuary-mines-1944-01-09",
+          "ww2-jan08-14-walts-ridge-1944-01-09",
+          "ww2-jan08-14-buka-seaplanes-1944-01-09",
+          "ww2-jan08-14-taharai-1944-01-09",
+          "ww2-jan08-14-tobera-1944-01-09",
+          "ww2-jan08-14-kwajalein-search-1944-01-09",
+          "ww2-jan08-14-palena-1944-01-09",
+          "ww2-jan08-14-dorfer-bay-1944-01-09",
+          "ww2-jan08-14-piva-yoke-1944-01-09",
+          "ww2-jan08-14-americal-132-1944-01-09",
+          "ww2-jan08-14-french-transfer-1944-01-09",
+          "ww2-jan08-14-buri-river-1944-01-09",
+          "ww2-jan08-14-taihpa-converge-1944-01-09",
+          "ww2-jan08-14-vunakanau-1944-01-09",
+          "ww2-jan08-14-swatow-sweep-1944-01-09",
+          "ww2-jan08-14-saidor-east-1944-01-09",
+          "ww2-jan08-14-daniel-webster-1944-01-10",
+          "ww2-jan08-14-mili-fuel-1944-01-10",
+          "ww2-jan08-14-new-britain-barges-1944-01-10",
+          "ww2-jan08-14-chieti-1944-01-10",
+          "ww2-jan08-14-nanyaseik-camp-1944-01-10",
+          "ww2-jan08-14-akyab-jetty-1944-01-10",
+          "ww2-jan08-14-cape-escort-1944-01-10",
+          "ww2-jan08-14-anking-1944-01-10",
+          "ww2-jan08-14-koepang-1944-01-10",
+          "ww2-jan08-14-leaflets-france-1944-01-10",
+          "ww2-jan08-14-walts-defense-1944-01-10",
+          "ww2-jan08-14-sofia-1944-01-10",
+          "ww2-jan08-14-saidor-reinforce-1944-01-10",
+          "ww2-jan08-14-gilbert-raids-1944-01-10",
+          "ww2-jan08-14-buka-chinatown-1944-01-10",
+          "ww2-jan08-14-skopje-1944-01-10",
+          "ww2-jan08-14-piombino-1944-01-10",
+          "ww2-jan08-14-borgen-trail-1944-01-10",
+          "ww2-jan08-14-mokpalin-1944-01-10",
+          "ww2-jan08-14-madang-sio-1944-01-10",
+          "ww2-jan08-14-kienchang-1944-01-10",
+          "ww2-jan08-14-wotje-catalinas-1944-01-10",
+          "ww2-jan08-14-wusueh-1944-01-10",
+          "ww2-jan08-14-bangkok-air-1944-01-10",
+          "ww2-jan08-14-chiaia-cervaro-1944-01-10",
+          "ww2-jan08-14-cervaro-approach-1944-01-10",
+          "ww2-jan08-14-lakunai-nights-1944-01-10",
+          "ww2-jan08-14-yms127-1944-01-10",
+          "ww2-jan08-14-reiss-point-1944-01-10",
+          "ww2-jan08-14-de-marsi-1944-01-10",
+          "ww2-jan08-14-taroa-mili-1944-01-10",
+          "ww2-jan08-14-seawolf-naha-1944-01-10",
+          "ww2-jan08-14-steelhead-1944-01-10",
+          "ww2-jan08-14-namti-1944-01-10",
+          "ww2-jan08-14-cape-return-1944-01-11",
+          "ww2-jan08-14-suichwan-1944-01-11",
+          "ww2-jan08-14-cervaro-guns-1944-01-11",
+          "ww2-jan08-14-kapugara-1944-01-11",
+          "ww2-jan08-14-saidor-transports-1944-01-11",
+          "ww2-jan08-14-piraeus-1944-01-11",
+          "ww2-jan08-14-hansa-bay-1944-01-11",
+          "ww2-jan08-14-liri-traffic-1944-01-11",
+          "ww2-jan08-14-mili-runways-1944-01-11",
+          "ww2-jan08-14-takao-1944-01-11",
+          "ww2-jan08-14-howard-1944-01-11",
+          "ww2-jan08-14-takao-mines-1944-01-11",
+          "ww2-jan08-14-hill150-dump-1944-01-11",
+          "ww2-jan08-14-ushio-1944-01-11",
+          "ww2-jan08-14-falconara-1944-01-11",
+          "ww2-jan08-14-fortaleza-1944-01-11",
+          "ww2-jan08-14-maloelap-mines-1944-01-11",
+          "ww2-jan08-14-burma-camp-1944-01-11",
+          "ww2-jan08-14-cervaro-cellars-1944-01-11",
+          "ww2-jan08-14-koromira-1944-01-11",
+          "ww2-jan08-14-sturgeon-1944-01-11",
+          "ww2-jan08-14-tautog-kogyo-1944-01-11",
+          "ww2-jan08-14-jabor-catalina-1944-01-12",
+          "ww2-jan08-14-kanjo-1944-01-12",
+          "ww2-jan08-14-cisterna-1944-01-12",
+          "ww2-jan08-14-inus-1944-01-12",
+          "ww2-jan08-14-fifth-orders-1944-01-12",
+          "ww2-jan08-14-monna-casale-1944-01-12",
+          "ww2-jan08-14-third-army-1944-01-12",
+          "ww2-jan08-14-stolzenfels-1944-01-12",
+          "ww2-jan08-14-tarawa-raid-1944-01-12",
+          "ww2-jan08-14-smith-training-1944-01-12",
+          "ww2-jan08-14-tobera-liberators-1944-01-12",
+          "ww2-jan08-14-culverin-1944-01-12",
+          "ww2-jan08-14-letpadan-1944-01-12",
+          "ww2-jan08-14-mili-guns-1944-01-12",
+          "ww2-jan08-14-shingle-final-1944-01-12",
+          "ww2-jan08-14-bangsue-1944-01-12",
+          "ww2-jan08-14-alexishafen-warai-1944-01-12",
+          "ww2-jan08-14-balikpapan-1944-01-12",
+          "ww2-jan08-14-arawe-tanks-1944-01-12",
+          "ww2-jan08-14-giulianova-1944-01-12",
+          "ww2-jan08-14-san-pietro-ridge-1944-01-12",
+          "ww2-jan08-14-ikuta-1944-01-12",
+          "ww2-jan08-14-krka-1944-01-12",
+          "ww2-jan08-14-force163-1944-01-12",
+          "ww2-jan08-14-lakunai-return-1944-01-12",
+          "ww2-jan08-14-capraro-1944-01-12",
+          "ww2-jan08-14-rabaul-42-1944-01-12",
+          "ww2-jan08-14-americal-arrives-1944-01-12",
+          "ww2-jan08-14-port-lyautey-1944-01-12",
+          "ww2-jan08-14-teramo-1944-01-12",
+          "ww2-jan08-14-albacore-choko-1944-01-12",
+          "ww2-jan08-14-hake-1944-01-12",
+          "ww2-jan08-14-elia-air-1944-01-12",
+          "ww2-jan08-14-fort-bayard-1944-01-13",
+          "ww2-jan08-14-haguro-1944-01-13",
+          "ww2-jan08-14-hill660-approach-1944-01-13",
+          "ww2-jan08-14-buckley-1944-01-13",
+          "ww2-jan08-14-mili-dock-1944-01-13",
+          "ww2-jan08-14-formia-1944-01-13",
+          "ww2-jan08-14-granite-1944-01-13",
+          "ww2-jan08-14-sibenik-1944-01-13",
+          "ww2-jan08-14-timoeka-1944-01-13",
+          "ww2-jan08-14-americal-artillery-1944-01-13",
+          "ww2-jan08-14-nambariwa-1944-01-13",
+          "ww2-jan08-14-huon-relief-1944-01-13",
+          "ww2-jan08-14-camocim-1944-01-13",
+          "ww2-jan08-14-tabawng-1944-01-13",
+          "ww2-jan08-14-swordfish-damage-1944-01-13",
+          "ww2-jan08-14-perugia-1944-01-13",
+          "ww2-jan08-14-gasmata-1944-01-13",
+          "ww2-jan08-14-matterhorn-1944-01-13",
+          "ww2-jan08-14-malaguna-1944-01-13",
+          "ww2-jan08-14-rapopo-1944-01-13",
+          "ww2-jan08-14-alexishafen-1944-01-13",
+          "ww2-jan08-14-lalawng-1944-01-13",
+          "ww2-jan08-14-wotje-harbor-1944-01-13",
+          "ww2-jan08-14-noball-1944-01-13",
+          "ww2-jan08-14-v-fighter-1944-01-13",
+          "ww2-jan08-14-stilwell-sun-1944-01-13",
+          "ww2-jan08-14-myitkyina-return-1944-01-13",
+          "ww2-jan08-14-point189-1944-01-13",
+          "ww2-jan08-14-pastinelle-1944-01-13",
+          "ww2-jan08-14-eniwetok-alert-1944-01-13",
+          "ww2-jan08-14-gloucester-864-1944-01-13",
+          "ww2-jan08-14-point298-1944-01-13",
+          "ww2-jan08-14-tarung-last-1944-01-13",
+          "ww2-jan08-14-thirteenth-hq-1944-01-13",
+          "ww2-jan08-14-atina-1944-01-13",
+          "ww2-jan08-14-rome-fields-1944-01-13",
+          "ww2-jan08-14-lungling-1944-01-13",
+          "ww2-jan08-14-kamaing-road-1944-01-13",
+          "ww2-jan08-14-anzio-air-1944-01-14",
+          "ww2-jan08-14-wakunai-1944-01-14",
+          "ww2-jan08-14-wotje-tama-1944-01-14",
+          "ww2-jan08-14-simpson-harbor-1944-01-14",
+          "ww2-jan08-14-calais-1944-01-14",
+          "ww2-jan08-14-oboe-1944-01-14",
+          "ww2-jan08-14-erima-1944-01-14",
+          "ww2-jan08-14-leaflets-lille-1944-01-14",
+          "ww2-jan08-14-mostar-return-1944-01-14",
+          "ww2-jan08-14-yo159-1944-01-14",
+          "ww2-jan08-14-st-john-1944-01-14",
+          "ww2-jan08-14-kwajalein-roi-1944-01-14",
+          "ww2-jan08-14-weichow-1944-01-14",
+          "ww2-jan08-14-roosevelt-yunnan-1944-01-14",
+          "ww2-jan08-14-jaluit-rescue-1944-01-14",
+          "ww2-jan08-14-busching-1944-01-14",
+          "ww2-jan08-14-trocchio-support-1944-01-14",
+          "ww2-jan08-14-albacore-sazanami-1944-01-14",
+          "ww2-jan08-14-bulmer-parrott-1944-01-14",
+          "ww2-jan08-14-guardfish-kenyo-1944-01-14",
+          "ww2-jan08-14-scamp-nippon-1944-01-14",
+          "ww2-jan08-14-seawolf-yamatsuru-1944-01-14",
+          "ww2-jan08-14-swordfish-yamakuni-1944-01-14",
+          "ww2-jan08-14-sumprabum-1944-01-14"
+        ],
+        "enrichedRecordIds": [
+          "ww2nav-1944-01-08-bombardment-of-faisi-poporang-and-the-shortlands",
+          "ww2nav-1944-01-08-navy-aerial-mining-and-strafing-at-wotje",
+          "wwii-aaf-oschersleben-halberstadt-brunswick-bombing-mission-1944-01-11",
+          "wwii-cervaro-1944",
+          "ww2marine-1944-01-14-capture-and-defense-of-hill-660"
+        ],
+        "newHeldLeads": 0,
+        "resolvedLeads": 0,
+        "refreshedLeadNotes": 0,
+        "yearCounts": {
+          "1944": 676
+        },
+        "coverageStatus": "Selected actions and developments for January 8–14, 1944. Coverage is provisional, with additional records and verification still needed."
       }
     ],
     "reviewedCandidateChanges": [
