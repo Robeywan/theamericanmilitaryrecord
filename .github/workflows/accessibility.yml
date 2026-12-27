@@ -6,9 +6,11 @@ on:
 permissions:
   contents: read
 jobs:
-  accessibility:
+  build:
     runs-on: ubuntu-latest
-    timeout-minutes: 360
+    timeout-minutes: 30
+    outputs:
+      checksum: ${{ steps.checksum.outputs.sha }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -16,19 +18,51 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - name: Build the public archive and run release checks
+      - name: Build and check the public archive
         env:
           AMR_SITE_OUTPUT: .build/site
-          WCAG_WORKERS: '8'
         run: |
           npm ci --prefix .wcag --ignore-scripts --no-fund --no-audit
-          node .wcag/node_modules/playwright/cli.js install --with-deps --only-shell chromium
-          node .wcag/release.cjs
-      - name: Upload the tested public artifact
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+          node scripts/build-site.cjs .build/site
+          node scripts/check-records.cjs .build/site
+          node --test plugin/test/worker.test.mjs .wcag/batches.test.cjs
+      - name: Package the site once for all checks and deployment
         uses: actions/upload-pages-artifact@v3
         with:
           path: .build/site
+      - id: checksum
+        run: echo "sha=$(sha256sum "$RUNNER_TEMP/artifact.tar" | cut -d ' ' -f 1)" >> "$GITHUB_OUTPUT"
+  accessibility:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/download-artifact@v6
+        with:
+          name: github-pages
+          path: .build/package
+      - name: Check the identical Pages archive in every job
+        env:
+          ARCHIVE_SHA: ${{ needs.build.outputs.checksum }}
+          WCAG_SHARD: ${{ matrix.part }}/${{ strategy.job-total }}
+          WCAG_WORKERS: '8'
+        run: |
+          echo "$ARCHIVE_SHA  .build/package/artifact.tar" | sha256sum --check
+          mkdir -p .build/site
+          tar -xf .build/package/artifact.tar -C .build/site
+          npm ci --prefix .wcag --ignore-scripts --no-fund --no-audit
+          node .wcag/node_modules/playwright/cli.js install --with-deps --only-shell chromium
+          node .wcag/check.cjs .build/site
   deploy:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: accessibility

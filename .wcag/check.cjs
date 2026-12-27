@@ -2,6 +2,7 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),http=require('node:http');
 const {gzipSync}=require('node:zlib');
+const {shard,batches,probesFor,buildKey,checkpoint}=require('./batches.cjs');
 const modules=[__dirname,path.join(require('node:os').homedir(),'Codex Projects','Tools','WCAG-2.2-AA','.wcag')]; const dependency=name=>require(require.resolve(name,{paths:modules}));
 const {chromium}=dependency('playwright'),axe=dependency('axe-core'),{parse,serialize}=dependency('parse5');
 const {verifyArchiveJourney,verifyEnhancedRecord,verifyMobileCard,verifyExtremeZoomReflow,verifyPluginWalkthrough}=require('./archive-journeys.cjs');
@@ -121,7 +122,14 @@ async function test(){
   const cases=[...pages].map(file=>({file,javaScriptEnabled:true}));
   for(const variant of setup.variants||[])cases.push({file:variant.file,javaScriptEnabled:true,hash:variant.hash,variant:variant.name});
   for(const file of setup.noScriptPaths||[])cases.push({file,javaScriptEnabled:false});
-  const matrix=cases.flatMap(test=>[1366,320,768].map(width=>({...test,width})));
+  const part=process.env.WCAG_SHARD;
+  if(part!==undefined&&process.env.GITHUB_ACTIONS!=='true')throw Error('Only GitHub Actions can run a partial release matrix');
+  const matrix=shard(cases,part).flatMap(test=>[1366,320,768].map(width=>({...test,width})));
+  if(part)console.log('GitHub partition '+part+': '+matrix.length+' of '+(3*cases.length)+' browser cases');
+  const local=!process.env.CI&&!process.env.GITHUB_ACTIONS&&!process.env.WCAG_CONFIG&&process.argv.length===3;
+  const folder=path.resolve(__dirname,'..','.build','wcag-batches');
+  const build=local?buildKey(root,[report.browser,report.version,dependency('playwright/package.json').version]):null;
+  report.resumed=0;
   async function verifyPage({file,width,javaScriptEnabled,hash,variant}){
    const page=await browser.newPage({viewport:{width,height:850},hasTouch:width<1024,serviceWorkers:'block',reducedMotion:'reduce'});
    page.setDefaultTimeout(12000);
@@ -161,7 +169,7 @@ async function test(){
     await page.keyboard.press('Tab');
     rec.focus=await page.evaluate(()=>{const el=document.activeElement;return el&&el!==document.body?el.tagName:null});
     if(!rec.focus&&await page.locator('a[href]:visible, button:visible:enabled, input:visible:enabled, select:visible:enabled, summary:visible').count())throw Error('First Tab did not reach an interactive element');
-    for(const probe of (setup.probes||[]).filter(p=>javaScriptEnabled&&p.file===file&&(!p.width||p.width===width)&&(!p.hashPrefix||hash?.startsWith(p.hashPrefix)))){
+    for(const probe of probesFor(setup,{file,width,javaScriptEnabled,hash})){
      const control=page.locator(probe.selector).first();
      await control.focus();
      if(probe.selectValue)await control.selectOption({value:probe.selectValue});
@@ -193,7 +201,15 @@ async function test(){
   const ordinaryCases=matrix.filter(test=>!isInteractiveDirectory(test));
   const interactiveCases=matrix.filter(isInteractiveDirectory);
   if(ordinaryCases.length+interactiveCases.length!==matrix.length)throw Error('Accessibility browser matrix partition failed');
-  let completed=0;
+  let completed=0,used=false;
+  async function freshBrowser(){
+   if(used){
+    await browser.close();
+    browser=await launch();
+    if(browser.version()!==report.browser)throw Error('Browser version changed during the release check');
+   }
+   used=true;
+  }
   async function runCases(cases,limit){
    let nextCase=0;
    await Promise.all(Array.from({length:Math.min(limit,cases.length)},async()=>{
@@ -206,16 +222,32 @@ async function test(){
    }));
   }
   console.log('Running '+matrix.length+' accessibility browser cases with '+workerCount+' workers ('+directoryWorkers+' for interactive directories).');
-  await runCases(ordinaryCases,workerCount);
-  // Keep the directory journeys independent of the preceding record scans.
-  if(ordinaryCases.length&&interactiveCases.length){
-   await browser.close();
-   browser=await launch();
-   if(browser.version()!==report.browser)throw Error('Browser version changed during the release check');
+  for(const [list,interactive,limit] of [[ordinaryCases,false,workerCount],[interactiveCases,true,directoryWorkers]]){
+   const groups=batches(list,interactive);
+   for(const [index,group] of groups.entries()){
+    const label=(interactive?'Directory':'Page')+' batch '+(index+1)+'/'+groups.length;
+    const saved=local?checkpoint(folder,build,setup,group):null;
+    const previous=saved?.load();
+    if(previous){
+     report.checks.push(...previous);
+     completed+=previous.length;
+     report.resumed+=previous.length;
+     console.log(label+' verified from matching build ('+completed+'/'+matrix.length+').');
+     continue;
+    }
+    console.log(label+' starting ('+group.length+' cases).');
+    await freshBrowser();
+    const start=report.checks.length;
+    await runCases(group,limit);
+    const results=report.checks.slice(start);
+    if(report.errors.length||results.some(c=>c.violations.length))throw Error(label+' failed. Recheck this batch before publication.');
+    if(results.length!==group.length)throw Error(label+' did not complete');
+    if(saved)saved.save(results);
+   }
   }
-  await runCases(interactiveCases,directoryWorkers);
   if(completed!==matrix.length||report.checks.length!==matrix.length)throw Error('Accessibility browser matrix did not complete');
   console.log('Completed '+matrix.length+' accessibility browser cases.');
+  await freshBrowser();
   if(setup.staticArchive){
    for(const [width,touch] of [[1366,false],[320,false],[768,true]]){
     try{
