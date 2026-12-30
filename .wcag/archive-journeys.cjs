@@ -647,7 +647,7 @@ async function verifyEnhancedRecord(browser, base, width, touch = false) {
     assert.equal(await page.locator('.archive-summary').first().textContent(), wildfire.summary);
 
     await page.goto(base + '#year=2026', { waitUntil: 'load' });
-    const contextLink = page.locator('#context-text a');
+    const contextLink = page.locator('#havana-update a');
     await contextLink.waitFor();
     assert.equal(await contextLink.getAttribute('href'), '/records/' + havana.id + '/');
     await page.goto(base + '#year=2026&page=14', { waitUntil: 'load' });

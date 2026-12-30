@@ -74,7 +74,7 @@ function era(year) {
   if(year<=1991) return ['The Cold War era','A worldwide military role','Explore a growing index of combat actions, operations, and institutional developments across the Cold War years.'];
   if(year<=2000) return ['The post–Cold War era','Gulf War, interventions & contested peace','Explore the Gulf War, Somalia, Haiti, the Balkans, Iraq no-fly-zone encounters and domestic armed confrontations. These provisional records separate whole campaigns from their components and identify the services, civilian agencies and other participants involved.'];
   if(year<=2010) return ['The early twenty-first century','Afghanistan, Iraq & wider operations','Explore American engagements in Afghanistan and Iraq, maritime contacts, wider overseas operations and homeland security missions. Whole campaigns overlap individual actions; dates, civilian effects and disputed accounts remain open for research.'];
-  if(year===2026) return ['The contemporary record','Recent engagements & military development','The general review runs through December 12, 2026. Coverage is incomplete.','yr26-12-28-havana-shipyard'];
+  if(year===2026) return ['The contemporary record','Recent engagements & military development','The general review runs through December 12, 2026. A separate review covers the December 28 airstrikes in Havana. Coverage is incomplete.'];
   if(year<2026) return ['The contemporary record','Recent engagements & military development','Explore selected American combat, protective operations, interceptions and military-development milestones. Exact dates and service roles remain open where the sources differ. Coverage is incomplete, and campaigns overlap their individual actions.'];
   return ['The contemporary record','Research continues','This year is open for indexing. No conclusion about military activity can be drawn from the number of entries shown.'];
 }
@@ -149,13 +149,7 @@ function render() {
   $('footer-year').textContent=state.year;
   $('context-title').textContent=currentEra[1];
   $('context-text').textContent=currentEra[2];
-  if(currentEra[3]){
-    const link=document.createElement('a');
-    link.className='archive-static-link';
-    link.href=recordHref(currentEra[3]);
-    link.textContent='December 28 airstrikes in Havana, Cuba';
-    $('context-text').append(' Read about the ',link,' with reporting through December 30.');
-  }
+  $('havana-update').hidden=state.year!==2026 || state.scope!=='year' || milestoneCollection;
   $('context-engagements').textContent=yearEngagements;
   $('context-development').textContent=yearDevelopments;
   $('context-primary-label').textContent=milestoneCollection?'Milestones':'Engagement entries';
