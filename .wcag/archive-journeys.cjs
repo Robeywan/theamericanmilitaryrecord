@@ -5,6 +5,11 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { recordPage } = require('../scripts/build-site.cjs');
 const records = new Map(require('../events.json').map(event => [event.id, event]));
+const havana = records.get('yr26-12-28-havana-shipyard');
+assert.equal(havana.startDate, '2026-12-28');
+assert.match(havana.summary, /Cuba disputed[\s\S]*one injured guard/);
+assert(havana.sources.length >= 100 && havana.sourceSections.length >= 12);
+assert.equal(new Set(havana.sources.map(s => s.url)).size, havana.sources.length);
 const referenceRecord = records.get('yr26-12-12-george-washington-return');
 assert(referenceRecord && referenceRecord.summary && referenceRecord.sources.length);
 const first2026Record = records.get('africom-somalia-airstrike-36167');
@@ -145,6 +150,7 @@ const reviewedRecords = [
   records.get('ww2-jan08-14-shingle-final-1944-01-12'),
   records.get('ww2-jan08-14-tarung-last-1944-01-13'),
   records.get('ww2-jan08-14-simpson-harbor-1944-01-14'),
+  havana,
 ];
 assert(reviewedRecords.every(event => event && event.summary && event.sources.length));
 assert.match(reviewedRecords[0].summary, /Four Oregon Army National Guard helicopters/);
@@ -282,6 +288,10 @@ async function verifyArchiveJourney(browser, base, width, touch) {
     assert.equal(await example.locator('.archive-record-summary').textContent(), first2026Record.summary);
     assert(await example.locator('.archive-record-summary').isVisible());
 
+    await page.goto(base + 'years/2026/page/5/', { waitUntil: 'load' });
+    const cubaCard = page.locator('.archive-year-records li').filter({has: page.locator('a[href="/records/' + havana.id + '/"]')});
+    assert.equal(await cubaCard.locator('.archive-record-summary').textContent(), havana.summary);
+
     const year2000 = await page.goto(base + 'years/2000/', { waitUntil: 'load' });
     assert(year2000.ok());
     for (const id of ['operation-southern-watch-1992', 'operation-northern-watch-1997', 'operation-joint-forge-1998']) {
@@ -343,6 +353,16 @@ async function verifyArchiveJourney(browser, base, width, touch) {
       assert(await page.getByRole('heading', { level: 1, name: event.title, exact: true }).isVisible());
       assert.equal(await page.locator('.archive-summary').first().textContent(), event.summary);
       assert.equal(await page.locator('#record-sources a').last().getAttribute('href'), event.sources.at(-1).url);
+      if (event === havana) {
+        const jump = page.locator('a[href="#sources-claims"]');
+        if (touch) await jump.tap();
+        else { await jump.focus(); await page.keyboard.press('Enter'); }
+        await page.waitForURL(base + 'records/' + event.id + '/#sources-claims');
+        assert.deepEqual(await page.locator('#record-sources h3').allTextContents(), event.sourceSections.map(s => s.heading));
+        assert.deepEqual(await page.locator('#record-sources a').evaluateAll(links => links.map(a => a.href)), event.sources.map(s => s.url));
+        await page.keyboard.press('Tab');
+        assert.equal(await page.evaluate(() => document.activeElement.href), event.sources.find(s => s.section === 'claims').url);
+      }
       assert(await page.getByRole('heading', { name: 'Cite this record', exact: true }).isVisible());
     }
   } finally {
@@ -626,6 +646,39 @@ async function verifyEnhancedRecord(browser, base, width, touch = false) {
     await page.waitForURL(base + 'records/' + wildfire.id + '/');
     assert.equal(await page.locator('.archive-summary').first().textContent(), wildfire.summary);
 
+    await page.goto(base + '#year=2026', { waitUntil: 'load' });
+    const contextLink = page.locator('#context-text a');
+    await contextLink.waitFor();
+    assert.equal(await contextLink.getAttribute('href'), '/records/' + havana.id + '/');
+    await page.goto(base + '#year=2026&page=14', { waitUntil: 'load' });
+    const havanaLink = page.locator('#record-list a[data-entry="' + havana.id + '"]');
+    await havanaLink.waitFor();
+    await havanaLink.focus();
+    if (touch) await havanaLink.tap(); else await page.keyboard.press('Enter');
+    const havanaDialog = page.getByRole('dialog', { name: havana.title, exact: true });
+    await havanaDialog.waitFor();
+    assert.equal(await havanaDialog.locator('.detail-summary').first().textContent(), havana.summary);
+    assert.deepEqual(await havanaDialog.locator('#detail-sources h4').allTextContents(), havana.sourceSections.map(s => s.heading));
+    assert.deepEqual(await havanaDialog.locator('#detail-sources a').evaluateAll(links => links.map(a => a.href)), havana.sources.map(s => s.url));
+    assert(await havanaDialog.locator('#detail-sources a').evaluateAll(links => links.every(a => {
+      const bounds = a.getBoundingClientRect();
+      return bounds.width >= 24 && bounds.height >= 24;
+    })), 'The Havana source links need a 24 CSS pixel target');
+    const jump = havanaDialog.locator('[data-topic="claims"]');
+    if (touch) await jump.tap();
+    else { await jump.focus(); await page.keyboard.press('Enter'); }
+    assert.equal(await page.evaluate(() => document.activeElement.id), 'detail-claims');
+    await page.keyboard.press('Tab');
+    assert.equal(await page.evaluate(() => document.activeElement.href), havana.sources.find(s => s.section === 'claims').url);
+    // A close event can still be queued when a new record link is followed.
+    await page.evaluate(id => {
+      document.querySelector('#entry-dialog').close();
+      location.hash = 'year=2026&entry=' + id;
+    }, referenceRecord.id);
+    await recentDialog.waitFor();
+    assert(page.url().endsWith('&entry=' + referenceRecord.id));
+    await page.keyboard.press('Escape');
+    await recentDialog.waitFor({ state: 'hidden' });
     await page.goto(base + '#year=2026', { waitUntil: 'load' });
     const enlargedCard = page.locator('#record-list article.record').first();
     await enlargedCard.locator('.record-summary').waitFor();

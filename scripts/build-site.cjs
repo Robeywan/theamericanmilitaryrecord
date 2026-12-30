@@ -88,6 +88,32 @@ ${body}
 `;
 }
 
+function groupedReferences(event) {
+  const { sourceReview, sourceSections, sources } = event;
+  assert(sourceReview && new Set(sourceSections.map(s => s.id)).size === sourceSections.length);
+  const groups = sourceSections.map(({id, heading, summary}) => {
+    const refs = sources.filter(s => s.section === id);
+    assert(/^[a-z][a-z0-9-]*$/.test(id) && heading && summary && refs.length, 'Invalid source section in ' + event.id);
+    return { id, heading, summary, refs };
+  });
+  assert.deepEqual(groups.flatMap(g => g.refs), sources, 'Each source must appear once in order');
+  assert.equal(new Set(sources.map(s => new URL(s.url).href)).size, sources.length, 'Duplicate citation in ' + event.id);
+  return `<p>${sources.length} references. ${html(sourceReview)}</p>
+    <nav aria-label="Source topics">
+      <ul class="archive-links">
+        ${groups.map(g => `<li><a href="#sources-${g.id}">${html(g.heading)}</a></li>`).join('')}
+        <li><a href="#citation-title">Cite this record</a></li>
+      </ul>
+    </nav>
+    <div id="record-sources">
+      ${groups.map(g => `<section>
+        <h3 id="sources-${g.id}" tabindex="-1">${html(g.heading)}</h3>
+        <p>${html(g.summary)}</p>
+        <ul class="archive-links">${g.refs.map(sourceLink).join('')}</ul>
+      </section>`).join('')}
+    </div>`;
+}
+
 function recordPage(event, records, components, site) {
   const route = recordPath(event.id);
   const canonical = site.origin + route;
@@ -134,7 +160,7 @@ function recordPage(event, records, components, site) {
       </dl>
       <section aria-labelledby="sources-title">
         <h2 id="sources-title">Sources</h2>
-        ${event.sources.length ? `<p>${sourceTitle}. These references are starting points for research. Dates, terminology, participants and context remain open to verification.</p>
+        ${event.sourceSections?.length ? groupedReferences(event) : event.sources.length ? `<p>${sourceTitle}. These references are starting points for research. Dates, terminology, participants and context remain open to verification.</p>
         <ul class="archive-links" id="record-sources">${event.sources.map(sourceLink).join('')}</ul>` : '<p>No reference is attached to this starter record yet.</p>'}
       </section>
       ${publicNotes.length ? `<section aria-labelledby="notes-title">
@@ -206,7 +232,14 @@ function recordData(event, origin) {
     category: event.category, conflict: event.conflict,
     location: event.location, participants: event.branches,
     summary: event.summary, researchStatus: event.researchStatus,
-    sources: event.sources.map(source => ({ title: source.title, url: new URL(source.url).href })),
+    ...(event.sourceSections?.length ? {
+      sourceReview: event.sourceReview,
+      sourceSections: event.sourceSections.map(({ id, heading, summary }) => ({ id, heading, summary })),
+    } : {}),
+    sources: event.sources.map(source => ({
+      title: source.title, url: new URL(source.url).href,
+      ...(event.sourceSections?.length ? { section: source.section } : {}),
+    })),
     parentId: event.parentId || null,
   };
 }

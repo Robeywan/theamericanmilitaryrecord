@@ -19644,7 +19644,8 @@
     "records/ww2-jan08-14-sumprabum-1944-01-14/index.html",
     "years/1944/page/8/index.html",
     "years/1944/page/9/index.html",
-    "years/1944/page/10/index.html"
+    "years/1944/page/10/index.html",
+    "records/yr26-12-28-havana-shipyard/index.html"
   ],
   "noScriptPaths": [
     "index.html",
@@ -20251,7 +20252,8 @@
     "records/ww2-jan08-14-matterhorn-1944-01-13/index.html",
     "records/ww2-jan08-14-tarung-last-1944-01-13/index.html",
     "records/ww2-jan08-14-simpson-harbor-1944-01-14/index.html",
-    "records/ww2-jan08-14-swordfish-yamakuni-1944-01-14/index.html"
+    "records/ww2-jan08-14-swordfish-yamakuni-1944-01-14/index.html",
+    "records/yr26-12-28-havana-shipyard/index.html"
   ],
   "probes": [
     {
@@ -20262,6 +20264,15 @@
       "expect": "#entry-dialog[open] #permanent-entry",
       "dismiss": "Escape",
       "text": ""
+    },
+    {
+      "file": "index.html",
+      "name": "Havana record and sources by topic",
+      "hashPrefix": "#year=2026&page=14",
+      "selector": "#record-list a[data-entry=\"yr26-12-28-havana-shipyard\"]",
+      "key": "Enter",
+      "expect": "#entry-dialog[open] #detail-context",
+      "dismiss": "Escape"
     },
     {
       "file": "index.html",

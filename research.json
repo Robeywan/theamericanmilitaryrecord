@@ -1,6 +1,6 @@
 {
   "title": "The American Military Record — Source Discovery",
-  "asOf": "2026-12-26",
+  "asOf": "2026-12-30",
   "scopeStart": 1775,
   "scopeEnd": 2026,
   "coverageStatus": "Incomplete discovery pass. Sources located do not imply that every engagement has been identified or every field verified.",
@@ -22962,7 +22962,7 @@
     {
       "year": 2026,
       "stage": "inventory-first",
-      "summary": "The 2026 index lists 348 records, including 27 development milestones. The review covers January 1 through December 12, 2026. Reports may appear days or weeks after an event. Some accounts disagree on dates, responsibility or casualties.",
+      "summary": "The 2026 index lists 349 records, including 27 development milestones. The general review covers January 1 through December 12. A separate review of the December 28 airstrikes in Havana includes reporting through December 30. Coverage remains incomplete.",
       "sources": [
         {
           "title": "AFRICOM — Golis Mountains airstrike statement, 01/01, 2026",
@@ -23491,6 +23491,54 @@
           "kind": "primary-source",
           "note": "This deployment account places the June exercises in the context of a seven-month patrol.",
           "checkedOn": "2026-12-12"
+        },
+        {
+          "title": "Associated Press via Local 10 — The attack and the diplomatic break",
+          "url": "https://www.local10.com/news/world/2026/12/28/us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture/",
+          "publisher": "Associated Press",
+          "kind": "engagement",
+          "note": "An overview of the December 28 airstrikes and the break in diplomatic relations.",
+          "checkedOn": "2026-12-30"
+        },
+        {
+          "title": "Reuters via WMBD — Families describe the explosions before dawn",
+          "url": "https://wmbdradio.com/2026/12/28/cubans-jolted-out-of-bed-by-us-military-strikes-on-havana-port/",
+          "publisher": "Reuters",
+          "kind": "engagement",
+          "note": "Residents recall the first explosions in Havana.",
+          "checkedOn": "2026-12-30"
+        },
+        {
+          "title": "Associated Press via TN — Interview with the guard after his discharge (Spanish)",
+          "url": "https://tn.com.ar/internacional/2026/12/30/el-cubano-herido-en-el-ataque-de-eeuu-a-la-habana-ya-fue-dado-de-alta-del-hospital/",
+          "publisher": "Associated Press",
+          "kind": "engagement",
+          "note": "This Spanish-language report follows the injured worker home after his hospital stay.",
+          "checkedOn": "2026-12-30"
+        },
+        {
+          "title": "White House — Administration’s assessment of the drone and missile threat",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/",
+          "publisher": "White House",
+          "kind": "primary-source",
+          "note": "The U.S. administration gives its reasons for ordering the operation.",
+          "checkedOn": "2026-12-30"
+        },
+        {
+          "title": "EFE — Díaz-Canel responds to the allegations on December 30 (Spanish)",
+          "url": "https://efe.com/mundo/2026-12-30/diaz-canel-eeuu-ataques-cuba/",
+          "publisher": "EFE",
+          "kind": "engagement",
+          "note": "This Spanish-language account covers the Cuban president’s reply on December 30.",
+          "checkedOn": "2026-12-30"
+        },
+        {
+          "title": "United Nations — Transcript of Security Council meeting 10314 on Cuba",
+          "url": "https://transcripts.un.org/en/sc/10314",
+          "publisher": "United Nations",
+          "kind": "primary-source",
+          "note": "The meeting transcript records both governments’ positions and the UN briefing.",
+          "checkedOn": "2026-12-30"
         }
       ],
       "gaps": [
@@ -23508,7 +23556,8 @@
         "The November audit checked public reports available through December 2, 2026. Some operations are disclosed later. Separate notes identify uncertain strike circumstances, casualty outcomes, and attribution.",
         "The November follow-up also reviewed international maritime cooperation and defense development. Some partner announcements establish participation but give an incomplete account of timing and U.S. roles.",
         "The December 12 review includes military operations, institutional changes, exercises and humanitarian missions. It does not establish a complete list of contacts. Check later releases for delayed reports, civilian harm assessments and the fate of people reported missing at sea.",
-        "The Africa Command register lists Golis Mountains activity on January 20 and 26 without matching individual statements in the material reviewed. On April 7, more than one row may describe the same action. These items remain open."
+        "The Africa Command register lists Golis Mountains activity on January 20 and 26 without matching individual statements in the material reviewed. On April 7, more than one row may describe the same action. These items remain open.",
+        "For Cuba, the public accounts differ on the work carried out at the shipyard. The December 28 operation is listed once. Warnings of further military action remain distinct from reports of attacks that took place."
       ]
     }
   ],
@@ -54954,12 +55003,12 @@
     }
   ],
   "inventoryPass": {
-    "asOf": "2026-12-26",
+    "asOf": "2026-12-30",
     "scopeStart": 1775,
     "scopeEnd": 2026,
     "stage": "inventory-first",
     "policy": "List identifiable individual actions before detailed research. Published lists are discovery provenance, not independent verification. Preserve unknown dates, captures without confirmed fighting, campaigns versus component actions, and unresolved aliases.",
-    "newRecords": 18928,
+    "newRecords": 18929,
     "reviewedDateCorrections": [
       {
         "id": "burning-of-uss-philadelphia",
@@ -96700,6 +96749,601 @@
         "title": "Romanus and Sunderland, U.S. Army, Stilwell’s Command Problems, chapter 8, Roosevelt’s message on the Burma Road",
         "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Command/USA-CBI-Command-8.html",
         "access": "Consulted for the January 8–14, 1944 review. The individual entries note disagreements and provisional identifications."
+      },
+      {
+        "title": "Associated Press via Local 10 — The attack and the diplomatic break",
+        "url": "https://www.local10.com/news/world/2026/12/28/us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "CBS News — U.S. announcement of the airstrikes",
+        "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "ABC News — The president and military officials describe the operation",
+        "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "El País — Reconstruction of the attack from the U.S. briefing",
+        "url": "https://english.elpais.com/international/2026-12-28/how-trumps-precision-strike-on-cuba-unfolded-f-35-fighter-jets-and-32-bombs-dropped-on-havana-port.html",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "ABC Australia — Trump’s account of the number of bombs dropped",
+        "url": "https://www.abc.net.au/news/2026-12-28/us-launches-precision-strikes-on-cuba-in-32-bomb-operation/107541536",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "EFE via SWI swissinfo.ch — Military briefing on the weapons used (Spanish)",
+        "url": "https://www.swissinfo.ch/spa/ee.uu.-lanz%C3%B3-bombas-%22de-peque%C3%B1o-di%C3%A1metro%22-contra-%22instalaci%C3%B3n-de-armamento%22-en-cuba/92606813",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Los Angeles Times — The U.S. account of the buildings struck",
+        "url": "https://www.latimes.com/politics/story/2026-12-28/u-s-attacks-cuba-saying-it-had-weapons-posing-direct-threat",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Reuters via Defense News — U.S. expectations of a Cuban response",
+        "url": "https://www.defensenews.com/pentagon/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Deutsche Welle — Strike on the Havana naval facility",
+        "url": "https://amp.dw.com/en/us-attacks-cuban-naval-facility/a-80303222",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Al Jazeera — Early reports from the Cuban capital",
+        "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "OnCuba News — Trump confirms the attack (Spanish)",
+        "url": "https://oncubanews.com/cuba-ee-uu/trump-confirma-ataque-a-cuba-y-amenaza-con-mas/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Diario de Cuba — First reports of explosions in Havana (Spanish)",
+        "url": "https://diariodecuba.com/comment/252481",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Roll Call Factba.se — Transcript of the December 28 presidential and military briefing",
+        "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-press-conference-mar-a-lago-cuba-strikes-december-28-2026/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "White House — President Trump’s remarks on the operation (video)",
+        "url": "https://www.whitehouse.gov/videos/president-trump-on-americas-successful-strikes-on-cubas-attack-drones-and-missile-program/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Associated Press via TN — Interview with the guard after his discharge (Spanish)",
+        "url": "https://tn.com.ar/internacional/2026/12/30/el-cubano-herido-en-el-ataque-de-eeuu-a-la-habana-ya-fue-dado-de-alta-del-hospital/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "14ymedio — The guard describes his work in a Cuban television interview (Spanish)",
+        "url": "https://www.14ymedio.com/cuba/television-estatal-entrevista-herido-ataque_1_1135106.html",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Europa Press — Díaz-Canel reports one injury and damage to the facility (Spanish)",
+        "url": "https://www.europapress.es/internacional/noticia-diaz-canel-confirma-herido-danos-ataque-eeuu-contra-cuba-habla-golpe-limitado-20261228123830.html",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "N+ México — Firefighters’ response and the first injury report (Spanish)",
+        "url": "https://www.nmas.com.mx/internacional/miguel-diaz-canel-confirma-ataque-a-instalacion-militar-cubana-y-reporta-un-herido-video/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "CiberCuba — Follow-up on the injured worker",
+        "url": "https://en.cibercuba.com/noticias/2026-12-29-u1-e199291-s27061-nid349446-identifican-al-cubano-herido-ataque-eeuu-habana",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Antigua News — The guard’s account of seeking medical help",
+        "url": "https://antigua.news/2026/12/30/havana-port-guard-armando-iznaga-home-us-strike-cuba",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Reuters via WMBD — Families describe the explosions before dawn",
+        "url": "https://wmbdradio.com/2026/12/28/cubans-jolted-out-of-bed-by-us-military-strikes-on-havana-port/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Associated Press via Local 10 — Shrapnel damage and a sleepless night near the shipyard",
+        "url": "https://www.local10.com/news/world/2026/12/29/in-havana-neighborhood-doors-pocked-by-shrapnel-and-a-sleepless-night-after-the-us-strike/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "El País — Interviews in Havana on the morning of the attack",
+        "url": "https://english.elpais.com/international/2026-12-28/havana-wakes-following-us-attack-there-was-a-smell-of-burning.html",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Diario de Cuba — Fear and frustration among residents (Spanish)",
+        "url": "https://diariodecuba.com/cuba/1798490556_70470.html",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "14ymedio — Conversations on Havana’s streets after the bombing (Spanish)",
+        "url": "https://www.14ymedio.com/cuba/despues-bombardeo-ee-uu-sonrisas_1_1135070.html",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "The Guardian — How the morning unfolded in Havana",
+        "url": "https://www.theguardian.com/world/2026/dec/28/us-limited-attack-baffles-cubans",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "WLRN — Residents weigh the possibility of further attacks",
+        "url": "https://www.wlrn.org/americas/2026-12-28/cubans-react-us-strike-havana",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Diario de Cuba — Daily life in the capital the following day (Spanish)",
+        "url": "https://diariodecuba.com/cuba/1798481015_70463.html",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Reuters via Internazionale — Food lines and shortages after the airstrikes",
+        "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/29/for-most-cubans-day-to-day-survival-remains-the-priority",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "WLRN — Returning to daily routines near the port",
+        "url": "https://www.wlrn.org/npr-breaking-news/2026-12-29/life-goes-on-in-havana-after-the-strikes",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "White House — Administration’s assessment of the drone and missile threat",
+        "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Associated Press via ABC News — Military experts examine the U.S. claims",
+        "url": "https://abcnews.com/US/wireStory/military-menace-garage-experiment-experts-question-us-claims-139222920",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "El País — Analysis of the weapons Washington cited",
+        "url": "https://english.elpais.com/international/2026-12-28/analysis-of-the-arsenal-the-us-cited-to-justify-its-attack-on-cuba-a-large-naval-drone-and-a-handful-of-low-cost-uavs.html",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "The Conversation — Assessment of Cuba’s military capabilities",
+        "url": "https://theconversation.com/is-cuba-a-threat-to-the-us-why-yesterdays-menace-is-not-todays-danger-299655",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Noticias Telemundo — Questions about the threat posed by drones (Spanish)",
+        "url": "https://www.telemundo.com/noticias/noticias-telemundo/internacional/live-blog/cuba-ataque-eeuu-lo-ultimo-rcna616714",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Al Jazeera — December 30 updates on Díaz-Canel’s radio interview",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "EFE — Díaz-Canel responds to the allegations on December 30 (Spanish)",
+        "url": "https://efe.com/mundo/2026-12-30/diaz-canel-eeuu-ataques-cuba/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "EFE — Cuba’s initial response to the airstrikes (Spanish)",
+        "url": "https://efe.com/mundo/2026-12-28/gobierno-cuba-ataque-eeuu-reaccion/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Inter Press Service Cuba — First statements from both governments (Spanish)",
+        "url": "https://www.ipscuba.net/archivo-ips-cuba/primeras-declaraciones-oficiales-sobre-ataque-estadounidense-a-cuba/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Reuters via The Straits Times — Cuba’s ambassador in Madrid responds",
+        "url": "https://www.straitstimes.com/world/europe/cuban-envoy-to-spain-condemns-us-strike-says-cuba-will-defend-itself",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Prensa Latina — Cuban National Assembly statement (Spanish)",
+        "url": "https://www.prensa-latina.cu/2026/12/28/parlamento-cubano-condena-agresion-de-eeuu-y-llama-a-defender-la-paz/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Scripps News — Diplomats and repatriation flights",
+        "url": "https://www.scrippsnews.com/us-news/cuba-to-expel-us-diplomats-halt-repatriation-flights-following-military-strike",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "El Diario NY — Rodríguez announces the diplomatic break (Spanish)",
+        "url": "https://eldiariony.com/2026/12/28/cuba-rompe-relaciones-con-ee-uu-y-pide-la-salida-del-personal-diplomatico-estadounidense/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Cooperativa — Cuba’s announcement and its implications for relations (Spanish)",
+        "url": "https://www.cooperativa.cl/noticias/mundo/cuba/cuba-rompio-relaciones-diplomaticas-con-ee-uu-tras-el-ataque-militar-en/2026-12-28/111214.html",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "El País — Reporting from the December 28 march in Havana",
+        "url": "https://english.elpais.com/international/2026-12-29/thousands-march-in-havana-against-us-attack-this-confirms-they-do-not-wish-the-cuban-nation-well.html",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "El País — Reports of detentions and surveillance of dissidents (Spanish)",
+        "url": "https://elpais.com/america/2026-12-29/el-gobierno-cubano-aumenta-la-vigilancia-domiciliaria-y-las-detenciones-de-activistas-y-opositores-tras-el-ataque-de-estados-unidos.html",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Prensa Latina — Cuba’s chief of mission in Washington responds (Spanish)",
+        "url": "https://www.prensa-latina.cu/2026/12/29/jefa-de-mision-en-eeuu-cuba-no-amenaza-cuba-ama-la-paz/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "EFE — Havana and Washington assess their next steps (Spanish)",
+        "url": "https://efe.com/mundo/2026-12-29/cuba-ataque-eeuu-incertidumbre/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Senate and House intelligence committee leaders — Warner and Himes after the briefing",
+        "url": "https://www.warner.senate.gov/newsroom/press-releases/warner-himes-statement-after-briefing-on-u-s-military-strikes-against-cuba/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Senator John Hickenlooper’s office — Senators’ questions to the president",
+        "url": "https://www.hickenlooper.senate.gov/press_releases/hickenlooper-schumer-kaine-schiff-and-colleagues-demand-answers-from-trump-on-u-s-military-action-in-cuba/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "U.S. senators — Signed December 29 letter to President Trump (PDF)",
+        "url": "https://www.hickenlooper.senate.gov/wp-content/uploads/2026/12/Hickenlooper-Cuba-Military-Action-Letter.pdf#page=1",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "CiberCuba — The president’s notification to Congress (Spanish)",
+        "url": "https://www.cibercuba.com/noticias/2026-12-30-u1-e13-s27061-nid349694-trump-notifica-al-congreso-ataque-cuba-advierte-eeuu",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "TIME — Differing views among Republicans",
+        "url": "https://time.com/article/2026/12/29/trump-cuba-strike-attack-response-republicans/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Associated Press via Local 10 — Congressional efforts to limit further strikes",
+        "url": "https://www.local10.com/news/world/2026/12/28/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Lawfare — Analysis of the president’s authority to use force",
+        "url": "https://www.lawfaremedia.org/article/the-law-and-limits-of-trump-s-strikes-on-cuba",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "TIME — Legal scholars on U.S. and international law",
+        "url": "https://time.com/article/2026/12/30/us-strike-cuba-legal-constitution-international-law/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Al Jazeera — Legal experts assess the airstrikes",
+        "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "United Nations — Transcript of Security Council meeting 10314 on Cuba",
+        "url": "https://transcripts.un.org/en/sc/10314",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "UN Department of Political and Peacebuilding Affairs — Briefing on the attack and its aftermath",
+        "url": "https://dppa.un.org/en/speeches-and-statements/remarks-by-assistant-secretary-general-at-the-security-council-on-threats-to-international-peace-and-security-cuba-as-delivered",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "United Nations — Secretary-General António Guterres’s December 28 statement",
+        "url": "https://transcripts.un.org/en/asset/k15/k15qcy0gac",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Associated Press via Local 10 — U.S. and Cuban diplomats address the Security Council",
+        "url": "https://www.local10.com/news/world/2026/12/29/top-us-and-cuban-diplomats-spar-over-airstrikes-at-emergency-un-security-council-meeting/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Prensa Latina — Cuba asks the UN to prevent another attack (Spanish)",
+        "url": "https://www.prensa-latina.cu/2026/12/29/cuba-urge-en-onu-impedir-una-nueva-agresion-de-eeuu/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Martí Noticias — Waltz describes the evidence cited by Washington (Spanish)",
+        "url": "https://www.martinoticias.com/amp/waltz-revela-ante-onu-que-parte-de-las-pruebas-para-el-ataque-de-eeuu-fueron-enviadas-por-cubanos-video/488728.html",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "The Guardian — Debate at the emergency meeting",
+        "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "ABC Australia — Security Council debate and Britain’s response",
+        "url": "https://www.abc.net.au/news/2026-12-30/trump-cuba-strikes-face-mounting-criticism/107544330",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Associated Press via Local 10 — FAA eases some restrictions as disruptions continue",
+        "url": "https://www.local10.com/news/national/2026/12/29/us-eases-some-restrictions-on-flights-over-cuba-but-flight-disruptions-persist/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Aviacionline — Cancellations and rescheduled services on December 28",
+        "url": "https://www.aviacionline.com/english/commercial-aviation/latin-america-and-caribbean/central-america-and-caribbean/caribbean/flights-to-cuba-cancelled-and-rescheduled-after-a-us-military-operation-in-havana_a6b325d865854ea63b1483a85",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Aviacionline — Extension of the initial airspace restrictions",
+        "url": "https://www.aviacionline.com/english/commercial-aviation/latin-america-and-caribbean/central-america-and-caribbean/caribbean/flight-restrictions-in-cuban-airspace-extended-until-tuesday_a6b32b9ad5854ea63b1598777",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "The Guardian — Airline suspensions and diplomatic developments on December 29",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Aviacionline — American Airlines reviews flight safety",
+        "url": "https://www.aviacionline.com/english/commercial-aviation/latin-america-and-caribbean/central-america-and-caribbean/caribbean/american-airlines-assesses-the-risks-of-flying-to-cuba-and-expects-to-resume-operations-on-january-2_a6b33d42f5854ea63b18c7b5c",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Aviacionline — Copa Airlines announces a return to daytime service",
+        "url": "https://www.aviacionline.com/english/commercial-aviation/latin-america-and-caribbean/central-america-and-caribbean/caribbean/copa-airlines-resumes-its-flights-to-cuba_a6b3465725854ea63b1a6c4d1",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Local 10 — Interviews in Miami and Havana",
+        "url": "https://www.local10.com/news/local/2026/12/29/cubans-in-miami-havana-react-to-reported-us-military-strikes-in-cuba/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "CBS Miami — December 28 reports from South Florida",
+        "url": "https://www.cbsnews.com/miami/live-updates/cuba-military-strike-updates-south-florida-reactions/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "The Independent — Crowds in Little Havana",
+        "url": "https://www.independent.co.uk/news/world/americas/cuba-fidel-castro-donald-trump-miami-marco-rubio-b3109133.html",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "WSVN 7News — Miami-Dade families worry about relatives in Cuba",
+        "url": "https://wsvn.com/news/local/miami-dade/cubans-celebrate-havana-strikes/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "NBC 6 South Florida — Cuban Americans describe hopes and fears",
+        "url": "https://www.nbcmiami.com/news/local/cuba/military-strikes-reactions-cuban-americans/3905431/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "CBS Texas — Cuban American perspectives in North Texas",
+        "url": "https://www.cbsnews.com/texas/news/cuban-americans-north-texas-us-strike-cuba-hope-12-28-26/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "CBS Boston — New England families on the future of Cuba",
+        "url": "https://www.cbsnews.com/boston/news/cuban-americans-us-strikes-cuba/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "CBS News — International responses to the airstrikes",
+        "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "WSVN 7News — Reactions from foreign leaders",
+        "url": "https://wsvn.com/news/us-world/world-condemns-us-cuba-strikes/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "TIME — Objections from U.S. partners and other governments",
+        "url": "https://time.com/article/2026/12/29/-we-can-t-support-it-world-leaders-including-u-s-allies-continue-to-criticize-strikes-on-cuba/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "CiberCuba — The British government’s position (Spanish)",
+        "url": "https://www.cibercuba.com/noticias/2026-12-29-u1-e13-s27061-nid349521-reino-unido-desmarca-ataque-eeuu-cuba-dice-washington-le",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "The Jamaica Gleaner — The People’s National Party responds",
+        "url": "https://jamaica-gleaner.com/article/news/20261229/pnp-condemns-us-military-action-against-cuba-calls-end-hostilities",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "White House — Shield of the Americas joint declaration on Cuba",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "El País — Latin American political support for Trump’s approach (Spanish)",
+        "url": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Vatican News — Appeals from Cuban and U.S. bishops",
+        "url": "https://www.vaticannews.va/en/church/news/2026-12/cuba-united-states-bishops-appeal-peace-after-us-strike.html",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Associated Press via Local 10 — Pope Leo XIV calls for urgent talks",
+        "url": "https://www.local10.com/news/national/2026/12/30/pope-urges-urgent-talks-between-us-and-cuba-and-affirms-respect-of-cuban-sovereignty/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Vatican News — The pope’s December 30 appeal (Spanish)",
+        "url": "https://www.vaticannews.va/es/papa/news/2026-12/llamado-del-papa-cuba-y-estados-unidos-deben-dialogar.html",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "El País — The appeal for dialogue at the general audience (Spanish)",
+        "url": "https://elpais.com/internacional/2026-12-30/el-papa-leon-xiv-pide-a-estados-unidos-y-cuba-que-inicien-un-dialogo-constructivo-para-evitar-una-escalada.html",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Inter Press Service Cuba — Chronology of the first 48 hours (Spanish)",
+        "url": "https://www.ipscuba.net/sin-categoria/cronologia-48-primeras-horas-tras-ataque-de-estados-unidos-a-cuba/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "NBC News via NBC 6 — December 28 briefing and subsequent updates",
+        "url": "https://www.nbcmiami.com/news/national-international/live-updates-us-launches-strike-against-cuba/3904700/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Noticias Telemundo — Trump discusses possible further strikes with NBC News (Spanish)",
+        "url": "https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/trump-dice-podria-haber-mas-ataques-tras-operativo-en-cuba-rcna616729",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "14ymedio — Trump’s warning after the attack (Spanish)",
+        "url": "https://www.14ymedio.com/cuba/trump-no-descarta-ir-final-cuba-advierte-paciencia-no-es-ilimitada_1_1135064.html",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "El País — The president’s remarks on possible escalation (Spanish)",
+        "url": "https://elpais.com/us/2026-12-28/trump-mantiene-su-amenaza-contra-el-regimen-de-cuba-no-hemos-terminado.html",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "CBS News — December 29 updates on U.S. claims of diplomatic contacts",
+        "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "elDiario.es — December 29 developments in Cuba and the United States (Spanish)",
+        "url": "https://www.eldiario.es/internacional/ultima-hora-ataque-eeuu-cuba-onu-convoca-reunion-emergencia-consejo-seguridad_133_13763362.html",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Euronews — Havana’s response to U.S. warnings",
+        "url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "ABC News — Updates on Washington’s demands and the case for military action",
+        "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "The Guardian — December 30 reports on diplomacy and the regional declaration",
+        "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "El País — December 30 reports from Havana and Washington (Spanish)",
+        "url": "https://elpais.com/america/2026-12-30/el-ataque-de-ee-uu-a-cuba-en-vivo.html",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "La Vanguardia — December 30 coverage of the aftermath (Spanish)",
+        "url": "https://www.lavanguardia.com/internacional/20261229/11718613/ataque-estados-unidos-cuba-trump-la-habana-ultima-hora-hoy-en-directo.amp.html",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Antena 3 — December 30 reporting on the crisis (Spanish)",
+        "url": "https://amp.antena3.com/noticias/mundo/ultima-hora-ataque-estados-unidos-cuba-directo_202612306b349d30a7447d0a78ce6324.html",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "CBS News — History of U.S. relations with Cuba",
+        "url": "https://www.cbsnews.com/news/u-s-cuba-relations/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Al Jazeera — Analysis of the timing of the attack",
+        "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Deutsche Welle — Washington’s objectives",
+        "url": "https://amp.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "PBS News Hour — U.S. demands before the strike",
+        "url": "https://pr.pbs.org/video/u-s-strikes-cuba-reporter-discussion-1798582764/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Al Jazeera — The administration’s possible goals",
+        "url": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "The Independent — Cuba’s economic crisis and the attack",
+        "url": "https://www.independent.co.uk/news/world/americas/cuba-us-trump-strikes-revolution-b3109005.html",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "The New Yorker — Analysis of the U.S. decision to strike",
+        "url": "https://www.newyorker.com/news/the-lede/the-day-after-trumps-attack-in-cuba",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Center for Strategic and International Studies — Policy options after the bombing",
+        "url": "https://www.csis.org/analysis/united-states-attacks-cuba-whats-next",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "EFE — Analysts assess Cuba’s diplomatic options",
+        "url": "https://efe.com/english/other-news/2026-12-29/cuba-diplomatic-response-us-strike/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "RTVE — Experts discuss the choices facing Havana (Spanish)",
+        "url": "https://www.rtve.es/noticias/20261229/opciones-cuba-ataque-trump-negociacion-resistencia-represion/17376912.shtml",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "El País — Assessment of the risk of a wider intervention (Spanish)",
+        "url": "https://elpais.com/us/2026-12-29/un-golpe-limitado-o-un-anticipo-de-una-intervencion-mas-dura-que-sigue-tras-el-ataque-de-trump-a-cuba.html",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "OnCuba News — Possible Cuban responses to renewed military action (Spanish)",
+        "url": "https://oncubanews.com/cuba-ee-uu/como-podria-responder-cuba-a-una-nueva-agresion-de-eeuu/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "NBC 6 South Florida — Experts on Cuba’s political outlook",
+        "url": "https://www.nbcmiami.com/news/local/cuba/uncertain-future-military-strike/3905371/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Associated Press via Local 10 — Prospects for negotiations with Cuba’s leadership",
+        "url": "https://www.local10.com/news/politics/2026/12/29/trump-says-he-wants-a-free-cuba-its-not-clear-if-the-country-has-a-leader-who-agrees-with-him/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "RTVE — Interview on the risks of further escalation (Spanish)",
+        "url": "https://www.rtve.es/noticias/20261230/profesor-michael-bustamante-escalada-dialogo-cuba-estados-unidos/17378501.shtml",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "Americas Quarterly — Analysis of negotiations and political change",
+        "url": "https://americasquarterly.org/article/cuba-after-the-bombing/",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
+      },
+      {
+        "title": "El País — Uncertainty over Cuba’s political future",
+        "url": "https://english.elpais.com/international/2026-12-29/us-attack-ushers-in-a-period-of-uncertainty-for-the-cuban-regime.html",
+        "access": "Reviewed for the December 28, 2026 Havana airstrikes. The record distinguishes official claims, eyewitness accounts and analysis."
       }
     ],
     "coverageNotes": [
@@ -97388,7 +98032,8 @@
       "The December 27–31 review added 155 sourced records for 1943 and revised 8 existing entries. The review includes the Battle of the Bay of Biscay, the first Ledo Road convoy to Shingbwiyang, Piva Uncle, the Tarung River fighting and the Cape Gloucester airfields.",
       "New card descriptions for 1,415 records dated 1775–1783 draw on the cited accounts. The catalogue dates and identifications remain provisional. Some New Jersey entries use a report date or the end of an action, and some Carolina listings may refer to the same encounter.",
       "January 1–7, 1944 added 173 entries and expanded six records in place. Aircraft claims, unconfirmed losses and differences between official chronologies are identified where relevant.",
-      "The January 8–14, 1944 review added 208 records, including three actions that began on the night of January 7–8, and expanded five records in place. Conflicting accounts of dates, rescues and ship losses remain identified in the entries."
+      "The January 8–14, 1944 review added 208 records, including three actions that began on the night of January 7–8, and expanded five records in place. Conflicting accounts of dates, rescues and ship losses remain identified in the entries.",
+      "The December 30 review added one record for the December 28 airstrikes in Havana, Cuba. It covers reporting through December 30 on this operation only."
     ],
     "resolvedLeads": 26,
     "addenda": [
@@ -110019,6 +110664,25 @@
           "1944": 676
         },
         "coverageStatus": "Selected actions and developments for January 8–14, 1944. Coverage is provisional, with additional records and verification still needed."
+      },
+      {
+        "id": "cuba-20261230",
+        "asOf": "2026-12-30",
+        "years": [
+          2026
+        ],
+        "newRecords": 1,
+        "newRecordIds": [
+          "yr26-12-28-havana-shipyard"
+        ],
+        "enrichedRecordIds": [],
+        "newHeldLeads": 0,
+        "resolvedLeads": 0,
+        "refreshedLeadNotes": 0,
+        "yearCounts": {
+          "2026": 349
+        },
+        "coverageStatus": "The December 30 review added one record for the December 28 airstrikes in Havana, Cuba. It covers reporting through December 30 on this operation only."
       }
     ],
     "reviewedCandidateChanges": [

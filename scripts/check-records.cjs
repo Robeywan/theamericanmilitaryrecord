@@ -109,6 +109,23 @@ function checkPage(route, event) {
     const linkedSources = sources ? within(sources, node => node.tagName === 'a') : [];
     const expected = event.sources.map(source => ({ url: new URL(source.url).href, name: source.title }));
     assert.deepEqual(linkedSources.map(link => ({ url: attr(link, 'href'), name: text(link) })), expected, `Sources in ${route}`);
+    if (event.sourceSections?.length) {
+      const topics = within(doc, node => attr(node, 'aria-label') === 'Source topics')[0];
+      const links = within(topics, node => node.tagName === 'a');
+      const sections = within(sources, node => node.tagName === 'section');
+      assert.equal(sections.length, event.sourceSections.length, route);
+      assert(text(article).includes(event.sourceReview));
+      for (const [i, group] of event.sourceSections.entries()) {
+        const heading = within(sections[i], node => node.tagName === 'h3')[0];
+        assert.equal(attr(links[i], 'href'), '#' + attr(heading, 'id'));
+        assert.equal(text(links[i]), group.heading);
+        assert.equal(text(heading), group.heading);
+        assert.equal(text(within(sections[i], node => node.tagName === 'p')[0]), group.summary);
+        assert.deepEqual(within(sections[i], node => node.tagName === 'a').map(a => attr(a, 'href')),
+          event.sources.filter(s => s.section === group.id).map(s => new URL(s.url).href));
+      }
+      assert.equal(attr(links.at(-1), 'href'), '#citation-title');
+    }
     if (!expected.length) assert(text(article).includes('No reference is attached'), `Missing source notice in ${route}`);
     const structured = within(doc, node => node.tagName === 'script' && attr(node, 'type') === 'application/ld+json');
     assert.equal(structured.length, 1, `Structured data in ${route}`);
@@ -122,7 +139,12 @@ function checkPage(route, event) {
       startDate: event.startDate, endDate: event.endDate || null,
       category: event.category, conflict: event.conflict, location: event.location,
       participants: event.branches, summary: event.summary, researchStatus: event.researchStatus,
-      sources: expected.map(({ name, url }) => ({ title: name, url })),
+      ...(event.sourceSections?.length ? {
+        sourceReview: event.sourceReview, sourceSections: event.sourceSections,
+      } : {}),
+      sources: expected.map(({ name, url }, i) => ({
+        title: name, url, ...(event.sourceSections?.length ? { section: event.sources[i].section } : {}),
+      })),
       parentId: event.parentId || null,
     }, 'Public plugin record in ' + route);
     assert.deepEqual((data.mainEntity.citation ?? []).map(({url, name}) => ({url, name})), expected, route);

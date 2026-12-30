@@ -3,7 +3,7 @@
 const FIRST_YEAR = 1775;
 const LAST_YEAR = 2026;
 const PAGE_SIZE = 25;
-const DATA_REVISION = '20261226-1944-jan08-14-1';
+const DATA_REVISION = '20261230-cuba-1';
 const TYPE_NAMES = {battle:'Battle',siege:'Siege',skirmish:'Skirmish',naval:'Naval action',air:'Air action',operation:'Operation',development:'Development',massacre:'Massacre'};
 const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const BLOCKS = [{start:FIRST_YEAR,end:1799}, ...Array.from({length:10},(_,i)=>({start:1800+i*25,end:Math.min(1824+i*25,LAST_YEAR)}))];
@@ -74,7 +74,7 @@ function era(year) {
   if(year<=1991) return ['The Cold War era','A worldwide military role','Explore a growing index of combat actions, operations, and institutional developments across the Cold War years.'];
   if(year<=2000) return ['The post–Cold War era','Gulf War, interventions & contested peace','Explore the Gulf War, Somalia, Haiti, the Balkans, Iraq no-fly-zone encounters and domestic armed confrontations. These provisional records separate whole campaigns from their components and identify the services, civilian agencies and other participants involved.'];
   if(year<=2010) return ['The early twenty-first century','Afghanistan, Iraq & wider operations','Explore American engagements in Afghanistan and Iraq, maritime contacts, wider overseas operations and homeland security missions. Whole campaigns overlap individual actions; dates, civilian effects and disputed accounts remain open for research.'];
-  if(year===2026) return ['The contemporary record','Recent engagements & military development','Explore U.S. operations, disaster relief, exercises and military milestones reported through December 12, 2026. Coverage is incomplete. Some reports disagree on dates, responsibility or casualties.'];
+  if(year===2026) return ['The contemporary record','Recent engagements & military development','The general review runs through December 12, 2026. Coverage is incomplete.','yr26-12-28-havana-shipyard'];
   if(year<2026) return ['The contemporary record','Recent engagements & military development','Explore selected American combat, protective operations, interceptions and military-development milestones. Exact dates and service roles remain open where the sources differ. Coverage is incomplete, and campaigns overlap their individual actions.'];
   return ['The contemporary record','Research continues','This year is open for indexing. No conclusion about military activity can be drawn from the number of entries shown.'];
 }
@@ -149,6 +149,13 @@ function render() {
   $('footer-year').textContent=state.year;
   $('context-title').textContent=currentEra[1];
   $('context-text').textContent=currentEra[2];
+  if(currentEra[3]){
+    const link=document.createElement('a');
+    link.className='archive-static-link';
+    link.href=recordHref(currentEra[3]);
+    link.textContent='December 28 airstrikes in Havana, Cuba';
+    $('context-text').append(' Read about the ',link,' with reporting through December 30.');
+  }
   $('context-engagements').textContent=yearEngagements;
   $('context-development').textContent=yearDevelopments;
   $('context-primary-label').textContent=milestoneCollection?'Milestones':'Engagement entries';
@@ -224,13 +231,49 @@ function selectYear(year) {
   state.page=1;syncHash();render();
 }
 
+function sourceList(sources) {
+  return `<ul class="source-list">${sources.map(source=>`<li><a href="${escapeHTML(safeURL(source.url))}" target="_blank" rel="noopener noreferrer">${escapeHTML(source.title)} ↗</a></li>`).join('')}</ul>`;
+}
+
+function groupedReferences(event,sources) {
+  const menu=event.sourceSections.map(({id,heading})=>
+    `<li><a data-topic="${escapeHTML(id)}" href="${recordHref(event.id)}#sources-${escapeHTML(id)}">${escapeHTML(heading)}</a></li>`
+  ).join('');
+  const sections=event.sourceSections.map(({id,heading,summary})=>
+    `<section><h4 class="detail-section-title" tabindex="-1" id="detail-${escapeHTML(id)}">${escapeHTML(heading)}</h4>
+      <p class="detail-summary">${escapeHTML(summary)}</p>
+      ${sourceList(sources.filter(source=>source.section===id))}</section>`
+  ).join('');
+  return `<h3 class="detail-section-title">Sources</h3>
+    <p class="detail-note">${sources.length} references. ${escapeHTML(event.sourceReview)}</p>
+    <nav aria-label="Source topics"><ul class="source-list">${menu}</ul></nav>
+    <div id="detail-sources">${sections}</div>`;
+}
+
+function initialReferences(event,sources) {
+  return `<h3 class="detail-section-title">The research file</h3><p class="detail-note">This is an initial index record. Dates, terminology, participants, and context remain open for further verification. A full account, related engagements, and additional source links can be added here.</p><h3 class="detail-section-title">${sources.length?(event.researchStatus==='listed'?'Discovery pointers':'Initial references'):'Sources to be added'}</h3>${sources.length?`${sourceList(sources)}<p class="detail-summary" style="font-size:10px">References are initial research leads. Their presence does not certify every field in this starter record.</p>`:'<p class="detail-summary">No reference is attached to this starter record yet. Source research is a later phase of the archive.</p>'}`;
+}
+
 function openEntry(id,fromHash=false) {
   const event=events.find(e=>e.id===id);
   if(!event)return;
   if(!fromHash) syncHash(false,event.id);
   const sources=event.sources.filter(s=>safeURL(s.url));
   const eventNotes=Array.isArray(event.researchNotes)?event.researchNotes:event.researchNotes?[event.researchNotes]:[];
-  $('entry-detail').innerHTML=`<p class="eyebrow">${TYPE_NAMES[event.category]||'Engagement'} <span aria-hidden="true">/</span> ${escapeHTML(event.conflict)}</p><h2 id="entry-title">${escapeHTML(event.title)}</h2><p class="detail-summary">${escapeHTML(event.summary)}</p><dl class="detail-facts"><div><dt>${event.researchStatus==='listed'?'Date as listed':'Date'+(event.endDate?'s':'')}</dt><dd>${escapeHTML(dateText(event.startDate))}${event.endDate?' – '+escapeHTML(dateText(event.endDate)):''}</dd></div><div><dt>Location</dt><dd>${escapeHTML(event.location)}</dd></div><div><dt>Participants / services</dt><dd>${escapeHTML(event.branches.length?event.branches.join(', '):'Participants to be detailed')}</dd></div><div><dt>Research status</dt><dd>${event.researchStatus==='listed'?'Listed from a discovery source · verification pending':event.researchStatus==='references-located'?'Initial references located · detailed verification pending':'Indexed · further verification pending'}</dd></div></dl><h3 class="detail-section-title">The research file</h3><p class="detail-note">This is an initial index record. Dates, terminology, participants, and context remain open for further verification. A full account, related engagements, and additional source links can be added here.</p><h3 class="detail-section-title">${sources.length?(event.researchStatus==='listed'?'Discovery pointers':'Initial references'):'Sources to be added'}</h3>${sources.length?`<ul class="source-list">${sources.map(source=>`<li><a href="${escapeHTML(safeURL(source.url))}" target="_blank" rel="noopener noreferrer">${escapeHTML(source.title)} ↗</a></li>`).join('')}</ul><p class="detail-summary" style="font-size:10px">References are initial research leads. Their presence does not certify every field in this starter record.</p>`:'<p class="detail-summary">No reference is attached to this starter record yet. Source research is a later phase of the archive.</p>'}<div class="detail-actions"><a class="outline-button" id="permanent-entry" href="${recordHref(event.id)}">Open permanent record</a><button class="outline-button" id="copy-entry">Copy entry link ↗</button><button class="outline-button" id="download-entry">Export this record ↓</button><span class="copy-status" role="status" id="copy-status"></span></div>`;
+  $('entry-dialog').dataset.entry=id;
+  const actions=`<div class="detail-actions"><a class="outline-button" id="permanent-entry" href="${recordHref(event.id)}">Open permanent record</a><button class="outline-button" id="copy-entry">Copy entry link ↗</button><button class="outline-button" id="download-entry">Export this record ↓</button><span class="copy-status" role="status" id="copy-status"></span></div>`;
+  const references=event.sourceSections?.length ? actions+groupedReferences(event,sources) : initialReferences(event,sources)+actions;
+  $('entry-detail').innerHTML=`<p class="eyebrow">${TYPE_NAMES[event.category]||'Engagement'} <span aria-hidden="true">/</span> ${escapeHTML(event.conflict)}</p><h2 id="entry-title">${escapeHTML(event.title)}</h2><p class="detail-summary">${escapeHTML(event.summary)}</p><dl class="detail-facts"><div><dt>${event.researchStatus==='listed'?'Date as listed':'Date'+(event.endDate?'s':'')}</dt><dd>${escapeHTML(dateText(event.startDate))}${event.endDate?' – '+escapeHTML(dateText(event.endDate)):''}</dd></div><div><dt>Location</dt><dd>${escapeHTML(event.location)}</dd></div><div><dt>Participants / services</dt><dd>${escapeHTML(event.branches.length?event.branches.join(', '):'Participants to be detailed')}</dd></div><div><dt>Research status</dt><dd>${event.researchStatus==='listed'?'Listed from a discovery source · verification pending':event.researchStatus==='references-located'?'Initial references located · detailed verification pending':'Indexed · further verification pending'}</dd></div></dl>${references}`;
+  for(const link of $('entry-detail').querySelectorAll('a[data-topic]')) {
+    link.addEventListener('click',e=>{
+      if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+      const heading=$('detail-'+link.dataset.topic);
+      if(!heading)return;
+      e.preventDefault();
+      heading.focus({preventScroll:true});
+      heading.scrollIntoView({block:'start'});
+    });
+  }
   $('copy-entry').addEventListener('click',async()=>{
     try{await navigator.clipboard.writeText(new URL(recordHref(event.id),document.querySelector('link[rel=canonical]').href).href);$('copy-status').textContent='Link copied';}
     catch{$('copy-status').textContent='Open the permanent record to copy its address.';}
@@ -346,5 +389,8 @@ document.querySelectorAll('dialog').forEach(dialog=>{
   dialog.querySelector('.dialog-close').addEventListener('click',()=>dialog.close());
   dialog.addEventListener('click',e=>{const box=dialog.getBoundingClientRect();if(e.target===dialog&&(e.clientX<box.left||e.clientX>box.right||e.clientY<box.top||e.clientY>box.bottom))dialog.close();});
 });
-$('entry-dialog').addEventListener('close',()=>{if(ready && currentRouteParams().has('entry'))syncHash(true);});
+$('entry-dialog').addEventListener('close',e=>{
+  // A queued close from the previous record can arrive during direct navigation.
+  if(ready && !e.target.open && currentRouteParams().get('entry')===e.target.dataset.entry)syncHash(true);
+});
 initialize();

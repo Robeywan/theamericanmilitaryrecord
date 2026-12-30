@@ -207,3 +207,11 @@ In Edge 159 the preview showed all 676 records on 28 directory pages at both 136
 Chromium 161 and axe-core 4.14.1 passed 174 focused browser cases and the complete scripted journeys. The run found no violations, test errors or warnings. Items needing judgment were confined to the existing directory background contrast and control labels and the silent plugin demonstration. The contrast, keyboard, high zoom, touch and transcript checks passed. No layout, media or control changes were made. The full release checks still apply.
 
 The earlier physical Android, TalkBack and Narrator reviews cover the shared controls. Spoken screen-reader testing and physical touch checks on these new records remain incomplete. Automated results do not establish conformance.
+
+## December 30, 2026 review of the Havana airstrikes record
+
+The 2026 year context links to the permanent record. The last directory page has the card and a new dialog probe. Both views organize 119 citations under twelve headings and place a topic index ahead of the lists. Record and source links must remain usable without scripting. Tests also follow the next record link while the previous dialog is closing.
+
+In the local preview, Chromium 161 and axe-core 4.14.1 found no violations on the record and its dialog at 1366, 768 and 320 CSS pixels. The keyboard and emulated touch checks followed the disputed-claims heading, then advanced to its first citation. The same journey passed on the permanent page with JavaScript disabled. The permanent page reflowed with 200% text and increased spacing. Visual inspection covered the directory card, the entry heading and facts, topic wrapping and focus on the first citation. The only manual label check raised by axe concerned the × icon. The accessibility tree exposes the button as “Close entry” and hides the decorative symbol.
+
+The full generated-site checks and publication workflow remain required. Previous physical Android, TalkBack and Narrator results cover shared controls only. A fresh physical touch and spoken screen-reader review of the new topic links is outstanding.
