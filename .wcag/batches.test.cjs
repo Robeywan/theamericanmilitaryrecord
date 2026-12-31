@@ -7,12 +7,35 @@ const os = require('node:os');
 const path = require('node:path');
 const { shard, batches, buildKey, validate, checkpoint } = require('./batches.cjs');
 const config = require('./config.json');
+const { checkedOutput } = require('../scripts/build-site.cjs');
 
 function scratch(t) {
   const folder = fs.mkdtempSync(path.join(os.tmpdir(), 'amr-check-'));
   t.after(() => fs.rmSync(folder, {recursive: true, force: true}));
   return folder;
 }
+
+test('a release retry requires an exact file set and byte match without overwriting the build', t => {
+  const folder = path.join(scratch(t), 'site');
+  const page = path.join(folder, 'records', 'sample', 'index.html');
+  const data = path.join(folder, 'record.json');
+  const fresh = checkedOutput(folder, false);
+  fresh.emit(page, 'first');
+  fresh.emit(data, Buffer.from('{}'));
+  fresh.finish();
+  assert.throws(() => checkedOutput(folder, false));
+  const retry = checkedOutput(folder, true);
+  retry.emit(page, 'first');
+  retry.emit(data, '{}');
+  retry.finish();
+  assert.throws(() => retry.emit(page, 'first'), /duplicate/);
+  assert.throws(() => checkedOutput(folder, true).emit(page, 'changed'), /Stale/);
+  assert.throws(() => checkedOutput(folder, true).emit(path.join(folder, 'absent'), ''), /Missing/);
+  const incomplete = checkedOutput(folder, true);
+  incomplete.emit(data, '{}');
+  assert.throws(() => incomplete.finish(), /Unexpected/);
+  assert.equal(fs.readFileSync(page, 'utf8'), 'first');
+});
 
 test('four jobs cover every configured page, directory state and no-script case exactly once', () => {
   const cases = [...new Set([config.entry || 'index.html', ...config.paths]), ...config.variants, ...config.noScriptPaths];

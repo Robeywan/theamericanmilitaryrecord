@@ -260,12 +260,60 @@ function catalogRow(event) {
 
 const pluginPages = new Map(Object.entries(require('./plugin-pages.cjs')));
 
+// A retry can verify the exact candidate already on disk instead of allocating
+// another copy. Never write to an existing build, accept extra files or follow links.
+function checkedOutput(output, verify) {
+  const existing = new Set();
+  function inventory(dir) {
+    for (const entry of fs.readdirSync(dir, {withFileTypes: true})) {
+      const file = path.join(dir, entry.name);
+      assert(!entry.isSymbolicLink(), 'Unexpected link in release output');
+      if (entry.isDirectory()) inventory(file);
+      else {
+        assert(entry.isFile(), 'Unexpected object in release output');
+        existing.add(file);
+      }
+    }
+  }
+  if (verify) {
+    assert(fs.realpathSync(output) === output, 'Release output must be a real directory');
+    inventory(output);
+  } else {
+    fs.mkdirSync(output);
+  }
+  function emit(file, content) {
+    if (!verify) {
+      fs.mkdirSync(path.dirname(file), {recursive:true});
+      return fs.writeFileSync(file, content, {flag:'wx'});
+    }
+    assert(existing.delete(file), 'Missing or duplicate release file ' + file);
+    assert(fs.readFileSync(file).equals(Buffer.from(content)), 'Stale release file ' + file);
+  }
+  return {emit, finish: () => assert.equal(existing.size, 0, 'Unexpected files in release output')};
+}
+
+function copyPublicFiles(output, emit) {
+  function copyAssets(dir) {
+    for (const entry of fs.readdirSync(path.join(root, dir), {withFileTypes:true})) {
+      const name = path.join(dir, entry.name);
+      if (entry.isDirectory()) copyAssets(name);
+      else {
+        assert(entry.isFile(), 'Invalid public asset ' + name);
+        emit(path.join(output, name), fs.readFileSync(path.join(root, name)));
+      }
+    }
+  }
+  for (const name of publicFiles) emit(path.join(output, name), fs.readFileSync(path.join(root, name)));
+  copyAssets('assets');
+}
+
 function build(requested) {
   const output = path.resolve(requested || path.join(buildRoot, 'site'));
   const relative = path.relative(buildRoot, output);
   assert(relative && !path.isAbsolute(relative) && !relative.split(path.sep).includes('..'), 'Build into a new child folder of .build');
   fs.mkdirSync(buildRoot, { recursive: true });
-  assert(fs.realpathSync(buildRoot) === buildRoot && !fs.existsSync(output), 'Build output must be a new directory in .build');
+  const verify = process.env.AMR_VERIFY_OUTPUT === '1';
+  assert(fs.realpathSync(buildRoot) === buildRoot && (verify || !fs.existsSync(output)), 'Build output must be a new directory in .build');
   assert(path.dirname(output) === buildRoot, 'Use a direct child of .build as output');
   const domain = read('CNAME').trim();
   assert(/^[a-z0-9-]+(?:\.[a-z0-9-]+)+$/.test(domain), 'Expected one canonical host in CNAME');
@@ -297,14 +345,12 @@ function build(requested) {
     }
   }
 
-  fs.mkdirSync(output);
-  for (const name of publicFiles) fs.copyFileSync(path.join(root, name), path.join(output, name));
-  fs.cpSync(path.join(root, 'assets'), path.join(output, 'assets'), { recursive: true });
+  const {emit, finish} = checkedOutput(output, verify);
+  copyPublicFiles(output, emit);
   const urls = ['/'];
   function savePage(route, content) {
     const save = path.join(output, '.' + route, 'index.html');
-    fs.mkdirSync(path.dirname(save), { recursive: true });
-    fs.writeFileSync(save, content, { flag: 'wx' });
+    emit(save, content);
     urls.push(route);
   }
   const milestones = events.filter(event => event.category === 'development').length;
@@ -314,7 +360,7 @@ function build(requested) {
     .replace('id="collection-milestone-count">—', `id="collection-milestone-count">${milestones}`);
   const re = /<link rel="canonical" href="https:\/\/[^"<>]+\/">/;
   assert(re.test(homepage), 'Homepage canonical element is missing');
-  fs.writeFileSync(path.join(output, 'index.html'), homepage.replace(re, `<link rel="canonical" href="${site.origin}/">`), { flag: 'wx' });
+  emit(path.join(output, 'index.html'), homepage.replace(re, `<link rel="canonical" href="${site.origin}/">`));
   savePage('/records/', allYearsPage(years, events.length, site));
   for (const [year, eventsForYear] of years) {
     const pageCount = Math.max(1, Math.ceil(eventsForYear.length / pageSize));
@@ -329,21 +375,21 @@ function build(requested) {
   for (const event of events) {
     const route = recordPath(event.id);
     savePage(route, recordPage(event, records, components, site));
-    fs.writeFileSync(path.join(output, '.' + route, 'record.json'), JSON.stringify(recordData(event,site.origin)) + '\n', { flag: 'wx' });
+    emit(path.join(output, '.' + route, 'record.json'), JSON.stringify(recordData(event,site.origin)) + '\n');
   }
   const api = path.join(output,'api','v1');
-  fs.mkdirSync(path.join(api,'years'), { recursive: true });
   const catalog = new Map(events.map(event=>[event.id,catalogRow(event)]));
-  fs.writeFileSync(path.join(api,'catalog.tsv'), events.map(event=>catalog.get(event.id)).join('\n')+'\n');
+  emit(path.join(api,'catalog.tsv'), events.map(event=>catalog.get(event.id)).join('\n')+'\n');
   for (const [year, entries] of years) {
-    fs.writeFileSync(path.join(api,'years',year+'.tsv'), entries.map(event=>catalog.get(event.id)).join('\n'));
+    emit(path.join(api,'years',year+'.tsv'), entries.map(event=>catalog.get(event.id)).join('\n'));
   }
   assert(urls.length <= 50000, 'Split the sitemap before publishing more than 50,000 URLs');
   const sitemap = urls.map(route => `  <url><loc>${html(site.origin + route)}</loc></url>`).join('\n');
-  fs.writeFileSync(path.join(output, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap}\n</urlset>\n`);
-  fs.writeFileSync(path.join(output, 'robots.txt'), `User-agent: *\nSitemap: ${site.origin}/sitemap.xml\n`);
-  console.log(`Generated ${events.length.toLocaleString('en-US')} permanent record pages and ${urls.length.toLocaleString('en-US')} sitemap URLs in ${output}.`);
+  emit(path.join(output, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap}\n</urlset>\n`);
+  emit(path.join(output, 'robots.txt'), `User-agent: *\nSitemap: ${site.origin}/sitemap.xml\n`);
+  finish();
+  console.log(`${verify ? 'Matched existing' : 'Generated'} ${events.length.toLocaleString('en-US')} permanent record pages and ${urls.length.toLocaleString('en-US')} sitemap URLs in ${output}.`);
 }
 
 if (require.main === module) build(process.argv[2]);
-module.exports = { recordPage, recordPath, yearPath, firstYear, pageSize };
+module.exports = { recordPage, recordPath, yearPath, firstYear, pageSize, checkedOutput };
