@@ -26,9 +26,20 @@ GitHub Actions generates a static Pages artifact from `main`. The build reads `C
 
 Run `node scripts/build-site.cjs .build/site` with Node 24 to generate a local preview. The output must be a new directory inside `.build`. Serve that directory at the root of a local HTTP server.
 
-Records are generated from `events.json` at `/records/<id>/`. Keep each record's existing ID when correcting its name, date or classification. The generator updates the linked year indexes and XML sitemap each time the data changes. It preserves date precision, provisional research status, source labels and parent records. Only the public build is uploaded.
+Records are generated from `events.json` at `/records/<id>/`. Keep each record's existing ID when correcting its name, date or classification. The generator updates the linked year indexes and XML sitemap each time the data changes. It preserves date precision, provisional research status, source labels and parent records. Only the public build goes to GitHub Pages.
 
-Before publication, run `npm ci --prefix .wcag`, install the Playwright Chromium browser, and run `node .wcag/release.cjs`. On this Windows machine the runner can use the shared WCAG dependencies and installed Edge. The release runs the complete record and link inventory checks plus browser accessibility checks. Follow the human review in `.wcag/REVIEW.md`.
+## Check and publish an update
+
+Use Node 24. Install dependencies with `npm ci --prefix .wcag` and Chromium with `node .wcag/node_modules/playwright/cli.js install chromium`. This Windows workspace can also use the shared WCAG dependencies and installed Edge.
+
+Run **`node .wcag/release.cjs`** from the project root. The local pre-push hook and GitHub Actions use the same change detection. No list of record IDs is required. Keep the directory data revision and its script URL current when updating public data. Follow the human review in [.wcag/REVIEW.md](.wcag/REVIEW.md).
+
+- The builder compares inputs with a previously verified package. It regenerates affected HTML, JSON, year listings, catalog rows, indexes and sitemap entries. Dates, page boundaries, multi-year spans and family links can affect additional pages.
+- The checker parses changed pages, checks the complete link graph and indexes, and exercises affected records, dialogs and directory views at 1366, 768 and 320 CSS pixels. It always checks the home page. Adding coverage in `.wcag/config.json` schedules the new routes automatically.
+- A directory script change tests all directory views. Shared styles, templates, global checking rules, an incompatible runtime or a missing or damaged baseline trigger broader or full validation. For an explicit full run, set `AMR_FULL_CHECK=1` for the command or select **Rebuild and check the entire archive** in the GitHub workflow.
+- Local success promotes a compressed snapshot in `.build/releases` or the configured external folder. GitHub retrieves the last successful deployment from a push to `main` and retains a separate reusable artifact for 90 days. Deployment requires passing checks on the exact complete Pages bundle. A failed run cannot become the next baseline.
+
+For a standalone preview, use the build command above. Preview output, custom check configurations and partial runs cannot replace the verified snapshot.
 
 ## Imagery
 

@@ -6,8 +6,12 @@ const {shard,batches,probesFor,buildKey,checkpoint}=require('./batches.cjs');
 const modules=[__dirname,path.join(require('node:os').homedir(),'Codex Projects','Tools','WCAG-2.2-AA','.wcag')]; const dependency=name=>require(require.resolve(name,{paths:modules}));
 const {chromium}=dependency('playwright'),axe=dependency('axe-core'),{parse,serialize}=dependency('parse5');
 const {verifyArchiveJourney,verifyEnhancedRecord,verifyMobileCard,verifyExtremeZoomReflow,verifyPluginWalkthrough}=require('./archive-journeys.cjs');
-const setup=JSON.parse(fs.readFileSync(process.env.WCAG_CONFIG||path.join(__dirname,'config.json'),'utf8'));
-const root=fs.realpathSync(process.argv[2]||setup.root);
+const pack=require('../scripts/site-pack.cjs').current();
+const config=JSON.parse(fs.readFileSync(process.env.WCAG_CONFIG||path.join(__dirname,'config.json'),'utf8'));
+const setup=pack ? require('../scripts/impact.cjs').settings(config,pack.meta.plan,pack.files) : config;
+const scoped=pack && !pack.meta.plan.full;
+const root=pack ? path.dirname(process.env.AMR_CANDIDATE) : fs.realpathSync(process.argv[2]||setup.root);
+const readHTML=pack ? pack.read : file=>fs.readFileSync(path.join(root,file),'utf8');
 const report={version:axe.version,html:0,images:0,documents:0,media:0,checks:[],errors:[],warnings:[],findings:{},samples:[]};
 const files=[],families=new Map();
 const tags=['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa'];
@@ -27,7 +31,7 @@ function fault(rule,file){
  if(report.samples.length<30)report.samples.push([rule,file]);
 }
 function structure(file){
- const doc=parse(fs.readFileSync(path.join(root,file),'utf8'));report.html++;
+ const doc=parse(readHTML(file));report.html++;
  let hasTitle=false,outline=[],hasH1=false;
  function visit(n){
   const t=n.tagName,a=Object.fromEntries((n.attrs||[]).map(x=>[x.name,x.value]));
@@ -53,7 +57,7 @@ function structure(file){
 // same CSS in a fresh context. The archive journeys use Chromium's actual
 // JavaScript-disabled mode for navigation, readability and focus verification.
 function noScriptLayout(file){
- const doc=parse(fs.readFileSync(path.join(root,file),'utf8'),{scriptingEnabled:false});
+ const doc=parse(readHTML(file),{scriptingEnabled:false});
  function stripExecutable(node){
   if(!node.childNodes)return;
   node.childNodes=node.childNodes.flatMap(child=>{
@@ -81,27 +85,41 @@ const server=http.createServer((req,res)=>{
  try{
   const u=new URL(req.url,'http://localhost'),segments=decodeURIComponent(u.pathname).split('/').filter(Boolean);
   if(segments.some(s=>s.startsWith('.')||s.includes('\\')||s.includes(':')))throw Error();
-  let file=path.join(root,...segments);
-  if(fs.statSync(file).isDirectory())file=path.join(file,'index.html');
-  const relative=path.relative(root,fs.realpathSync(file));
-  if(relative.startsWith('..')||path.isAbsolute(relative)||!fs.statSync(file).isFile())throw Error();
+  let file=path.join(root,...segments),relative;
+  if(pack){
+   relative=segments.join('/');
+   if(!pack.files.has(relative))relative=(relative?relative+'/':'')+'index.html';
+   if(!pack.files.has(relative))throw Error();
+   file=relative;
+  }else{
+   if(fs.statSync(file).isDirectory())file=path.join(file,'index.html');
+   relative=path.relative(root,fs.realpathSync(file));
+   if(relative.startsWith('..')||path.isAbsolute(relative)||!fs.statSync(file).isFile())throw Error();
+  }
   const ext=path.extname(file).slice(1).toLowerCase();
   res.setHeader('Content-Type',(mime[ext]||'application/octet-stream')+(/^(html?|js|mjs|css|json)$/.test(ext)?'; charset=utf-8':''));
   if(relative==='events.json'||relative==='research.json'){
    res.setHeader('Vary','Accept-Encoding');
    if((req.headers['accept-encoding']||'').split(',').some(token=>token.trim()==='gzip')){
     if(!compressedIndexes.has(relative)){
-     compressedIndexes.set(relative,gzipSync(fs.readFileSync(file),{level:1}));
+     compressedIndexes.set(relative,gzipSync(pack ? pack.files.get(relative) : fs.readFileSync(file),{level:1}));
     }
     res.setHeader('Content-Encoding','gzip');
     return res.end(compressedIndexes.get(relative));
    }
   }
+  if(pack)return res.end(pack.files.get(relative));
   fs.createReadStream(file).on('error',()=>res.destroy()).pipe(res);
  }catch{res.writeHead(404);res.end()}
 });
 async function test(){
- walk();if(!files.length)throw Error('No HTML in output');
+ if(pack){
+  files.push(...pack.meta.plan.html);
+  report.scope=scoped?'affected':'full';
+  report.package=pack.id;
+  console.log('Checking '+files.length+' '+report.scope+' HTML routes, '+setup.variants.length+' interactive views.');
+ }else walk();
+ if(!files.length)throw Error('No HTML in output');
  if(!files.includes('index.html')&&!setup.entry)throw Error('Missing entry page');
  for(const f of files)structure(f);
  const pages=new Set([setup.entry||'index.html',...(setup.paths||[]),...process.argv.slice(3)]);
@@ -127,8 +145,9 @@ async function test(){
   const matrix=shard(cases,part).flatMap(test=>[1366,320,768].map(width=>({...test,width})));
   if(part)console.log('GitHub partition '+part+': '+matrix.length+' of '+(3*cases.length)+' browser cases');
   const local=!process.env.CI&&!process.env.GITHUB_ACTIONS&&!process.env.WCAG_CONFIG&&process.argv.length===3;
-  const folder=path.resolve(__dirname,'..','.build','wcag-batches');
-  const build=local?buildKey(root,[report.browser,report.version,dependency('playwright/package.json').version]):null;
+  const folder=pack?(process.env.AMR_BATCHES||path.join(root,'wcag-batches')):path.resolve(__dirname,'..','.build','wcag-batches');
+  const versions=[process.platform,process.arch,process.version,report.browser,report.version,dependency('playwright/package.json').version];
+  const build=local?(pack?JSON.stringify([pack.id,...versions]):buildKey(root,versions)):null;
   report.resumed=0;
   async function verifyPage({file,width,javaScriptEnabled,hash,variant}){
    const page=await browser.newPage({viewport:{width,height:850},hasTouch:width<1024,serviceWorkers:'block',reducedMotion:'reduce'});
@@ -152,7 +171,7 @@ async function test(){
     });
     const response=await page.goto(pageUrl,{waitUntil:'domcontentloaded',timeout:25000});
     if(!response?.ok())throw Error('Page load failed');
-    await page.waitForLoadState('load'); if(javaScriptEnabled && setup.ready && file==='index.html') await page.locator(setup.ready).first().waitFor({state:'attached'}); await page.waitForTimeout(setup.settle||400);
+    await page.waitForLoadState('load'); if(javaScriptEnabled && setup.ready && file==='index.html') await page.locator(pack ? setup.ready+', #record-list .empty-state' : setup.ready).first().waitFor({state:'attached'}); await page.waitForTimeout(setup.settle||400);
     if(!await page.locator('body').innerText().then(t=>t.trim()))throw Error('No readable page content');
     await page.evaluate(axe.source);
     async function scan(state){
@@ -171,6 +190,19 @@ async function test(){
     if(!rec.focus&&await page.locator('a[href]:visible, button:visible:enabled, input:visible:enabled, select:visible:enabled, summary:visible').count())throw Error('First Tab did not reach an interactive element');
     for(const probe of probesFor(setup,{file,width,javaScriptEnabled,hash})){
      const control=page.locator(probe.selector).first();
+     if(pack && probe.selector==='#record-list a[data-entry]' &&
+        await page.locator('#record-list .empty-state').isVisible()) {
+      if(await page.locator('#record-list a[data-entry]').count())throw Error('Cards conflict with empty state');
+      await scan(probe.name);
+      continue;
+     }
+     // Empty years initially expand the research panel. Close it first so
+     // the normal open-and-inspect probe exercises the same keyboard action.
+     if(pack && probe.selector==='#year-research > details > summary' &&
+        await page.locator('#year-research > details[open]').isVisible()){
+      await control.press('Enter');
+      if(await page.locator('#year-research > details[open]').count())throw Error('Research panel did not close');
+     }
      await control.focus();
      if(probe.selectValue)await control.selectOption({value:probe.selectValue});
      if(probe.text)await page.keyboard.type(probe.text);
@@ -184,7 +216,13 @@ async function test(){
      }
      if(probe.text&&await control.inputValue()!==probe.text)throw Error(probe.name+' input did not match');
      await scan(probe.name);
-     if(probe.dismiss)await page.keyboard.press(probe.dismiss);
+     if(probe.dismiss){
+      await page.keyboard.press(probe.dismiss);
+      if(probe.hashExact){
+       await page.locator('#entry-dialog[open]').waitFor({state:'hidden'});
+       if(!await control.evaluate(el=>document.activeElement===el))throw Error('Dialog did not restore focus');
+      }
+     }
     }
     if(rec.runtime)throw Error('Uncaught page error. Check required services and scripts.');
    }catch(e){report.errors.push([file+(hash||''),width,javaScriptEnabled,e.message.split('\n')[0].slice(0,300)])}
@@ -248,7 +286,11 @@ async function test(){
   if(completed!==matrix.length||report.checks.length!==matrix.length)throw Error('Accessibility browser matrix did not complete');
   console.log('Completed '+matrix.length+' accessibility browser cases.');
   await freshBrowser();
-  if(setup.staticArchive){
+  if(scoped && (!part||part.startsWith('1/'))){
+   const {verifyAffected}=require('./affected-journeys.cjs');
+   await verifyAffected(browser,base,pack);
+  }
+  if(setup.staticArchive&&(!scoped||pack.meta.plan.migration||pack.meta.plan.directory)){
    for(const [width,touch] of [[1366,false],[320,false],[768,true]]){
     try{
      await verifyArchiveJourney(browser,base,width,touch);
@@ -270,7 +312,7 @@ async function test(){
     console.log('Passed directory and dialog reflow and banner contrast at 220, 234, 240, 280, 320 and 375 CSS pixels.');
    }catch(e){report.errors.push(['high zoom reflow journey',e.message.slice(0,600)])}
   }
-  if(setup.pluginWalkthrough){
+  if(setup.pluginWalkthrough&&(!scoped||files.some(f=>f.startsWith('plugin/')))){
    for(const width of [1366,768,320]){
     try{
      await verifyPluginWalkthrough(browser,base,width);

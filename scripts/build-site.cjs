@@ -315,13 +315,17 @@ function build(requested) {
   const verify = process.env.AMR_VERIFY_OUTPUT === '1';
   assert(fs.realpathSync(buildRoot) === buildRoot && (verify || !fs.existsSync(output)), 'Build output must be a new directory in .build');
   assert(path.dirname(output) === buildRoot, 'Use a direct child of .build as output');
-  const domain = read('CNAME').trim();
+  return generate(output, checkedOutput(output, verify));
+}
+
+function generate(output, writer, readSource = read, copy = copyPublicFiles) {
+  const domain = readSource('CNAME').trim();
   assert(/^[a-z0-9-]+(?:\.[a-z0-9-]+)+$/.test(domain), 'Expected one canonical host in CNAME');
   const site = {
     origin: 'https://' + domain,
     siteName: 'American Military Record',
   };
-  const events = JSON.parse(read('events.json'));
+  const events = JSON.parse(readSource('events.json'));
   assert(Array.isArray(events) && events.length, 'The public record index is empty');
   const records = new Map();
   const components = new Map();
@@ -345,51 +349,66 @@ function build(requested) {
     }
   }
 
-  const {emit, finish} = checkedOutput(output, verify);
-  copyPublicFiles(output, emit);
+  const {emit, finish, render = (file, inputs, make) => emit(file, make())} = writer;
+  copy(output, emit);
   const urls = ['/'];
-  function savePage(route, content) {
+  function savePage(route, inputs, make) {
     const save = path.join(output, '.' + route, 'index.html');
-    emit(save, content);
+    render(save, [site, inputs], make);
     urls.push(route);
   }
   const milestones = events.filter(event => event.category === 'development').length;
-  const homepage = read('index.html')
+  const homepage = readSource('index.html')
     .replace('id="total-entries">—', `id="total-entries">${events.length}`)
     .replace('id="total-milestones">—', `id="total-milestones">${milestones}`)
     .replace('id="collection-milestone-count">—', `id="collection-milestone-count">${milestones}`);
   const re = /<link rel="canonical" href="https:\/\/[^"<>]+\/">/;
   assert(re.test(homepage), 'Homepage canonical element is missing');
   emit(path.join(output, 'index.html'), homepage.replace(re, `<link rel="canonical" href="${site.origin}/">`));
-  savePage('/records/', allYearsPage(years, events.length, site));
+  savePage('/records/', [events.length, Array.from(years, ([year, rows]) => [year, rows.length])],
+    () => allYearsPage(years, events.length, site));
   for (const [year, eventsForYear] of years) {
     const pageCount = Math.max(1, Math.ceil(eventsForYear.length / pageSize));
     for (let page = 1; page <= pageCount; page++) {
-      savePage(yearPath(year, page), yearlyPage(year, eventsForYear, page, site));
+      const visible = eventsForYear.slice((page - 1) * pageSize, page * pageSize)
+        .map(e => [e.id, e.title, e.summary, e.startDate, e.endDate, e.category]);
+      savePage(yearPath(year, page), [eventsForYear.length, visible],
+        () => yearlyPage(year, eventsForYear, page, site));
     }
   }
   for (const [route, entry] of pluginPages) {
     const body = '<article class="archive-paper"><h1>' + html(entry.title) + '</h1>\n' + entry.body + '</article>';
-    savePage(route, documentPage({ ...site, route, title: entry.title, description: entry.description, body }));
+    savePage(route, entry, () => documentPage({ ...site, route, title: entry.title, description: entry.description, body }));
   }
   for (const event of events) {
     const route = recordPath(event.id);
-    savePage(route, recordPage(event, records, components, site));
-    emit(path.join(output, '.' + route, 'record.json'), JSON.stringify(recordData(event,site.origin)) + '\n');
+    const related = e => e && [e.id, e.title];
+    const parent = records.get(event.parentId);
+    if (event.parentId) assert(parent, 'Missing parent of ' + event.id);
+    const children = (components.get(event.id) || []).map(related);
+    savePage(route, [event, related(parent), children], () => recordPage(event, records, components, site));
+    render(path.join(output, '.' + route, 'record.json'), [site.origin, event],
+      () => JSON.stringify(recordData(event,site.origin)) + '\n');
   }
   const api = path.join(output,'api','v1');
-  const catalog = new Map(events.map(event=>[event.id,catalogRow(event)]));
-  emit(path.join(api,'catalog.tsv'), events.map(event=>catalog.get(event.id)).join('\n')+'\n');
+  const catalog = new Map(events.map(event => [event.id,
+    writer.catalogRow ? writer.catalogRow(event, catalogRow) : catalogRow(event)]));
+  const rows = entries => entries.map(e => catalog.get(e.id));
+  const all = rows(events);
+  render(path.join(api,'catalog.tsv'), all, () => all.join('\n')+'\n');
   for (const [year, entries] of years) {
-    emit(path.join(api,'years',year+'.tsv'), entries.map(event=>catalog.get(event.id)).join('\n'));
+    const lines = rows(entries);
+    render(path.join(api,'years',year+'.tsv'), lines, () => lines.join('\n'));
   }
   assert(urls.length <= 50000, 'Split the sitemap before publishing more than 50,000 URLs');
-  const sitemap = urls.map(route => `  <url><loc>${html(site.origin + route)}</loc></url>`).join('\n');
-  emit(path.join(output, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap}\n</urlset>\n`);
+  render(path.join(output, 'sitemap.xml'), [site.origin, urls], () => {
+    const sitemap = urls.map(route => `  <url><loc>${html(site.origin + route)}</loc></url>`).join('\n');
+    return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap}\n</urlset>\n`;
+  });
   emit(path.join(output, 'robots.txt'), `User-agent: *\nSitemap: ${site.origin}/sitemap.xml\n`);
   finish();
-  console.log(`${verify ? 'Matched existing' : 'Generated'} ${events.length.toLocaleString('en-US')} permanent record pages and ${urls.length.toLocaleString('en-US')} sitemap URLs in ${output}.`);
+  if (!writer.render) console.log(`${process.env.AMR_VERIFY_OUTPUT === '1' ? 'Matched existing' : 'Generated'} ${events.length.toLocaleString('en-US')} permanent record pages and ${urls.length.toLocaleString('en-US')} sitemap URLs in ${output}.`);
 }
 
 if (require.main === module) build(process.argv[2]);
-module.exports = { recordPage, recordPath, yearPath, firstYear, pageSize, checkedOutput };
+module.exports = { recordPage, recordPath, yearPath, firstYear, pageSize, checkedOutput, generate };

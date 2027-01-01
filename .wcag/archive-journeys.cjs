@@ -819,6 +819,7 @@ async function verifyPluginWalkthrough(browser, base, width) {
     await page.waitForFunction(() => document.querySelector('video').paused);
     await page.getByRole('link', { name: 'Read the complete transcript' }).focus();
     await page.keyboard.press('Enter');
+    await page.waitForURL(/#walkthrough-transcript$/);
     assert.match(page.url(), /#walkthrough-transcript$/);
     assert.equal(await page.getByRole('heading', { level: 3 }).count(), 8);
     assert(await page.getByRole('link', { name: 'PDF page 277' }).isVisible());

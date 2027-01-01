@@ -4,6 +4,8 @@ import path from 'node:path';
 import test from 'node:test';
 import { createArchiveService } from '../server/worker.mjs';
 
+import sitePack from '../../scripts/site-pack.cjs';
+const pack = sitePack.current();
 const origin = 'https://americanmilitaryrecord.com';
 const output = path.resolve(process.env.AMR_SITE_OUTPUT || '.build/plugin-data-candidate');
 
@@ -16,6 +18,10 @@ function fixtureService() {
     const target = path.join(output, '.' + parsed.pathname);
     assert(!path.relative(output, target).startsWith('..'));
     try {
+      if (pack) {
+        const data = pack.files.get(parsed.pathname.slice(1));
+        return data ? new Response(data) : new Response(null, {status:404});
+      }
       return new Response(await fs.readFile(target, 'utf8'));
     } catch (error) {
       if (error.code === 'ENOENT') return new Response(null, {status: 404});

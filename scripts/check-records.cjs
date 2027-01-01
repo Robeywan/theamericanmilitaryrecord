@@ -6,19 +6,20 @@ const os = require('node:os');
 const path = require('node:path');
 const { recordPath, yearPath, firstYear, pageSize } = require('./build-site.cjs');
 
-const site = fs.realpathSync(process.argv[2] || '.build/site');
+const pack = require('./site-pack.cjs').current();
+const site = pack ? null : fs.realpathSync(process.argv[2] || '.build/site');
 const modules = [
   path.join(__dirname, '..', '.wcag'),
   path.join(os.homedir(), 'Codex Projects', 'Tools', 'WCAG-2.2-AA', '.wcag'),
 ];
 const { parse } = require(require.resolve('parse5', { paths: modules }));
-const read = name => fs.readFileSync(path.join(site, name), 'utf8');
+const read = pack ? pack.read : name => fs.readFileSync(path.join(site, name), 'utf8');
 const sourceRecords = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'events.json'), 'utf8'));
 const origin = 'https://' + read('CNAME').trim();
 const events = new Map(sourceRecords.map(event => [recordPath(event.id), event]));
 const allYears = new Map();
 const recordLinks = new Map();
-const outputFiles = new Set(fs.readdirSync(site));
+const outputFiles = new Set(pack ? [...pack.files.keys()].map(name=>name.split('/')[0]) : fs.readdirSync(site));
 
 // The same description feeds the interactive directory, static index and citation page.
 // Detect boilerplate across collections, even when the opening sentence varies.
@@ -175,10 +176,24 @@ assert(read('robots.txt').includes(`Sitemap: ${origin}/sitemap.xml`), 'Sitemap d
 const walkthrough = read('plugin/demo/index.html');
 assert(walkthrough.includes('id="walkthrough-transcript"'), 'The video needs an HTML transcript');
 assert(walkthrough.includes('src="/assets/plugin/codex-review.webm"'), 'The walkthrough video link is missing');
-assert(fs.statSync(path.join(site, 'assets', 'plugin', 'codex-review.webm')).size > 0, 'The walkthrough video is missing');
+assert((pack ? pack.files.get('assets/plugin/codex-review.webm').length :
+  fs.statSync(path.join(site, 'assets', 'plugin', 'codex-review.webm')).size) > 0, 'The walkthrough video is missing');
 
+let parsed = 0;
+const mustCheck = new Set(pack?.meta.plan.html);
 for (const route of publicRoutes) {
+  const file = route.slice(1)+'index.html';
+  if (pack) {
+    assert(pack.files.has(file), 'Missing ' + file);
+    if (events.has(route)) assert(pack.files.has(route.slice(1)+'record.json'), 'Missing JSON for ' + route);
+    const cached = pack.meta.links[route];
+    if (!pack.meta.plan.full && !mustCheck.has(file) && Array.isArray(cached)) {
+      recordLinks.set(route,cached);
+      continue;
+    }
+  }
   recordLinks.set(route, checkPage(route, events.get(route)));
+  parsed++;
 }
 for (const [route, event] of events) {
   if (!event.parentId) continue;
@@ -227,4 +242,8 @@ for (let i = 0; i < queue.length; i++) {
   }
 }
 assert.equal(reached.size, publicRoutes.size, 'Some pages cannot be reached through ordinary HTML links');
-console.log(`Verified dates, record text, ${sourceRecords.reduce((sum, record) => sum + record.sources.length, 0).toLocaleString('en-US')} source links, canonical URLs, structured data, year pagination, and linked coverage of all ${publicRoutes.size.toLocaleString('en-US')} public routes.`);
+if (pack) {
+  // Persist the verified link graph for unchanged HTML, never a public asset.
+  fs.writeFileSync(process.env.AMR_LINKS, JSON.stringify(Object.fromEntries(recordLinks)), {flag:'wx'});
+}
+console.log('Parsed ' + parsed + ' pages. Verified complete sitemap, catalog, pagination, relationships and navigation across ' + publicRoutes.size + ' routes.');

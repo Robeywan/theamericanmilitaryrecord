@@ -3,14 +3,22 @@ on:
   push:
   pull_request:
   workflow_dispatch:
+    inputs:
+      full_check:
+        description: Rebuild and check the entire archive
+        type: boolean
+        default: false
 permissions:
   contents: read
+  actions: read
 jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     outputs:
       checksum: ${{ steps.checksum.outputs.sha }}
+      packet: ${{ steps.checksum.outputs.packet }}
+      parts: ${{ steps.prepare.outputs.parts }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -18,20 +26,71 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - name: Build and check the public archive
+      - name: Locate the last successful production release
+        id: baseline
+        if: ${{ inputs.full_check != true }}
         env:
-          AMR_SITE_OUTPUT: .build/site
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          runs="repos/$GITHUB_REPOSITORY/actions/workflows/accessibility.yml/runs"
+          id=$(gh api "$runs?branch=main&event=push&status=success&per_page=1" --jq '.workflow_runs[0].id // empty')
+          if [[ -n "$id" && "$id" != "$GITHUB_RUN_ID" ]]; then
+            run="repos/$GITHUB_REPOSITORY/actions/runs/$id"
+            deployed=$(gh api "$run/jobs" --jq '[.jobs[] | select(.name=="deploy" and .conclusion=="success")] | length')
+            if [[ "$deployed" == 1 ]]; then
+              names=$(gh api "$run/artifacts" --jq '.artifacts[] | select(.expired==false) | .name')
+              if grep -Fxq amr-verified-site <<< "$names"; then
+                echo "run=$id" >> "$GITHUB_OUTPUT"
+              elif grep -Fxq github-pages <<< "$names"; then
+                echo "legacy=$id" >> "$GITHUB_OUTPUT"
+              fi
+            fi
+          fi
+      - uses: actions/download-artifact@v6
+        if: steps.baseline.outputs.run
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ steps.baseline.outputs.run }}
+          name: amr-verified-site
+          path: .build/previous
+      - uses: actions/download-artifact@v6
+        if: steps.baseline.outputs.legacy
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ steps.baseline.outputs.legacy }}
+          name: github-pages
+          path: .build/legacy
+      - name: Build changed files and check the assembled site
+        id: prepare
+        env:
+          AMR_FULL_CHECK: ${{ inputs.full_check && '1' || '0' }}
+          AMR_LEGACY_RUN: ${{ steps.baseline.outputs.legacy }}
         run: |
           npm ci --prefix .wcag --ignore-scripts --no-fund --no-audit
-          node scripts/build-site.cjs .build/site
-          node scripts/check-records.cjs .build/site
-          node --test plugin/test/worker.test.mjs .wcag/batches.test.cjs
+          if [[ -n "$AMR_LEGACY_RUN" ]]; then
+            mkdir .build/deployed
+            tar -xf .build/legacy/artifact.tar -C .build/deployed
+          fi
+          node scripts/release.cjs ci-build
+      - name: Keep the candidate separate from public files
+        uses: actions/upload-artifact@v4
+        with:
+          name: amr-verified-site
+          path: .build/candidate.amr
+          compression-level: 0
+          retention-days: 90
+          if-no-files-found: error
+          overwrite: true
       - name: Package the site once for all checks and deployment
         uses: actions/upload-pages-artifact@v3
         with:
           path: .build/site
       - id: checksum
-        run: echo "sha=$(sha256sum "$RUNNER_TEMP/artifact.tar" | cut -d ' ' -f 1)" >> "$GITHUB_OUTPUT"
+        run: |
+          echo "sha=$(sha256sum "$RUNNER_TEMP/artifact.tar" | cut -d ' ' -f 1)" >> "$GITHUB_OUTPUT"
+          echo "packet=$(sha256sum .build/candidate.amr | cut -d ' ' -f 1)" >> "$GITHUB_OUTPUT"
   accessibility:
     needs: build
     runs-on: ubuntu-latest
@@ -39,7 +98,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [1, 2, 3, 4]
+        part: ${{ fromJSON(needs.build.outputs.parts) }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -51,18 +110,24 @@ jobs:
         with:
           name: github-pages
           path: .build/package
+      - uses: actions/download-artifact@v6
+        with:
+          name: amr-verified-site
+          path: .build
       - name: Check the identical Pages archive in every job
         env:
+          PACKET_SHA: ${{ needs.build.outputs.packet }}
           ARCHIVE_SHA: ${{ needs.build.outputs.checksum }}
           WCAG_SHARD: ${{ matrix.part }}/${{ strategy.job-total }}
           WCAG_WORKERS: '8'
         run: |
+          echo "$PACKET_SHA  .build/candidate.amr" | sha256sum --check
           echo "$ARCHIVE_SHA  .build/package/artifact.tar" | sha256sum --check
           mkdir -p .build/site
           tar -xf .build/package/artifact.tar -C .build/site
           npm ci --prefix .wcag --ignore-scripts --no-fund --no-audit
           node .wcag/node_modules/playwright/cli.js install --with-deps --only-shell chromium
-          node .wcag/check.cjs .build/site
+          node scripts/release.cjs ci-check
   deploy:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: accessibility

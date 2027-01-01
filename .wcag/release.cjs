@@ -4,6 +4,14 @@ const path = require('node:path');
 const { execFileSync } = require('node:child_process');
 
 process.chdir(path.dirname(__dirname));
+if (!process.env.AMR_SITE_OUTPUT && !process.env.AMR_VERIFY_OUTPUT &&
+    !process.env.WCAG_CONFIG && process.argv.length===2) {
+  require('../scripts/release.cjs').release();
+  return;
+}
+// Keep explicit on-disk builds, byte-for-byte retries and custom previews
+// independent of the trusted incremental cache.
+delete process.env.AMR_CANDIDATE;
 const output = process.env.AMR_SITE_OUTPUT ||
   path.join('.build', 'release-' + new Date().toISOString().replace(/\W/g, '') + '-' + process.pid);
 const run = args => execFileSync(process.execPath, args, { stdio: 'inherit' });

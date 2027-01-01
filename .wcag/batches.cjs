@@ -24,6 +24,7 @@ function probesFor(setup, test) {
   return (setup.probes || []).filter(probe =>
     test.javaScriptEnabled && probe.file === test.file &&
     (!probe.width || probe.width === test.width) &&
+    (!probe.hashExact || test.hash===probe.hashExact) &&
     (!probe.hashPrefix || test.hash?.startsWith(probe.hashPrefix)));
 }
 
