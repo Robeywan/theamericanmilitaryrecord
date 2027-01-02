@@ -16,7 +16,7 @@ This research edition contains 19,125 directory records, including 485 developme
 
 ## Files and editing
 
-GitHub Actions generates a static Pages artifact from `main`. The build reads `CNAME` to set the canonical origin. The GitHub Pages settings carry the custom domain and use **GitHub Actions** as the publishing source.
+Cloudflare Worker `american-military-record-site` serves the website. The build reads `CNAME` to set the canonical origin. The read-only plugin uses its own `american-military-record-mcp` Worker. GitHub stores source and history only. Keep automatic Git deployments and GitHub Actions disabled.
 
 - `index.html`, `app.js`, `styles.css`: directory interface.
 - `decor.js`, `decor.css`, `assets/military/`: archival visual design.
@@ -26,18 +26,18 @@ GitHub Actions generates a static Pages artifact from `main`. The build reads `C
 
 Run `node scripts/build-site.cjs .build/site` with Node 24 to generate a local preview. The output must be a new directory inside `.build`. Serve that directory at the root of a local HTTP server.
 
-Records are generated from `events.json` at `/records/<id>/`. Keep each record's existing ID when correcting its name, date or classification. The generator updates the linked year indexes and XML sitemap each time the data changes. It preserves date precision, provisional research status, source labels and parent records. Only the public build goes to GitHub Pages.
+Records are generated from `events.json` at `/records/<id>/`. Keep each record's existing ID when correcting its name, date or classification. The generator updates the linked year indexes and XML sitemap each time the data changes. It preserves date precision, provisional research status, source labels and parent records. Only the checked public assets and the video request handler go to Cloudflare.
 
 ## Check and publish an update
 
 Use Node 24. Install dependencies with `npm ci --prefix .wcag` and Chromium with `node .wcag/node_modules/playwright/cli.js install chromium`. This Windows workspace can also use the shared WCAG dependencies and installed Edge.
 
-Run **`node .wcag/release.cjs`** from the project root. The local pre-push hook and GitHub Actions use the same change detection. No list of record IDs is required. Keep the directory data revision and its script URL current when updating public data. Follow the human review in [.wcag/REVIEW.md](.wcag/REVIEW.md).
+Run **`node .wcag/release.cjs`** from the project root. The local pre-push hook runs this check automatically. No list of record IDs is required. Keep the directory data revision and its script URL current when updating public data. Follow the human review in [.wcag/REVIEW.md](.wcag/REVIEW.md).
 
 - The builder compares inputs with a previously verified package. It regenerates affected HTML, JSON, year listings, catalog rows, indexes and sitemap entries. Dates, page boundaries, multi-year spans and family links can affect additional pages.
 - The checker parses changed pages, checks the complete link graph and indexes, and exercises affected records, dialogs and directory views at 1366, 768 and 320 CSS pixels. It always checks the home page. Adding coverage in `.wcag/config.json` schedules the new routes automatically.
-- A directory script change tests all directory views. Shared styles, templates, global checking rules, an incompatible runtime or a missing or damaged baseline trigger broader or full validation. For an explicit full run, set `AMR_FULL_CHECK=1` for the command or select **Rebuild and check the entire archive** in the GitHub workflow.
-- Local success promotes a compressed snapshot in `.build/releases` or the configured external folder. GitHub retrieves the last successful deployment from a push to `main` and retains a separate reusable artifact for 90 days. Deployment requires passing checks on the exact complete Pages bundle. A failed run cannot become the next baseline.
+- A directory script change tests all directory views. Shared styles, templates, global checking rules, an incompatible runtime or a missing or damaged baseline trigger broader or full validation. For an explicit full run, set `AMR_FULL_CHECK=1` for the command in a separate, adequately sized local build slot.
+- Local success promotes a compressed snapshot in `.build/releases` or the configured external folder. Run `node .wcag/cloudflare.cjs --dry-run` to prepare the exact delivery package and test video seeking. Follow [the release and recovery guide](.wcag/CLOUDFLARE.md) for a separate authorized preview, deployment and live check. A failed run cannot become the next baseline.
 
 For a standalone preview, use the build command above. Preview output, custom check configurations and partial runs cannot replace the verified snapshot.
 
